@@ -1,0 +1,13 @@
+# Python Systemdateien ignorieren
+__pycache__/
+*.py[cod]
+
+# Die virtuelle Umgebung ignorieren (sehr wichtig!)
+venv/
+env/
+
+# Mac OS versteckte Dateien ignorieren
+.DS_Store
+
+# (Optional) Falls du die generierten CSV-Daten nicht hochladen willst:
+# data/*.csv

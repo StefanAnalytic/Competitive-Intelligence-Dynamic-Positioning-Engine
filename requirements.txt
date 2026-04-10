@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+xgboost
+statsmodels
+spacy
+sentence-transformers
+streamlit
+faker
+fuzzywuzzy
+python-Levenshtein
+textblob
+plotly

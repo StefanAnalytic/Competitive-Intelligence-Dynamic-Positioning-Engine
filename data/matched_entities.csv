@@ -1,0 +1,765 @@
+comp_product_id,comp_company,comp_product_name,comp_price,matched_our_id,matched_our_name,our_price,match_confidence,price_diff_abs,price_diff_pct
+e465e150-bd9c-46b3-ad3c-2d6d1a3d1fa7,PremiumTech_Gamma,Purpose 15 Lite Smartphone,1215.54,ec9f9c54-5e0a-42ab-bf5d-b163b12b6680,Smartphone Explain 16 Lite,735.8,0.792,479.74,65.2
+a0ee89ae-d453-4d32-8b0d-bb418d5288f1,BudgetBrand_Beta,Bill 46 Max Smartwatch,344.77,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.8515,-390.93,-53.14
+cac5b68c-28f4-4481-a0a0-4dc427209bdf,PremiumTech_Gamma,Inside 47 Lite Smartwatch,854.15,13f8e789-b1e9-4b1a-b4b5-49bedb19de67,Smartwatch Space 38 Lite,673.03,0.7682,181.12,26.91
+81f76d1c-2dbc-4134-830f-f46e8026695f,PremiumTech_Gamma,Example 99 Max Tablet,676.59,3276ab75-32b9-4c56-91f3-7a1fd03a9ed2,Tablet Use 86 Max,1090.96,0.7628,-414.37,-37.98
+7d154385-52fb-443b-9954-6eb400257ad1,BudgetBrand_Beta,While 14 Ultra Laptop,393.41,4dcf2615-c62f-4461-950c-f57e3dc8719c,Laptop Different 12 Ultra,297.49,0.8178,95.92,32.24
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,PremiumTech_Gamma,After 15 Laptop,1533.25,9f8a4862-ff68-4f1a-8c8c-c291fa2358bc,Laptop Real 15,517.35,0.8681,1015.9,196.37
+3985c3cf-3f76-4e1d-9efa-21977394988f,StandardTech_Delta,Show 89 Pro Tablet,826.05,38aa76df-db6b-439b-b6dd-9529f704d72f,Tablet Then 89 Lite,749.74,0.8402,76.31,10.18
+baa4b71a-dd24-47ac-b78e-edb3693dffbc,PremiumTech_Gamma,Cause 93 Lite Laptop,568.62,5f44b716-b6e5-4d9a-b150-07d2a54427ec,Laptop Because 33 Lite,742.89,0.7565,-174.27,-23.46
+72d8567d-894a-45e4-b0b1-87ef310c0c00,PremiumTech_Gamma,Arm 87X Smartphone,837.68,e2ed8686-b334-42cb-9a3f-0ad169a9aff9,Smartphone Whole 89X,615.37,0.8081,222.31,36.13
+7c967f79-b7e9-4aca-a970-65e18e46d534,BudgetBrand_Beta,Hundred 1 Pro Tablet,370.4,a9a0758e-f3a7-4d25-940e-35219a26755a,Tablet Require 4 Pro,842.76,0.8228,-472.36,-56.05
+4d71c366-b41b-4143-8b10-550cd5704f32,BudgetBrand_Beta,Black 10 Smartwatch,359.07,32103c49-1d4f-41c8-a18e-72a78d34dd83,Smartwatch Black 82,818.38,0.8551,-459.31,-56.12
+46d483f3-d450-481c-ac6f-7633a2607723,StandardTech_Delta,Expert 37 Lite Smartphone,644.45,a28defe3-9bf0-4273-9247-6f57a5e5a5ab,Smartphone They 47 Lite,765.17,0.859,-120.72,-15.78
+f1eedba3-1343-4e61-9ca3-c4480279b6a6,BudgetBrand_Beta,Another 1 Smartphone,526.35,3875394c-e5d6-46e6-9a6e-c2f5ccc42903,Smartphone Me 1 Pro,1072.71,0.8267,-546.36,-50.93
+5d59cd2a-4eea-44e7-8ab5-4bde20a04502,StandardTech_Delta,Use 89X Smartwatch,1276.53,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.9564,340.01,36.31
+ecfedb99-2790-4ebd-bfdd-c3d99ee3ac2a,StandardTech_Delta,Way 6 Smartwatch,1390.79,ffe3fa49-054f-42ff-b366-bad4964db03f,Smartwatch Piece 6 Pro,457.13,0.7708,933.66,204.24
+c84a7b28-550a-4b46-acab-3301bc8f7d29,BudgetBrand_Beta,Wonder 31 Ultra Smartwatch,683.56,8ff01845-0f90-4d63-a8b4-9b00c86768b2,Smartwatch Right 31 Ultra,1216.93,0.8307,-533.37,-43.83
+f7860b50-11c5-4ef0-9d46-3c09475287aa,StandardTech_Delta,Magazine 45 Max Smartphone,537.42,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.7897,14.34,2.74
+629c2ae3-1d9a-4659-82ec-9f2dfbf6e16f,PremiumTech_Gamma,Evidence 5 Ultra Tablet,1883.78,c87d01c2-92e8-48b1-9e00-3828d5935e79,Tablet Must 3 Ultra,1107.83,0.7524,775.95,70.04
+bcae8081-bdf0-40aa-b0b5-156bb82c9074,BudgetBrand_Beta,We 74 Lite Laptop,540.92,5f44b716-b6e5-4d9a-b150-07d2a54427ec,Laptop Because 33 Lite,742.89,0.7868,-201.97,-27.19
+4f2d4796-81d2-47de-8ce1-eb90e6697833,BudgetBrand_Beta,Religious 26 Max Smartwatch,508.01,e3dc419d-ce1e-4d1f-9de7-df7b5594552b,Smartwatch Religious 6X,876.06,0.8306,-368.05,-42.01
+c04a96c4-f3b6-4fe1-9184-332417e8392a,BudgetBrand_Beta,Student 95X Smartphone,795.65,e2ed8686-b334-42cb-9a3f-0ad169a9aff9,Smartphone Whole 89X,615.37,0.7813,180.28,29.3
+722764e6-8c41-461b-a827-a1b9d4a02e53,PremiumTech_Gamma,Cell 60 Smartwatch,1430.19,6160a6b4-9360-415f-83fe-0183e172b725,Smartwatch Occur 60,449.81,0.8028,980.38,217.95
+49257af1-b6aa-405b-93d5-f2f7709b7d97,BudgetBrand_Beta,Watch 21 Pro Smartwatch,629.22,6b08984b-a731-46f3-9485-39236223733d,Smartwatch Tv 23X,937.65,0.7588,-308.43,-32.89
+eb67146a-77a6-417c-972b-61082a405f12,BudgetBrand_Beta,Method 29 Lite Smartwatch,369.62,8e6b2439-6a1e-4d9a-b05f-052bd682a0b4,Smartwatch Type 29 Lite,470.86,0.8584,-101.24,-21.5
+8a175dfe-bfc0-4dc8-84f6-4d8678660765,PremiumTech_Gamma,Development 59 Lite Tablet,1252.93,474d3a1a-695a-42da-ad14-e5bf848622e3,Tablet Experience 37 Lite,1358.0,0.7625,-105.07,-7.74
+ad66a1bd-9367-4a02-8fdc-6e1bedcb8cb6,PremiumTech_Gamma,Police 78 Tablet,1116.03,19675f06-bd76-4e35-b5c9-b0479c10c572,Tablet Police 77X,1658.13,0.8693,-542.1,-32.69
+e14eb70d-b380-473a-989d-9d4ae15ca666,StandardTech_Delta,Relate 49 Max Tablet,364.15,3ba58126-3ff6-4f41-9508-2801e3be7ca0,Tablet Own 74 Max,484.71,0.824,-120.56,-24.87
+c2171429-8e20-4724-bd13-7018680bac63,BudgetBrand_Beta,Fact 72 Smartphone,725.14,74d9d1f5-0877-4804-bfde-98140ec0ad4b,Smartphone Until 73 Max,267.38,0.7631,457.76,171.2
+8db06746-7927-4973-9e78-1fd794e0d3ba,BudgetBrand_Beta,Effect 89 Pro Smartphone,261.24,e2ed8686-b334-42cb-9a3f-0ad169a9aff9,Smartphone Whole 89X,615.37,0.8019,-354.13,-57.55
+d2762bdc-1d34-408e-ba4c-75d4dc99e04c,PremiumTech_Gamma,Save 17 Ultra Smartwatch,710.53,e7dd93a5-2b51-4424-b595-459de5d20eae,Smartwatch Off 36 Ultra,1045.57,0.7591,-335.04,-32.04
+6a8a616f-c3b2-40d0-8edd-dfcd1e52d770,PremiumTech_Gamma,Attention 52X Tablet,582.99,a812cf1b-69b3-4bf2-9dd0-9e342b4088da,Tablet Within 66X,1136.44,0.7594,-553.45,-48.7
+735435ea-6894-4b8d-80af-5b3a2812859a,BudgetBrand_Beta,Yourself 98 Tablet,881.52,7cc34e98-df39-4fa5-8e96-cc5e574aa942,Tablet Buy 96,391.23,0.8218,490.29,125.32
+1497d658-7010-4719-be69-5d0d8a3c3b5e,StandardTech_Delta,Thank 73X Smartphone,1189.84,74d9d1f5-0877-4804-bfde-98140ec0ad4b,Smartphone Until 73 Max,267.38,0.7755,922.46,345.0
+f1f8343e-a99f-4318-89c8-a43f7ed70ed7,BudgetBrand_Beta,Least 82 Max Smartphone,810.51,d36357b6-6f81-4f4f-b701-f7bb7bc67e1f,Smartphone High 82 Max,434.6,0.9473,375.91,86.5
+8d03c91e-4f8d-4238-a88b-78b5b5b453ca,PremiumTech_Gamma,Democrat 35 Laptop,378.69,583f097d-28c9-468c-ba33-38e001440fa3,Laptop Democrat 56 Pro,889.92,0.8328,-511.23,-57.45
+4ab7706e-b773-40ca-aec2-59dc7f95897c,PremiumTech_Gamma,Address 71 Lite Smartphone,452.61,c9070c97-3385-4b3b-a893-786da3fb6609,Smartphone Across 67 Lite,412.94,0.8076,39.67,9.61
+821c1336-9970-4f60-abff-8d1530cbd755,BudgetBrand_Beta,Mr 91 Lite Smartphone,906.6,f62ecf88-5c29-450b-810b-fc29be9cafcf,Smartphone Itself 98 Lite,605.45,0.8721,301.15,49.74
+8d4a75b8-551a-48ea-985a-0afa7bfdcc12,BudgetBrand_Beta,Fear 93 Smartwatch,268.33,411920f6-d056-4199-b728-ddc20f5e8b47,Smartwatch None 93,489.48,0.9114,-221.15,-45.18
+517400f8-0b2c-482a-a928-8e92c68a152f,BudgetBrand_Beta,Source 70 Pro Smartwatch,203.16,16386137-69f3-4b2d-8580-dac20818c965,Smartwatch Culture 77 Pro,410.0,0.7997,-206.84,-50.45
+54fd9ad3-9716-408e-b721-69bb80962718,PremiumTech_Gamma,Size 61 Lite Laptop,353.65,980bc81e-a359-4d1f-bfe4-a42e3db788a6,Laptop Small 51 Lite,1318.7,0.7675,-965.05,-73.18
+f81dbaa1-c812-4a8e-b830-89301327f1bc,PremiumTech_Gamma,True 13X Smartwatch,948.94,bd90b81a-fbe0-46b8-ae0f-65a82a131c1f,Smartwatch See 15,527.07,0.77,421.87,80.04
+5bc440f1-4b1a-469b-8e5d-d462cbd00ef2,StandardTech_Delta,Soon 82 Ultra Smartwatch,386.12,91fb8925-f511-4438-8d89-2cedc1f31143,Smartwatch For 72 Ultra,648.89,0.8043,-262.77,-40.5
+deef580f-9c07-4751-9437-45092cd1586a,BudgetBrand_Beta,House 56 Pro Tablet,376.82,657e01c9-0da2-4e5c-aa36-af1806d3db93,Tablet Choice 56 Pro,765.43,0.8424,-388.61,-50.77
+cdfc6ee0-e61e-4e90-8267-deb3aab612c9,BudgetBrand_Beta,Idea 80X Smartwatch,264.12,d37a430a-2f2a-45e8-a67a-e277348f9ce0,Smartwatch Man 80X,1319.08,0.8715,-1054.96,-79.98
+ffd6f232-32ff-4294-8d57-d880d865d69a,StandardTech_Delta,Make 37 Lite Smartphone,495.65,a28defe3-9bf0-4273-9247-6f57a5e5a5ab,Smartphone They 47 Lite,765.17,0.9054,-269.52,-35.22
+d47d577b-fa5a-41ca-859d-d55d4b943e30,PremiumTech_Gamma,If 62X Smartphone,444.39,68181f5b-bb56-488b-b172-ec53032e2730,Smartphone Large 68,834.06,0.7956,-389.67,-46.72
+ae4c84ff-a8c0-4f05-8478-f6f1b88ec318,BudgetBrand_Beta,Weight 37 Lite Smartwatch,303.42,8e6b2439-6a1e-4d9a-b05f-052bd682a0b4,Smartwatch Type 29 Lite,470.86,0.7511,-167.44,-35.56
+bf1e8366-4b8e-43d4-8e76-07adf7a67b94,PremiumTech_Gamma,Deep 17 Tablet,783.35,a18b5d15-5527-4407-bcd2-192f14b00f62,Tablet Deep 44 Lite,508.56,0.7584,274.79,54.03
+d289f0ab-618a-4305-95a5-bafa431d029f,BudgetBrand_Beta,Industry 72 Smartwatch,581.27,91fb8925-f511-4438-8d89-2cedc1f31143,Smartwatch For 72 Ultra,648.89,0.8131,-67.62,-10.42
+38ab854c-9c2e-48de-aa4e-361753f8382b,BudgetBrand_Beta,Pull 48 Smartphone,332.74,61874fa9-5c09-4a5c-985d-fd17925814d9,Smartphone During 49,1169.43,0.7501,-836.69,-71.55
+98de8ebb-a3b5-4ece-a446-be72364c911a,StandardTech_Delta,Off 83 Pro Smartwatch,1302.4,9c78bade-8ec7-4ccb-bd9d-ef75113808db,Smartwatch Decide 82 Pro,1178.01,0.893,124.39,10.56
+3ba5cd2f-dea4-4c19-9024-3d723748967f,StandardTech_Delta,Against 7 Pro Smartwatch,614.75,2f1ef8dc-34f9-42b7-8580-a4ae9b72a9fe,Smartwatch Must 10 Pro,348.3,0.8494,266.45,76.5
+c9d6a63b-ca3c-4f5f-9bb5-c40c03cde2e3,BudgetBrand_Beta,Get 19X Smartwatch,384.74,30584d20-2711-4b60-93ac-d71bde03a536,Smartwatch Total 29X,396.07,0.8307,-11.33,-2.86
+83639007-5cae-4610-872c-1fe372c22a16,PremiumTech_Gamma,Economy 76 Smartphone,712.62,92070158-f277-4f63-ada5-84175e2ad32d,Smartphone Economy 57 Ultra,368.96,0.8379,343.66,93.14
+a6a27967-a79b-44b6-9a50-9fed1d4a3d81,PremiumTech_Gamma,Property 75 Pro Laptop,1081.38,a8be8d1f-4b1c-4df3-8865-b35ce79524eb,Laptop You 85 Pro,537.81,0.7726,543.57,101.07
+cfd01cbd-5f65-48ce-bd21-bc11be9d61ee,StandardTech_Delta,Reduce 33 Ultra Smartwatch,1051.17,e7dd93a5-2b51-4424-b595-459de5d20eae,Smartwatch Off 36 Ultra,1045.57,0.8039,5.6,0.54
+f0ede303-aa53-419c-9fa4-bb9f5a856750,PremiumTech_Gamma,Case 72 Max Laptop,467.58,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.8103,-124.97,-21.09
+279c658a-3676-4ce5-81e5-c9f693f277cc,PremiumTech_Gamma,Social 55 Lite Tablet,700.4,2cf6bf75-6a5e-4920-bf5a-e7e653a3dd5a,Tablet This 18 Lite,474.7,0.7776,225.7,47.55
+d85c16bd-6dda-4f8d-8ea6-0f4c39e58ff0,PremiumTech_Gamma,Realize 62 Lite Tablet,1837.77,b2414482-5198-44d8-8643-3603c92a7d7c,Tablet Ask 72 Lite,942.25,0.8259,895.52,95.04
+59dcabd0-56fe-4fb9-abe9-e2074f199ec0,BudgetBrand_Beta,Option 99 Pro Tablet,582.15,af2537f5-9d31-462a-bb5a-bb36ce7968b7,Tablet Dog 99 Pro,557.59,0.8122,24.56,4.4
+284c03d2-27d4-45b6-8d77-c5a0e222b6a6,BudgetBrand_Beta,Dinner 49 Pro Laptop,353.49,0bc6a71b-f25b-46a6-b89c-2ef6f3b93ebe,Laptop Dinner 80X,773.67,0.8136,-420.18,-54.31
+6a07f213-7129-4ec7-9b69-554d7c54535f,BudgetBrand_Beta,Somebody 80 Ultra Smartphone,262.35,2bb24cbc-9c79-4cdb-b4c8-836118e824e9,Smartphone Eight 90 Ultra,1533.97,0.8356,-1271.62,-82.9
+0e0630cd-996d-4c50-bc04-a168652ffb49,BudgetBrand_Beta,Explain 28X Smartwatch,323.75,30584d20-2711-4b60-93ac-d71bde03a536,Smartwatch Total 29X,396.07,0.793,-72.32,-18.26
+4f6e274b-deda-4027-a550-f74a1422373f,StandardTech_Delta,Road 47 Lite Laptop,590.04,5f44b716-b6e5-4d9a-b150-07d2a54427ec,Laptop Because 33 Lite,742.89,0.8315,-152.85,-20.58
+59e1ac09-5970-4859-86b6-e4ade7ea8d5a,PremiumTech_Gamma,Skill 44 Ultra Laptop,1211.14,081190e9-fa1d-4ded-bdc8-07a2addaa3b6,Laptop First 44 Pro,479.84,0.8027,731.3,152.4
+171dabf9-daf4-41a7-ba34-d2e8dd3f7d7e,PremiumTech_Gamma,Main 58 Lite Smartphone,552.02,a28defe3-9bf0-4273-9247-6f57a5e5a5ab,Smartphone They 47 Lite,765.17,0.8422,-213.15,-27.86
+79c2d2e4-9ae1-4991-924f-93ff30307633,BudgetBrand_Beta,Possible 77 Ultra Laptop,562.8,bb468c13-f28a-430b-932d-a8fe73fe7e1d,Laptop Exist 77 Max,963.72,0.7731,-400.92,-41.6
+990f0c5b-adcc-4daf-969f-3ab3c6435300,StandardTech_Delta,Among 32 Lite Smartwatch,411.14,2dd93719-f8d9-4f33-86d9-03c0ad987301,Smartwatch Might 64 Lite,474.02,0.8933,-62.88,-13.27
+caaa5bbe-a4bb-4962-a06e-0e1c8f158449,BudgetBrand_Beta,Goal 11 Lite Smartwatch,359.84,19108be5-8ce2-4ea3-9b20-a56edc815fe7,Smartwatch Challenge 55 Lite,526.47,0.7634,-166.63,-31.65
+836b15c7-e7c2-45da-b306-958845d5a68d,PremiumTech_Gamma,Area 83 Pro Smartwatch,1142.24,35951ffd-7931-40ce-a8c3-47d0ab229d1d,Smartwatch People 83 Pro,622.8,0.8274,519.44,83.4
+ca97ebf5-55d5-46af-a663-d2cdb6f6dbf1,StandardTech_Delta,Morning 48 Lite Smartwatch,1164.51,2c2cd22b-a568-45c6-812a-1f9b15969802,Smartwatch More 20 Lite,970.07,0.8306,194.44,20.04
+785ac5d0-df92-4621-a3f4-c69d0534a101,StandardTech_Delta,Need 47 Pro Smartphone,704.33,99b49350-af2b-49b4-99ac-d1584d3485c5,Smartphone Whatever 49 Pro,418.02,0.834,286.31,68.49
+0aba590e-e2c3-48aa-b310-7475ca862225,BudgetBrand_Beta,Court 18 Lite Smartwatch,911.36,2c2cd22b-a568-45c6-812a-1f9b15969802,Smartwatch More 20 Lite,970.07,0.7979,-58.71,-6.05
+1a43db54-523a-4993-8b34-46bc8ba435cc,StandardTech_Delta,Subject 67 Max Laptop,332.54,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.8225,-260.01,-43.88
+f2e6195f-732e-4016-add7-02c92747b93c,BudgetBrand_Beta,Allow 19 Max Laptop,724.31,334477eb-56b0-4052-b2f7-5350f9a732dc,Laptop Call 19 Max,856.05,0.8676,-131.74,-15.39
+7dbf4bc1-ffa6-43d0-aa9e-5c8db1a8b71f,BudgetBrand_Beta,Money 67 Max Tablet,974.88,4fa83870-8547-4ee1-9e06-d96aa3027b21,Tablet Pay 87 Max,597.57,0.8317,377.31,63.14
+f7b217c7-ae92-4a71-8f7d-cb431679742f,PremiumTech_Gamma,Decision 16 Pro Tablet,787.14,3ba4f2ba-9450-4024-bdb5-8d062621d32d,Tablet Into 16,860.72,0.8726,-73.58,-8.55
+cb2fafa3-2c91-4a7c-a340-4f08b34191b8,StandardTech_Delta,Through 41 Tablet,1078.4,e61415dd-5251-4645-8b94-cf8d9145aa38,Tablet Realize 48,687.48,0.7868,390.92,56.86
+77a7e8b7-5e70-465f-9280-c5aa8dd4595b,StandardTech_Delta,High 66 Max Smartwatch,1108.84,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.8453,373.14,50.72
+6929de73-8693-4d9d-ba89-cbebb807d78a,PremiumTech_Gamma,Suggest 71 Smartphone,707.74,74d9d1f5-0877-4804-bfde-98140ec0ad4b,Smartphone Until 73 Max,267.38,0.7818,440.36,164.69
+96792482-a3c9-48e4-8d22-38e6c7bf4fbc,StandardTech_Delta,Specific 53 Lite Smartwatch,742.05,0f5449d1-910a-4ebf-a909-3889e42cfe33,Smartwatch North 35 Lite,370.92,0.7782,371.13,100.06
+b87b6384-9fdd-4e2e-a8a2-b7ad2bd3cdcd,BudgetBrand_Beta,Car 81 Smartphone,515.39,608bb508-69e4-4d26-92d4-7ec76a77982b,Smartphone Treat 81 Lite,449.12,0.7626,66.27,14.76
+35f789bc-a6b0-4458-83c0-7d4393a74792,BudgetBrand_Beta,Week 78 Lite Smartwatch,929.53,13365c0c-82ff-4f2e-878f-07cf170fa87b,Smartwatch Despite 89 Lite,957.84,0.7924,-28.31,-2.96
+fcef1972-bbf4-43ce-91be-b80eb7e6a14c,PremiumTech_Gamma,Into 39 Pro Smartwatch,1056.48,2c435667-7b87-4b4a-8afb-c4fe531f04af,Smartwatch Establish 39 Pro,541.3,0.9473,515.18,95.17
+d7c4fe9c-e1e0-4ffc-98f6-fd7f7eb162f1,PremiumTech_Gamma,Until 40 Max Laptop,919.9,64087ac9-fbf6-46af-b537-e85e53cdc93f,Laptop Entire 28 Max,842.42,0.8224,77.48,9.2
+20f0156a-1e6a-4628-9c6d-52d5ae2e9af9,BudgetBrand_Beta,Or 25 Smartphone,478.27,2f576e77-7148-4007-8faf-26b4dc63df5e,Smartphone Next 25 Lite,707.67,0.8549,-229.4,-32.42
+5e4cb287-0442-41db-90d4-ea6779928faa,BudgetBrand_Beta,Practice 95 Max Smartwatch,843.01,05776108-3166-4c94-bbb2-4366704fe1a8,Smartwatch Class 90 Max,978.48,0.8101,-135.47,-13.84
+50521700-6077-46a3-8685-abaa7a768555,PremiumTech_Gamma,Population 61 Pro Smartwatch,818.5,27cb6f2a-8da0-4097-be0f-051b1b66b5a9,Smartwatch Population 84 Lite,708.53,0.8275,109.97,15.52
+594b2a3a-7ad4-45a1-9129-950d7d2f4e58,PremiumTech_Gamma,Open 39 Ultra Smartwatch,457.44,e7dd93a5-2b51-4424-b595-459de5d20eae,Smartwatch Off 36 Ultra,1045.57,0.8454,-588.13,-56.25
+bf519362-41a6-4fed-a7ed-c8d8713f8f8c,PremiumTech_Gamma,Child 38 Ultra Tablet,843.02,cac8d87e-a689-407f-b60b-4f875dd8effc,Tablet After 30 Ultra,610.68,0.795,232.34,38.05
+3e11bafe-3d41-46fe-963a-8617bdab07e7,PremiumTech_Gamma,Measure 28 Pro Smartwatch,1360.28,30584d20-2711-4b60-93ac-d71bde03a536,Smartwatch Total 29X,396.07,0.7638,964.21,243.44
+bd1a8f4b-88ff-4d40-bb72-c86d92fa675f,BudgetBrand_Beta,Coach 53 Lite Smartphone,343.49,2cae93a2-89d7-46ef-a62d-7221a65d958e,Smartphone Again 53 Lite,510.31,0.8529,-166.82,-32.69
+2faabe0b-b7f6-4cdf-81dc-1c60a5f60735,StandardTech_Delta,Of 68 Max Smartphone,897.91,74d9d1f5-0877-4804-bfde-98140ec0ad4b,Smartphone Until 73 Max,267.38,0.8909,630.53,235.82
+725d4259-3c4b-4eec-a231-ee7342c2d2eb,StandardTech_Delta,Before 52 Smartphone,1098.83,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.9061,575.75,110.07
+28e333b6-4e8a-4c4b-b724-20411e43fbd2,PremiumTech_Gamma,Some 35 Lite Laptop,698.79,5f44b716-b6e5-4d9a-b150-07d2a54427ec,Laptop Because 33 Lite,742.89,0.8775,-44.1,-5.94
+22319050-f515-4494-b818-cfd33889936a,BudgetBrand_Beta,Into 88X Smartphone,601.79,e2ed8686-b334-42cb-9a3f-0ad169a9aff9,Smartphone Whole 89X,615.37,0.9299,-13.58,-2.21
+ae2ae341-3f59-44f2-8309-3b6e37e9d2e2,PremiumTech_Gamma,Mean 20X Smartphone,687.33,b6ddbd11-ae86-4837-8cc1-02507edd8483,Smartphone Almost 21X,598.54,0.8149,88.79,14.83
+41241bb4-655c-4508-8592-bfa5b928e23f,BudgetBrand_Beta,Benefit 66 Lite Tablet,625.86,8a3c8743-a808-44f2-92a8-080920d19fc0,Tablet Just 69 Lite,480.33,0.7958,145.53,30.3
+fc737d92-11ab-4d11-a4eb-8000ef40d162,StandardTech_Delta,Technology 1 Max Smartphone,564.42,a9d06567-c1e1-48aa-ac96-af2754614433,Smartphone All 5 Max,772.59,0.7908,-208.17,-26.94
+a55871e3-bab2-477d-ba74-0cc8a43afb7a,BudgetBrand_Beta,World 61 Max Smartphone,406.04,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.8221,-117.04,-22.38
+882ccd1e-6c93-4791-8b60-c511b8168aeb,PremiumTech_Gamma,By 23X Tablet,652.92,55fc0f2b-a509-49f1-8505-d91df28bffb9,Tablet Number 17X,1414.24,0.7748,-761.32,-53.83
+6b535a19-a902-473f-8f39-f648083f64c3,BudgetBrand_Beta,Hundred 30 Max Smartphone,758.36,9d741bb0-d9c0-476f-a26c-fccce35bba6d,Smartphone Different 30 Max,1201.25,0.9223,-442.89,-36.87
+b523c0de-db87-429c-8cfd-0fc139b02e2a,StandardTech_Delta,Keep 53 Tablet,421.81,cbd431cc-ea7a-4c21-a1a1-a29c5228ed8d,Tablet Half 58,547.98,0.7842,-126.17,-23.02
+548c1d84-340d-4049-8147-65063e2bf9c9,BudgetBrand_Beta,Charge 60 Max Tablet,470.61,400035f0-df7d-4dd7-a36e-16089acb394a,Tablet Let 60 Max,858.73,0.8108,-388.12,-45.2
+ffe3f366-bf33-4a15-9e08-6f20bdd151b0,BudgetBrand_Beta,Sort 76 Ultra Smartwatch,396.29,9c3eb2d5-91e1-4a96-b6f7-2255c01f36bf,Smartwatch Side 76 Ultra,655.87,0.8515,-259.58,-39.58
+6ae66582-b852-43cd-9442-b5e695831d58,StandardTech_Delta,Who 27 Max Smartphone,959.08,55bbfd22-c9a8-4bdd-b5b2-5ed1af1b5316,Smartphone Up 15 Max,484.88,0.8215,474.2,97.8
+c36b9a0a-41e0-4a89-966a-9ce7af521b94,BudgetBrand_Beta,Find 20 Max Smartphone,595.04,a9d06567-c1e1-48aa-ac96-af2754614433,Smartphone All 5 Max,772.59,0.8046,-177.55,-22.98
+116658ce-3b3f-4800-a175-a9c3d7b102a9,PremiumTech_Gamma,Need 5 Max Tablet,1135.74,2ad11fe8-7d1b-495e-b1a0-449dd703262f,Tablet Her 2 Max,1032.39,0.7937,103.35,10.01
+9dd43675-ef14-4064-aab0-7015a3422e50,PremiumTech_Gamma,Second 20X Smartwatch,569.02,f1337e7d-8a73-483e-a6ec-d1dcb75168f6,Smartwatch Nice 22X,503.58,0.7913,65.44,12.99
+446f64dd-5abc-46e5-90b1-e3eb409e7a80,StandardTech_Delta,Law 23 Pro Laptop,389.97,7dc42f12-fe9b-40e1-bca3-765350c76baa,Laptop Law 37 Ultra,624.63,0.771,-234.66,-37.57
+d3fbe043-af1d-4a1a-8ccb-235539d1c7ff,BudgetBrand_Beta,Stuff 51 Ultra Smartphone,1018.58,a535f9d7-43ff-4dea-bbd9-b01571127f4b,Smartphone Pretty 44 Ultra,705.09,0.7558,313.49,44.46
+b3eda8f1-026b-4383-a301-ec030e5d8c6a,PremiumTech_Gamma,Thus 11X Smartwatch,1120.68,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8336,184.16,19.66
+9112fbc0-3d8f-45f4-905f-9096299656e2,BudgetBrand_Beta,Despite 76 Lite Smartphone,263.16,c9070c97-3385-4b3b-a893-786da3fb6609,Smartphone Across 67 Lite,412.94,0.862,-149.78,-36.27
+3b6dca0d-6fe5-440b-9901-ef870dbf0caf,BudgetBrand_Beta,They 50X Smartwatch,875.63,a2bc372f-7412-4293-8729-4739614ff3d7,Smartwatch Present 47X,745.85,0.8808,129.78,17.4
+7d98302f-7357-41e5-be1a-1ba9c8969c5b,PremiumTech_Gamma,This 10 Pro Tablet,1921.07,7aaaf675-b807-4b46-8814-e14eb5bc1efc,Tablet Then 60 Pro,463.22,0.8035,1457.85,314.72
+c2e79a98-5c23-4d8d-b1da-35b94eea9db8,BudgetBrand_Beta,Class 49 Pro Smartphone,555.49,99b49350-af2b-49b4-99ac-d1584d3485c5,Smartphone Whatever 49 Pro,418.02,0.9131,137.47,32.89
+85671b58-926b-4fa5-be24-5fbffa698cd2,BudgetBrand_Beta,Once 12 Tablet,397.12,3ba4f2ba-9450-4024-bdb5-8d062621d32d,Tablet Into 16,860.72,0.7892,-463.6,-53.86
+13b11e59-c85c-4714-bbf6-95524cbc9044,PremiumTech_Gamma,Condition 88 Pro Laptop,1474.17,a8be8d1f-4b1c-4df3-8865-b35ce79524eb,Laptop You 85 Pro,537.81,0.7834,936.36,174.11
+550c2fe9-654c-41d9-b2e6-182801bb819c,StandardTech_Delta,Herself 33 Max Laptop,1202.64,64058e04-b393-4b2d-bf23-f095221a5dd0,Laptop Onto 34 Max,998.22,0.914,204.42,20.48
+3f8c1097-c4da-4c2e-9bff-a27915c1604f,BudgetBrand_Beta,Move 89 Max Smartphone,410.18,d36357b6-6f81-4f4f-b701-f7bb7bc67e1f,Smartphone High 82 Max,434.6,0.8582,-24.42,-5.62
+6e3255a8-cbd5-4c86-b739-36e954e38579,PremiumTech_Gamma,Really 86X Laptop,604.63,b11184e7-9c4c-47b3-acaf-3d2ff026a418,Laptop Maybe 89X,617.0,0.8015,-12.37,-2.0
+4fd80bbb-592c-4107-a444-d301baeb286b,BudgetBrand_Beta,Include 60 Ultra Smartphone,621.31,008ffab9-38c4-4b38-a8ae-57b9c262cad0,Smartphone Three 59 Ultra,586.46,0.8421,34.85,5.94
+cf685878-0b70-4933-8cde-1b6b1132567c,PremiumTech_Gamma,Gun 59 Smartwatch,1134.12,1c405045-4a22-4ae9-a2f9-cafe2eb23ca3,Smartwatch Such 79 Pro,767.14,0.7613,366.98,47.84
+2f383b43-a137-48e4-a7b1-3040cc39b925,PremiumTech_Gamma,Either 67 Ultra Smartphone,990.69,6c6d282b-69e0-4370-abf7-a5d01ccec1ef,Smartphone Simply 68 Ultra,380.89,0.9084,609.8,160.1
+224a66a6-ac0f-4801-95b2-4e1d97154633,BudgetBrand_Beta,Picture 50X Smartwatch,282.64,a2bc372f-7412-4293-8729-4739614ff3d7,Smartwatch Present 47X,745.85,0.8079,-463.21,-62.1
+2b0fbe44-49e6-4c22-89a0-b7eb398f569b,BudgetBrand_Beta,Beautiful 73 Lite Laptop,656.42,5f44b716-b6e5-4d9a-b150-07d2a54427ec,Laptop Because 33 Lite,742.89,0.7725,-86.47,-11.64
+929ecc92-4a11-4e44-8aea-1b8fb43cde0a,PremiumTech_Gamma,Later 22 Smartwatch,1160.39,757256f6-3677-45b4-a3a1-bcaa03113626,Smartwatch Probably 27,738.31,0.781,422.08,57.17
+44caa5a2-a1e5-48a2-93d2-28d424655c39,StandardTech_Delta,Science 17 Smartphone,614.28,39feb99c-3127-4148-bc7c-404ec422d03e,Smartphone Get 17 Lite,384.67,0.7754,229.61,59.69
+4e35da80-a027-4a18-a576-a4100d41ee47,PremiumTech_Gamma,Five 21 Ultra Tablet,893.2,384852b6-57f4-48e0-82a5-9d7b2bd3d971,Tablet Expect 26 Ultra,789.73,0.8585,103.47,13.1
+ae13591e-84fa-4c72-b9e7-a4f197fb613a,BudgetBrand_Beta,She 90X Laptop,794.22,b11184e7-9c4c-47b3-acaf-3d2ff026a418,Laptop Maybe 89X,617.0,0.7827,177.22,28.72
+f69777a1-59fe-4d53-a24f-ea4bbae1e137,BudgetBrand_Beta,Smile 20 Pro Smartphone,330.14,4282b6e4-6986-405a-9da3-f9cf4ed0730d,Smartphone Smile 82 Max,956.56,0.7666,-626.42,-65.49
+c76a8e0f-48f0-41f0-9b8b-38aeb89f3a92,PremiumTech_Gamma,Laugh 41 Ultra Smartwatch,1450.38,7466ef02-5e7b-42c8-a097-dedbefb3b939,Smartwatch Product 54 Ultra,561.07,0.7515,889.31,158.5
+6bbdb66f-9181-4091-96c6-f45cdc5e4e78,PremiumTech_Gamma,Avoid 68X Smartwatch,965.01,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8077,28.49,3.04
+373aedf8-431e-430f-8387-f74d1149d096,PremiumTech_Gamma,History 70 Lite Tablet,1704.0,8a3c8743-a808-44f2-92a8-080920d19fc0,Tablet Just 69 Lite,480.33,0.8028,1223.67,254.76
+271610c1-9db5-4283-89a3-c811895c4fde,PremiumTech_Gamma,Among 8X Smartwatch,732.73,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8899,-203.79,-21.76
+d5a386d9-c362-4810-a261-1b8d9620bee6,BudgetBrand_Beta,Fall 11 Lite Smartphone,504.45,39feb99c-3127-4148-bc7c-404ec422d03e,Smartphone Get 17 Lite,384.67,0.7921,119.78,31.14
+6f3a5115-ecb4-478c-9612-0aa63e9639ba,StandardTech_Delta,Rate 88 Lite Smartwatch,1224.62,5e072fb2-9919-4e91-96a2-6e585d316263,Smartwatch Rate 6 Lite,690.21,0.8638,534.41,77.43
+8468b74d-85e3-4de5-98c1-aad6f3f8dea4,StandardTech_Delta,Business 59 Lite Smartwatch,510.0,b5c43078-197d-405f-bb20-d1546ff98cf7,Smartwatch Work 74 Lite,1527.3,0.7855,-1017.3,-66.61
+7fe670f3-0e31-41ec-9c31-146482c299f0,BudgetBrand_Beta,Surface 55 Max Smartphone,777.38,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.7968,254.3,48.62
+bda3c162-3a78-464a-9d86-80cbb90800f3,PremiumTech_Gamma,Town 73 Pro Smartwatch,1196.09,1c405045-4a22-4ae9-a2f9-cafe2eb23ca3,Smartwatch Such 79 Pro,767.14,0.8113,428.95,55.92
+e0827f76-11a5-49b4-a6a3-02d6f43e8c48,BudgetBrand_Beta,Call 65 Pro Laptop,445.59,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.7592,-146.96,-24.8
+3e19fc1d-9f6a-4a65-bd54-da044dcd0009,BudgetBrand_Beta,Make 37 Lite Tablet,381.96,474d3a1a-695a-42da-ad14-e5bf848622e3,Tablet Experience 37 Lite,1358.0,0.9215,-976.04,-71.87
+6f5b09a6-0ff1-451f-915c-b31b97867b12,PremiumTech_Gamma,Itself 90 Lite Tablet,783.37,38aa76df-db6b-439b-b6dd-9529f704d72f,Tablet Then 89 Lite,749.74,0.9079,33.63,4.49
+459ee674-73e7-4042-916c-3b0a53853918,BudgetBrand_Beta,Recognize 17 Max Tablet,496.72,1c654aa2-c63c-421d-a443-5958eacf33a9,Tablet Sure 17 Max,671.34,0.8294,-174.62,-26.01
+7648776e-183f-4a70-bff6-579e8cd4b90a,StandardTech_Delta,Ever 23 Tablet,1313.75,55fc0f2b-a509-49f1-8505-d91df28bffb9,Tablet Number 17X,1414.24,0.7681,-100.49,-7.11
+ec93e596-2b01-4723-8cf6-97a57603c36c,BudgetBrand_Beta,Life 17 Max Smartwatch,879.35,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.8506,449.4,104.52
+3fc825ac-869b-400f-8c15-2a1be2789642,StandardTech_Delta,Positive 80 Max Tablet,371.41,60ddc7f1-2ce3-4822-9080-12b896c56fe7,Tablet Leave 82 Max,779.47,0.763,-408.06,-52.35
+8788dfed-78c0-4ed8-bdd4-ff21cf03f0c8,PremiumTech_Gamma,While 73X Smartphone,941.41,74d9d1f5-0877-4804-bfde-98140ec0ad4b,Smartphone Until 73 Max,267.38,0.849,674.03,252.09
+93608edf-382b-4b86-b2a3-2efdff138c80,PremiumTech_Gamma,Help 99 Smartphone,766.99,b40a9181-ac09-4db7-9908-6e477249f62c,Smartphone Possible 99 Pro,438.84,0.8223,328.15,74.78
+07388ba4-9770-43db-a9fa-97e25bd93609,PremiumTech_Gamma,Throughout 50 Lite Smartwatch,1522.29,2c2cd22b-a568-45c6-812a-1f9b15969802,Smartwatch More 20 Lite,970.07,0.8839,552.22,56.93
+2cf149cb-4f1e-4a37-8ac8-ad937e02921d,PremiumTech_Gamma,Score 90 Pro Smartphone,915.51,2bb24cbc-9c79-4cdb-b4c8-836118e824e9,Smartphone Eight 90 Ultra,1533.97,0.7564,-618.46,-40.32
+2afaab7b-51cb-49e5-bb7d-3ba158c88c48,PremiumTech_Gamma,Alone 24X Tablet,1098.31,7b2e60e1-6ae6-4480-8b70-4f97ded44617,Tablet Federal 28X,526.91,0.7791,571.4,108.44
+702f31e5-62cc-4604-8c53-644b0053f649,BudgetBrand_Beta,Provide 12 Max Smartwatch,557.68,fb267d27-5889-45c0-890d-7d2fceb7803e,Smartwatch While 8 Max,543.95,0.8135,13.73,2.52
+c9ea356a-7abf-4ebf-942c-b1ae19f738cb,PremiumTech_Gamma,Significant 54 Lite Smartwatch,644.07,bdc242a8-d1ed-4618-84da-c679d113b5ff,Smartwatch Above 54X,1257.02,0.8455,-612.95,-48.76
+5780be17-12fe-4c2b-9acf-42c5f3a02120,PremiumTech_Gamma,Treat 74 Smartwatch,451.75,b5c43078-197d-405f-bb20-d1546ff98cf7,Smartwatch Work 74 Lite,1527.3,0.809,-1075.55,-70.42
+e4aa786d-9d17-4218-bc3b-0de5981262ac,PremiumTech_Gamma,Conference 49 Lite Tablet,642.79,d743b5a8-9e15-4bcc-a6d1-37f60659010a,Tablet Other 94 Lite,432.84,0.7683,209.95,48.51
+31567f2a-cef7-4829-b63e-6ef4f8dfcc3a,PremiumTech_Gamma,Morning 74 Tablet,852.52,3ba58126-3ff6-4f41-9508-2801e3be7ca0,Tablet Own 74 Max,484.71,0.7698,367.81,75.88
+ea074d80-ba23-4c22-a92a-7b9751db1a37,StandardTech_Delta,Card 6 Ultra Smartphone,580.72,b061c6ff-7541-42e8-b8cb-57ff586b3c22,Smartphone Become 69 Ultra,300.89,0.7749,279.83,93.0
+032a461a-df9b-4c1f-aacb-1f6d7549c9f9,StandardTech_Delta,Surface 9 Ultra Smartwatch,514.79,2f1ef8dc-34f9-42b7-8580-a4ae9b72a9fe,Smartwatch Must 10 Pro,348.3,0.7513,166.49,47.8
+19da8262-c790-4dc5-900c-0af71b0ae22e,PremiumTech_Gamma,Stop 90 Ultra Smartwatch,611.32,05776108-3166-4c94-bbb2-4366704fe1a8,Smartwatch Class 90 Max,978.48,0.7603,-367.16,-37.52
+567e642e-052d-4b9a-9f58-4603e5a3d8e9,PremiumTech_Gamma,Responsibility 89 Lite Smartphone,937.25,f62ecf88-5c29-450b-810b-fc29be9cafcf,Smartphone Itself 98 Lite,605.45,0.8434,331.8,54.8
+be64ac2a-f966-41a5-8cec-495b226716e3,StandardTech_Delta,Television 39 Ultra Tablet,517.45,cac8d87e-a689-407f-b60b-4f875dd8effc,Tablet After 30 Ultra,610.68,0.7577,-93.23,-15.27
+c26e2706-7c05-4799-bdae-8eff683c510e,BudgetBrand_Beta,Level 42 Lite Tablet,336.42,7db8ed71-40a3-423b-b21a-92403321cbb0,Tablet Contain 42 Lite,590.52,0.7871,-254.1,-43.03
+86379f04-d9ee-4dc9-87cf-eca822b9f24c,PremiumTech_Gamma,Name 48 Ultra Tablet,727.57,e61415dd-5251-4645-8b94-cf8d9145aa38,Tablet Realize 48,687.48,0.7905,40.09,5.83
+7d2120ad-5f59-4b4d-bdef-a7ba07d2fd4d,BudgetBrand_Beta,Apply 47X Smartwatch,433.11,a2bc372f-7412-4293-8729-4739614ff3d7,Smartwatch Present 47X,745.85,0.8433,-312.74,-41.93
+bfbbeab3-4237-4962-a4fd-6c34d6707a21,BudgetBrand_Beta,Phone 58 Ultra Tablet,443.57,008ffab9-38c4-4b38-a8ae-57b9c262cad0,Smartphone Three 59 Ultra,586.46,0.7558,-142.89,-24.36
+21df5609-e959-437f-b95e-6f2b02472360,BudgetBrand_Beta,Radio 29 Max Smartwatch,386.1,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.7927,-43.85,-10.2
+4082fcda-7580-44e9-9945-0186da018d29,PremiumTech_Gamma,Radio 23 Ultra Tablet,1990.27,7fee16c1-dba1-47ce-80ce-9afc2ab9aa52,Tablet Radio 67X,1213.56,0.7845,776.71,64.0
+d6e18109-d7e1-44e6-b76b-9723a9902071,PremiumTech_Gamma,Discover 60X Smartphone,868.87,1d2fed2a-485f-4888-9e23-da4b9e21741f,Smartphone Recognize 67X,481.23,0.75,387.64,80.55
+a6c681b0-e472-4be5-b3c2-944ab60a3dcc,BudgetBrand_Beta,House 72 Max Smartwatch,358.19,91fb8925-f511-4438-8d89-2cedc1f31143,Smartwatch For 72 Ultra,648.89,0.8127,-290.7,-44.8
+a91883fc-6772-4e9f-999b-c859cf5e0f0b,PremiumTech_Gamma,Fire 25 Lite Smartphone,1034.17,2f576e77-7148-4007-8faf-26b4dc63df5e,Smartphone Next 25 Lite,707.67,0.8962,326.5,46.14
+bc9a7998-6365-4c2a-a793-cb096b271eff,BudgetBrand_Beta,Front 88X Tablet,486.35,a812cf1b-69b3-4bf2-9dd0-9e342b4088da,Tablet Within 66X,1136.44,0.7942,-650.09,-57.2
+d86d655d-4cd9-4164-81df-62f45bc677ca,PremiumTech_Gamma,Also 75 Pro Smartphone,579.75,57f9f3a7-6193-4947-b63f-56acbfeeb533,Smartphone Despite 65 Pro,632.34,0.8415,-52.59,-8.32
+a7890770-55ec-424a-a64b-9b37ae01a122,BudgetBrand_Beta,Conference 85 Lite Tablet,352.98,38aa76df-db6b-439b-b6dd-9529f704d72f,Tablet Then 89 Lite,749.74,0.8186,-396.76,-52.92
+787515b9-1e26-4d31-99e9-275876b90436,StandardTech_Delta,Behind 29 Max Smartwatch,518.76,30584d20-2711-4b60-93ac-d71bde03a536,Smartwatch Total 29X,396.07,0.848,122.69,30.98
+c90394ea-7d54-4c82-a88f-3435c3b534db,PremiumTech_Gamma,Cost 41 Lite Smartphone,1222.25,54f90429-a7de-42cc-9da4-f4a70c3ce284,Smartphone Four 40 Lite,862.63,0.8386,359.62,41.69
+b18ad67d-39ec-4ca1-bfb2-df47bbcd6c18,BudgetBrand_Beta,Decision 94 Tablet,572.54,d743b5a8-9e15-4bcc-a6d1-37f60659010a,Tablet Other 94 Lite,432.84,0.7812,139.7,32.28
+6744acd4-cfdf-46f9-ab0f-827ce82a3879,BudgetBrand_Beta,Should 67 Pro Laptop,987.01,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.773,394.46,66.57
+b0937085-0c59-41f8-850d-cbfed60bf603,StandardTech_Delta,Always 49 Pro Smartwatch,604.35,bdcbfffc-cdfb-44e9-96cb-dafb59bb8900,Smartwatch Nearly 54 Pro,320.06,0.8803,284.29,88.82
+e90d21cb-7f11-4a36-8c52-d2710a167e18,BudgetBrand_Beta,Still 14 Lite Smartphone,313.06,39feb99c-3127-4148-bc7c-404ec422d03e,Smartphone Get 17 Lite,384.67,0.8562,-71.61,-18.62
+198d13a4-0cd2-4e43-b6da-e194439db29d,PremiumTech_Gamma,Several 93X Smartwatch,2288.05,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.9026,1351.53,144.31
+62be4009-d5f0-4b6a-8596-da7574dfb83f,PremiumTech_Gamma,Pretty 35X Smartwatch,647.41,57076494-05f4-449b-af10-b6ccdcaa5994,Smartwatch Particularly 57X,472.63,0.8243,174.78,36.98
+da143a47-7823-41d9-994d-f188816ce054,PremiumTech_Gamma,Meet 45 Ultra Tablet,621.3,cac8d87e-a689-407f-b60b-4f875dd8effc,Tablet After 30 Ultra,610.68,0.7842,10.62,1.74
+a4b0718e-8ced-4707-b903-4b6581c61eeb,PremiumTech_Gamma,Mission 22 Lite Smartphone,685.26,610114f4-2322-4464-ad6d-84efd4d9a0ae,Smartphone Could 26 Lite,918.54,0.7927,-233.28,-25.4
+7f53dc0a-fb0d-4cda-9e63-926150e96888,PremiumTech_Gamma,Human 52X Laptop,840.35,1b552618-e57e-42d3-a3dd-e733b225574e,Laptop Be 59X,1059.16,0.7522,-218.81,-20.66
+b8b818cf-be15-4187-b783-e1d5d26404b9,BudgetBrand_Beta,Growth 46 Lite Tablet,377.59,2cf6bf75-6a5e-4920-bf5a-e7e653a3dd5a,Tablet This 18 Lite,474.7,0.7845,-97.11,-20.46
+5682d038-b77f-49b9-b0c9-c51fc80b2af7,StandardTech_Delta,It 14 Max Smartphone,1334.7,55bbfd22-c9a8-4bdd-b5b2-5ed1af1b5316,Smartphone Up 15 Max,484.88,0.898,849.82,175.26
+bb01b2a5-2c74-4800-941c-23fab11af726,PremiumTech_Gamma,Moment 1 Lite Smartwatch,736.98,2c2cd22b-a568-45c6-812a-1f9b15969802,Smartwatch More 20 Lite,970.07,0.8009,-233.09,-24.03
+9be702ab-fac0-4fc4-ab2d-9ccc6279403c,StandardTech_Delta,Teacher 17 Smartwatch,1253.02,bd90b81a-fbe0-46b8-ae0f-65a82a131c1f,Smartwatch See 15,527.07,0.8154,725.95,137.73
+29330fc4-c918-4346-800c-200c4458b006,PremiumTech_Gamma,Necessary 14 Lite Tablet,1106.88,7237e20d-62fe-4cae-997e-b35599870266,Tablet Far 14 Lite,646.83,0.8257,460.05,71.12
+1a3c2131-73dd-4bc6-9064-05a85bd29cb1,BudgetBrand_Beta,Few 88 Ultra Laptop,756.36,91b72a5c-10dd-4f06-b594-6de4ad9e392f,Laptop Base 87 Ultra,524.48,0.8242,231.88,44.21
+e9572bc2-39bd-4bd6-9479-cc36716ca1f2,PremiumTech_Gamma,Impact 54 Pro Laptop,856.23,2482e8d1-03d3-4907-8e02-8d6018ef9a28,Laptop Impact 31X,862.11,0.7691,-5.88,-0.68
+27a158a0-efff-42f4-b5ae-329d77617d80,PremiumTech_Gamma,Culture 23X Smartwatch,541.63,16386137-69f3-4b2d-8580-dac20818c965,Smartwatch Culture 77 Pro,410.0,0.803,131.63,32.1
+c8b648e0-12a8-40c5-9bab-7f4a8cd74c27,PremiumTech_Gamma,Among 20 Pro Smartphone,1544.21,66c67afa-057f-41df-a3af-85416eb194b8,Smartphone Single 20 Pro,943.49,0.9179,600.72,63.67
+a9d049dc-369e-4af8-a226-49ee38a06ffe,BudgetBrand_Beta,Second 41 Lite Smartphone,297.28,54f90429-a7de-42cc-9da4-f4a70c3ce284,Smartphone Four 40 Lite,862.63,0.8539,-565.35,-65.54
+ab3f8d22-1d5e-4aee-8240-f59aa6388854,PremiumTech_Gamma,Glass 43 Lite Smartphone,904.64,a28defe3-9bf0-4273-9247-6f57a5e5a5ab,Smartphone They 47 Lite,765.17,0.8192,139.47,18.23
+0b39dccf-7c9f-4bc3-b210-045a823c7ef9,PremiumTech_Gamma,You 15 Ultra Smartwatch,2329.72,bd90b81a-fbe0-46b8-ae0f-65a82a131c1f,Smartwatch See 15,527.07,0.9068,1802.65,342.01
+10c2c2e5-a07e-4fb1-81e0-6ad888802d4d,PremiumTech_Gamma,Fine 84 Ultra Smartwatch,496.44,e7dd93a5-2b51-4424-b595-459de5d20eae,Smartwatch Off 36 Ultra,1045.57,0.8265,-549.13,-52.52
+12767d13-f093-4776-9116-d014a5850828,PremiumTech_Gamma,Develop 86 Lite Smartwatch,873.13,13365c0c-82ff-4f2e-878f-07cf170fa87b,Smartwatch Despite 89 Lite,957.84,0.806,-84.71,-8.84
+4b83b570-8bb4-495a-9976-b2bacc27f386,PremiumTech_Gamma,With 57X Laptop,1042.09,1b552618-e57e-42d3-a3dd-e733b225574e,Laptop Be 59X,1059.16,0.894,-17.07,-1.61
+12b99a50-8cb6-41f0-a509-6396761579e7,StandardTech_Delta,Remain 73 Lite Tablet,329.11,b2414482-5198-44d8-8643-3603c92a7d7c,Tablet Ask 72 Lite,942.25,0.798,-613.14,-65.07
+27035b27-958c-4936-b186-78ce4e40bfba,StandardTech_Delta,Easy 13 Lite Smartphone,773.43,39feb99c-3127-4148-bc7c-404ec422d03e,Smartphone Get 17 Lite,384.67,0.8172,388.76,101.06
+d71173e4-46d4-4d41-afa5-d3b0a40dfea5,PremiumTech_Gamma,Others 73 Lite Smartwatch,560.32,b5c43078-197d-405f-bb20-d1546ff98cf7,Smartwatch Work 74 Lite,1527.3,0.8689,-966.98,-63.31
+47d6723c-d77f-4eeb-94fc-3a5d9b4bf377,BudgetBrand_Beta,Here 18 Ultra Smartwatch,339.88,c56f05e6-6282-4d61-bfbb-ff57b6f56f1c,Smartwatch Many 24 Ultra,442.3,0.8566,-102.42,-23.16
+eafb9f20-783c-41eb-a35a-11f25c7af83d,PremiumTech_Gamma,Sort 63 Lite Tablet,730.73,b2414482-5198-44d8-8643-3603c92a7d7c,Tablet Ask 72 Lite,942.25,0.7576,-211.52,-22.45
+4603c9ee-d463-4183-a231-72118578b1c6,PremiumTech_Gamma,Look 6 Max Smartphone,1158.62,a9d06567-c1e1-48aa-ac96-af2754614433,Smartphone All 5 Max,772.59,0.8223,386.03,49.97
+21d8b96a-62ad-4157-a0d2-759a3ad51382,PremiumTech_Gamma,Much 34X Laptop,1422.2,883d9b03-de04-4086-83a2-9acd4cb50736,Laptop A 33X,744.85,0.8835,677.35,90.94
+9d6022c5-e6cf-4bd8-b9d2-90012d6b8a4e,PremiumTech_Gamma,Boy 3 Tablet,1553.46,b75c3825-1c0f-487f-ab01-bba74b814a84,Tablet There 4,691.81,0.7601,861.65,124.55
+01667221-3063-4e7f-81ff-81d1689d1205,PremiumTech_Gamma,Whatever 98 Ultra Tablet,1843.62,c73e69e9-9806-4315-8e62-665f476a3991,Tablet Official 95 Ultra,1050.88,0.8704,792.74,75.44
+cde5c35a-b011-4b0a-b496-51d6a79055b0,BudgetBrand_Beta,Security 96 Pro Tablet,237.6,7cc34e98-df39-4fa5-8e96-cc5e574aa942,Tablet Buy 96,391.23,0.7624,-153.63,-39.27
+ae3c2ce6-fde6-449b-868b-22af9ca4364d,PremiumTech_Gamma,Four 53 Smartphone,493.0,f9e34f60-3fd8-427f-a755-b655d9162e44,Smartphone Present 53 Lite,1052.47,0.9017,-559.47,-53.16
+93e0f235-4e80-410b-bd0e-e0b640f7924b,PremiumTech_Gamma,Industry 97 Lite Smartphone,617.17,f62ecf88-5c29-450b-810b-fc29be9cafcf,Smartphone Itself 98 Lite,605.45,0.8797,11.72,1.94
+8222cd7f-36e6-4a85-99ab-dc15296b67bf,StandardTech_Delta,Guy 91 Tablet,669.64,ac13b249-90d2-4d54-bd22-f7fca8eb2ba6,Tablet Mind 91,670.76,0.7904,-1.12,-0.17
+6f74e55d-99a9-4f6a-ad05-473278bf46fa,BudgetBrand_Beta,Institution 44X Smartwatch,927.51,bdc242a8-d1ed-4618-84da-c679d113b5ff,Smartwatch Above 54X,1257.02,0.7987,-329.51,-26.21
+49560c36-8560-4e8a-a7fb-19979d2cd944,PremiumTech_Gamma,Behavior 9 Ultra Smartphone,1862.44,b061c6ff-7541-42e8-b8cb-57ff586b3c22,Smartphone Become 69 Ultra,300.89,0.8009,1561.55,518.98
+3d3fec1b-5c17-4bb5-893b-4d72ac8cdcaf,BudgetBrand_Beta,Summer 67 Max Tablet,452.16,a388ca32-68d2-4992-81b1-c62616a48bfa,Tablet Thing 76 Max,977.76,0.7659,-525.6,-53.76
+f69a0539-58f4-4098-991c-c524953b0f1f,BudgetBrand_Beta,Administration 95 Lite Tablet,473.39,d743b5a8-9e15-4bcc-a6d1-37f60659010a,Tablet Other 94 Lite,432.84,0.8619,40.55,9.37
+b1b68ecd-4009-45ce-932c-3ec9cb1b8eff,PremiumTech_Gamma,Baby 65 Pro Smartwatch,1066.19,b69d2f48-3653-4588-afd5-8fe765c62548,Smartwatch Little 32 Pro,431.52,0.806,634.67,147.08
+114b3c79-4200-49f5-9dc3-c26e7b62659e,StandardTech_Delta,Level 49 Pro Smartphone,691.33,99b49350-af2b-49b4-99ac-d1584d3485c5,Smartphone Whatever 49 Pro,418.02,0.8919,273.31,65.38
+436ae2bb-d509-4e07-b368-d836027d3808,StandardTech_Delta,Idea 82 Smartphone,759.71,4b26f0a3-33b1-4ca4-b74d-34f5caf07226,Smartphone Idea 78 Pro,1276.76,0.8319,-517.05,-40.5
+f4adfa22-ad02-45f5-9417-c2f9eb91731a,PremiumTech_Gamma,Evidence 27 Ultra Tablet,670.57,850ef0ad-d872-472e-a5b4-a1ae3b41c943,Tablet Body 27 Ultra,586.3,0.7913,84.27,14.37
+dab51d55-5d75-403c-9f4f-af10c08fe6d7,PremiumTech_Gamma,Event 24 Lite Laptop,1986.62,5f44b716-b6e5-4d9a-b150-07d2a54427ec,Laptop Because 33 Lite,742.89,0.757,1243.73,167.42
+581993cc-41f9-494a-8f5d-337fee8d5daa,PremiumTech_Gamma,Maybe 81 Lite Laptop,1366.61,b11184e7-9c4c-47b3-acaf-3d2ff026a418,Laptop Maybe 89X,617.0,0.7985,749.61,121.49
+2514c7ce-f4e3-4f7b-a1b7-e3d876b874d3,StandardTech_Delta,Statement 37 Max Tablet,1150.12,3ba58126-3ff6-4f41-9508-2801e3be7ca0,Tablet Own 74 Max,484.71,0.8049,665.41,137.28
+20029d9f-05e9-4407-9aad-a0b12f132a6d,StandardTech_Delta,See 35 Lite Smartwatch,1255.81,0f5449d1-910a-4ebf-a909-3889e42cfe33,Smartwatch North 35 Lite,370.92,0.9125,884.89,238.57
+7922b440-e0f1-444c-afd1-b5881054b2d5,BudgetBrand_Beta,Should 31 Ultra Laptop,451.88,ec6dd411-078a-479e-9736-c320a19c7caf,Laptop Population 33 Ultra,523.65,0.853,-71.77,-13.71
+27c00f89-9e3b-41b3-8330-125c1a9b0d42,BudgetBrand_Beta,Official 7 Ultra Smartphone,475.24,6c6d282b-69e0-4370-abf7-a5d01ccec1ef,Smartphone Simply 68 Ultra,380.89,0.7768,94.35,24.77
+5b59f28e-a9de-4b26-88ff-eab0075072d6,BudgetBrand_Beta,Become 84 Ultra Smartwatch,585.55,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8249,-350.97,-37.48
+e1d55f85-6967-4586-b046-30085fa72012,StandardTech_Delta,Across 89 Smartwatch,1019.72,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.9355,83.2,8.88
+c3b8c80f-8440-4e98-bd53-ec43a0152b5b,PremiumTech_Gamma,Option 56 Lite Laptop,645.41,5f44b716-b6e5-4d9a-b150-07d2a54427ec,Laptop Because 33 Lite,742.89,0.7647,-97.48,-13.12
+b71714cd-2002-41bb-84e9-f8fb4838a888,PremiumTech_Gamma,Public 59 Lite Smartwatch,1162.34,1c405045-4a22-4ae9-a2f9-cafe2eb23ca3,Smartwatch Such 79 Pro,767.14,0.7671,395.2,51.52
+c9254bb5-4fc3-4d4e-ab95-0c1d578799d9,PremiumTech_Gamma,Left 94 Max Smartphone,1903.08,700e0efc-e4ff-431a-9b86-ea6954231dbe,Smartphone Today 98 Max,729.39,0.7824,1173.69,160.91
+8b0ea0b9-1246-4474-a475-c0eec6913069,PremiumTech_Gamma,Successful 64 Ultra Smartwatch,1860.79,e7dd93a5-2b51-4424-b595-459de5d20eae,Smartwatch Off 36 Ultra,1045.57,0.8446,815.22,77.97
+95aeb18b-46ae-4e06-8b5d-2b592ad820ca,PremiumTech_Gamma,Fire 26 Ultra Smartwatch,1148.13,c56f05e6-6282-4d61-bfbb-ff57b6f56f1c,Smartwatch Many 24 Ultra,442.3,0.8203,705.83,159.58
+3fac4317-16e8-47b0-8552-f3c55f13fb98,BudgetBrand_Beta,Call 51X Tablet,717.15,51facefa-d6f8-4f7a-82fa-1da878308631,Tablet Range 46X,442.1,0.784,275.05,62.21
+a502dc4b-5b03-44d8-8f4d-6c400f5f9707,StandardTech_Delta,Coach 64 Max Laptop,870.1,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.752,277.55,46.84
+2fc6c4e6-9113-4d7e-b095-26217d76ab58,PremiumTech_Gamma,Risk 49 Ultra Tablet,567.06,6b7f0864-aff5-4774-b5d5-f4e513893a70,Tablet Despite 51 Ultra,494.94,0.755,72.12,14.57
+3d211daf-9ec5-405d-86a9-05985d340833,PremiumTech_Gamma,Everyone 70 Ultra Tablet,1113.69,3ba58126-3ff6-4f41-9508-2801e3be7ca0,Tablet Own 74 Max,484.71,0.783,628.98,129.76
+277529a2-8d2c-4e83-8407-26547f5f61aa,PremiumTech_Gamma,Full 93 Ultra Smartphone,957.51,2bb24cbc-9c79-4cdb-b4c8-836118e824e9,Smartphone Eight 90 Ultra,1533.97,0.9074,-576.46,-37.58
+33bb7382-0801-4e83-9f9d-39102dbb45bd,StandardTech_Delta,Position 37 Lite Tablet,1232.21,474d3a1a-695a-42da-ad14-e5bf848622e3,Tablet Experience 37 Lite,1358.0,0.7749,-125.79,-9.26
+0c90e028-4185-400d-971d-f5fdb38950ce,PremiumTech_Gamma,Both 63X Laptop,1663.75,1b552618-e57e-42d3-a3dd-e733b225574e,Laptop Be 59X,1059.16,0.8329,604.59,57.08
+8cca8963-2e2e-47a4-8ade-c3792ab403f6,PremiumTech_Gamma,Country 72 Pro Smartwatch,887.83,16386137-69f3-4b2d-8580-dac20818c965,Smartwatch Culture 77 Pro,410.0,0.8219,477.83,116.54
+5f290290-d848-4a54-931c-8812ff31950a,BudgetBrand_Beta,Interest 65 Ultra Smartwatch,356.63,54d09314-b0ca-4249-bb41-7aed90c0e607,Smartwatch Two 67 Ultra,568.17,0.8453,-211.54,-37.23
+8e6b3085-82e2-402d-8dbc-de5aeb4aede6,PremiumTech_Gamma,Difficult 41 Lite Smartphone,918.33,54f90429-a7de-42cc-9da4-f4a70c3ce284,Smartphone Four 40 Lite,862.63,0.852,55.7,6.46
+5911f42e-559a-4f54-8559-cd0febffc53f,StandardTech_Delta,Method 89 Pro Smartphone,597.15,e2ed8686-b334-42cb-9a3f-0ad169a9aff9,Smartphone Whole 89X,615.37,0.8078,-18.22,-2.96
+61eaaa65-a1d7-40ea-8704-e80ea2466cd7,BudgetBrand_Beta,Until 56 Pro Smartwatch,578.93,bdcbfffc-cdfb-44e9-96cb-dafb59bb8900,Smartwatch Nearly 54 Pro,320.06,0.8757,258.87,80.88
+15c7bc83-4336-4fe5-a631-66a78c53b74c,PremiumTech_Gamma,Physical 74 Ultra Laptop,769.95,207bbe21-a7e8-418e-9df6-d4ac46feacd4,Laptop Example 66 Ultra,1289.64,0.75,-519.69,-40.3
+cd840a47-fd7b-4279-9253-55159dc0a8b5,StandardTech_Delta,History 45 Pro Laptop,612.02,ce31ce5c-213b-4241-83c5-9c143824c62b,Laptop History 79 Pro,1209.56,0.8367,-597.54,-49.4
+03840661-49a5-4aeb-91f4-4c8dd51b1974,BudgetBrand_Beta,Bed 15 Max Tablet,740.3,2ad11fe8-7d1b-495e-b1a0-449dd703262f,Tablet Her 2 Max,1032.39,0.7719,-292.09,-28.29
+85f4c0a2-8be2-4516-b42c-5348363d75f1,PremiumTech_Gamma,Gun 89 Smartphone,779.42,e2ed8686-b334-42cb-9a3f-0ad169a9aff9,Smartphone Whole 89X,615.37,0.7903,164.05,26.66
+9cc96aed-ad91-42c5-b5ea-4128854dc3bf,PremiumTech_Gamma,All 72 Ultra Smartphone,1307.93,6c6d282b-69e0-4370-abf7-a5d01ccec1ef,Smartphone Simply 68 Ultra,380.89,0.9124,927.04,243.39
+a7fecdcd-2528-4516-8521-ff2ef9cc83ed,BudgetBrand_Beta,Read 18 Lite Smartphone,281.62,39feb99c-3127-4148-bc7c-404ec422d03e,Smartphone Get 17 Lite,384.67,0.8323,-103.05,-26.79
+3b1d0181-9cc3-41f5-9129-bc759b08e5a8,BudgetBrand_Beta,Start 25 Ultra Tablet,275.16,4fc9663f-20af-4f9e-8f7c-59ad0b483935,Tablet Strategy 25 Ultra,986.35,0.8244,-711.19,-72.1
+a64a1fe8-b646-42b1-b800-e27a9ace63cc,BudgetBrand_Beta,Pick 30 Ultra Tablet,795.82,cac8d87e-a689-407f-b60b-4f875dd8effc,Tablet After 30 Ultra,610.68,0.9299,185.14,30.32
+8941bdd3-9803-482e-926a-4bd0be125f8f,PremiumTech_Gamma,Lot 32 Max Smartphone,842.84,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.792,319.76,61.13
+4df742ae-e267-412b-a5e5-f13f70869a45,PremiumTech_Gamma,Natural 69 Ultra Tablet,715.11,f28f9444-a015-4d65-91ed-554a3faeef01,Tablet Natural 13 Max,417.41,0.7837,297.7,71.32
+b5103e9c-8618-440d-95d6-a6585ce9dbbc,StandardTech_Delta,Role 84X Smartwatch,431.83,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.7771,-504.69,-53.89
+de6ae459-2980-46ff-a66c-47fbdcd81a8b,PremiumTech_Gamma,If 94X Laptop,1192.62,b11184e7-9c4c-47b3-acaf-3d2ff026a418,Laptop Maybe 89X,617.0,0.7974,575.62,93.29
+2e421840-a05f-46c8-89ed-856e723dfacd,PremiumTech_Gamma,Check 23 Ultra Tablet,535.67,dca1adcc-9cdf-4664-9c91-f845534fc96d,Tablet Rich 23 Ultra,956.32,0.8623,-420.65,-43.99
+e1f8d192-9ba4-45a6-8178-de26ceb557ac,PremiumTech_Gamma,Buy 17 Max Smartwatch,705.09,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.8558,275.14,63.99
+b107094e-a932-4ae1-9c70-60da48cd29c5,BudgetBrand_Beta,Glass 12 Lite Smartwatch,935.31,21677dca-1b3a-454c-a31f-22121654c83f,Smartwatch Glass 47 Max,521.06,0.8042,414.25,79.5
+d1fcdedd-6102-4b56-a5c4-82ff5e5a90c1,PremiumTech_Gamma,Scene 77 Pro Smartwatch,472.93,48729a4d-98c7-472a-864e-9a13c29cfc0c,Smartwatch Situation 69 Pro,652.37,0.7903,-179.44,-27.51
+9ad2bb72-b04b-4584-b95c-ec2d7bd15655,BudgetBrand_Beta,Determine 79X Smartwatch,375.21,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8215,-561.31,-59.94
+d91b1a04-bcca-4a38-9e30-614fcbf6aa23,PremiumTech_Gamma,Model 67 Lite Smartphone,2103.17,c9070c97-3385-4b3b-a893-786da3fb6609,Smartphone Across 67 Lite,412.94,0.9588,1690.23,409.32
+115db44f-ca4a-40bc-8121-81a34818b004,PremiumTech_Gamma,Despite 79 Ultra Smartphone,1746.18,6c6d282b-69e0-4370-abf7-a5d01ccec1ef,Smartphone Simply 68 Ultra,380.89,0.8177,1365.29,358.45
+d06d3943-c8b3-415e-b664-704355c9bf0f,StandardTech_Delta,These 44 Max Tablet,604.01,304b2370-8270-4238-9b5f-8f39848b34f0,Tablet Yeah 89 Max,645.92,0.8172,-41.91,-6.49
+63ba9d86-9b0e-40ad-922b-da482a7cf9e9,BudgetBrand_Beta,Reveal 43 Ultra Smartphone,384.34,a535f9d7-43ff-4dea-bbd9-b01571127f4b,Smartphone Pretty 44 Ultra,705.09,0.7819,-320.75,-45.49
+51b3ccf5-8843-4a38-86d2-8109495c7ac8,StandardTech_Delta,Board 67 Tablet,907.62,a812cf1b-69b3-4bf2-9dd0-9e342b4088da,Tablet Within 66X,1136.44,0.7848,-228.82,-20.13
+b3099e0d-b0ac-4677-960f-8680a124fdb2,StandardTech_Delta,Case 4 Lite Smartphone,532.82,f62ecf88-5c29-450b-810b-fc29be9cafcf,Smartphone Itself 98 Lite,605.45,0.7542,-72.63,-12.0
+915aa3c0-7737-4fb5-83b1-927bc1785e77,BudgetBrand_Beta,Like 79 Lite Smartphone,509.08,c9070c97-3385-4b3b-a893-786da3fb6609,Smartphone Across 67 Lite,412.94,0.8236,96.14,23.28
+10bbc60d-07bf-43ee-bccd-3dc0740a5bed,StandardTech_Delta,Himself 51 Lite Smartwatch,968.7,0f5449d1-910a-4ebf-a909-3889e42cfe33,Smartwatch North 35 Lite,370.92,0.8443,597.78,161.16
+cbf85149-b6da-49cd-914b-256c67db0943,PremiumTech_Gamma,May 15 Pro Smartphone,2204.83,55bbfd22-c9a8-4bdd-b5b2-5ed1af1b5316,Smartphone Up 15 Max,484.88,0.8336,1719.95,354.72
+10e94dce-6241-4ba3-bb7c-e7ccf950f7fa,BudgetBrand_Beta,Both 42 Lite Smartphone,882.28,a28defe3-9bf0-4273-9247-6f57a5e5a5ab,Smartphone They 47 Lite,765.17,0.8975,117.11,15.31
+7c93cdc3-d635-412d-92fe-00e8b63fa809,BudgetBrand_Beta,Grow 27 Lite Smartphone,886.05,610114f4-2322-4464-ad6d-84efd4d9a0ae,Smartphone Could 26 Lite,918.54,0.8286,-32.49,-3.54
+53d106cb-6100-4ffe-91e2-b878c576c26d,PremiumTech_Gamma,Building 76 Ultra Smartphone,907.16,b061c6ff-7541-42e8-b8cb-57ff586b3c22,Smartphone Become 69 Ultra,300.89,0.8165,606.27,201.49
+c1cfd878-000c-44a5-8f51-a203a2d999ba,PremiumTech_Gamma,Miss 83 Max Smartphone,1111.65,d36357b6-6f81-4f4f-b701-f7bb7bc67e1f,Smartphone High 82 Max,434.6,0.7669,677.05,155.79
+fc862110-9c8a-4872-8214-1a68952d986c,BudgetBrand_Beta,Firm 73 Lite Smartphone,553.2,c9070c97-3385-4b3b-a893-786da3fb6609,Smartphone Across 67 Lite,412.94,0.8481,140.26,33.97
+d21ce315-8f5e-448e-b40f-040e0037447f,StandardTech_Delta,Mrs 52X Smartwatch,785.48,bdc242a8-d1ed-4618-84da-c679d113b5ff,Smartwatch Above 54X,1257.02,0.8106,-471.54,-37.51
+6f689d65-61ae-4f21-a7f1-c18b61fe800a,BudgetBrand_Beta,Her 15 Ultra Laptop,568.23,591c228f-3754-45ec-a0a7-8c2099d76c9c,Laptop Tough 17 Ultra,1309.96,0.8075,-741.73,-56.62
+f997f697-6fcd-4f50-a86d-e2517c98756f,PremiumTech_Gamma,Turn 86 Max Smartphone,803.13,700e0efc-e4ff-431a-9b86-ea6954231dbe,Smartphone Today 98 Max,729.39,0.7885,73.74,10.11
+9f8d367d-6cfa-42dd-ae28-dccd9abbe46b,PremiumTech_Gamma,Century 11 Ultra Tablet,551.42,cac8d87e-a689-407f-b60b-4f875dd8effc,Tablet After 30 Ultra,610.68,0.8126,-59.26,-9.7
+80714c8a-b64e-46cf-bc9b-a542bb1d23a8,PremiumTech_Gamma,Couple 59 Pro Smartphone,509.48,008ffab9-38c4-4b38-a8ae-57b9c262cad0,Smartphone Three 59 Ultra,586.46,0.79,-76.98,-13.13
+bb3607b0-baed-4f49-a45f-d841147f0413,PremiumTech_Gamma,Exist 53 Ultra Laptop,984.6,ec6dd411-078a-479e-9736-c320a19c7caf,Laptop Population 33 Ultra,523.65,0.7876,460.95,88.03
+ab310bfe-f5dd-4f92-a9ea-a9ffbddf2416,BudgetBrand_Beta,New 97X Smartwatch,270.16,5528dc45-637a-4999-a1ff-1d9a0ff89e8a,Smartwatch Factor 99X,660.44,0.7867,-390.28,-59.09
+a119ceee-0fb9-4307-82ac-66dc904f0df7,PremiumTech_Gamma,Know 46X Smartphone,922.42,08e3f771-b6dc-4d05-9a9b-ccc1e71c681a,Smartphone Though 50X,912.16,0.7833,10.26,1.12
+151f62f9-7c19-4e6f-896c-c03a06fd01e6,PremiumTech_Gamma,Material 75 Max Smartwatch,783.81,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.7949,48.11,6.54
+bdce4d4d-03a2-4ee9-81c7-d9b3db9c9b7c,BudgetBrand_Beta,Card 65 Ultra Smartwatch,360.32,54d09314-b0ca-4249-bb41-7aed90c0e607,Smartwatch Two 67 Ultra,568.17,0.8657,-207.85,-36.58
+b365fb7c-c853-4c55-82e1-73022ce6f908,StandardTech_Delta,Brother 78 Laptop,661.65,cc8155da-8604-4d41-b1e7-ca38e28065d7,Laptop Former 78 Pro,558.48,0.785,103.17,18.47
+ec264a0c-c09f-4c91-b2c0-a0cfbf03b8c2,BudgetBrand_Beta,Someone 15 Pro Laptop,487.07,9f8a4862-ff68-4f1a-8c8c-c291fa2358bc,Laptop Real 15,517.35,0.7922,-30.28,-5.85
+96b6a287-ac00-4929-bbfb-f76c3de667f9,BudgetBrand_Beta,Reach 35 Lite Smartphone,658.4,f030bfd4-be54-498e-8eda-64335c65a65c,Smartphone Hit 29 Lite,794.93,0.8041,-136.53,-17.18
+24d4d5a3-1bc2-497e-bdf7-7791a53e62ba,BudgetBrand_Beta,As 34X Smartwatch,489.72,30584d20-2711-4b60-93ac-d71bde03a536,Smartwatch Total 29X,396.07,0.8532,93.65,23.64
+c6f903cf-4027-4514-ba40-662f9243a301,PremiumTech_Gamma,Now 99 Laptop,1369.1,b266986c-b467-48bd-938e-13e44de1087b,Laptop Help 99 Ultra,834.6,0.8234,534.5,64.04
+570e5af5-f5ff-4705-9a74-a05688dd44cc,PremiumTech_Gamma,Campaign 73 Lite Tablet,887.28,8a3c8743-a808-44f2-92a8-080920d19fc0,Tablet Just 69 Lite,480.33,0.8072,406.95,84.72
+7d3e5830-3d0d-4c8f-97cb-4585ff12fe28,BudgetBrand_Beta,Professor 89 Max Laptop,636.27,a55f65b7-e709-4ba6-b29f-c41710813d45,Laptop Professor 83 Max,377.62,0.9229,258.65,68.49
+0bb9a8f6-9e4d-4214-ab03-4c4ee83cdff9,PremiumTech_Gamma,Wish 10 Smartphone,1347.41,5231d2a5-9f35-4a40-83e2-ecafd767a0d7,Smartphone Wish 15X,473.36,0.8253,874.05,184.65
+33e04a38-cdf0-4aba-9027-fbf7387770f0,PremiumTech_Gamma,Thing 76 Ultra Laptop,1629.24,207bbe21-a7e8-418e-9df6-d4ac46feacd4,Laptop Example 66 Ultra,1289.64,0.799,339.6,26.33
+2c6710bd-97d4-4f61-8bab-8f53c3a4704f,PremiumTech_Gamma,Last 44 Lite Smartwatch,937.63,b518174f-c587-4243-8bd1-0fdca14ed649,Smartwatch Indicate 44 Max,368.34,0.825,569.29,154.56
+012b809e-6b35-4d15-990c-ee674d1b6d80,StandardTech_Delta,Always 77 Lite Smartwatch,656.35,b5c43078-197d-405f-bb20-d1546ff98cf7,Smartwatch Work 74 Lite,1527.3,0.8794,-870.95,-57.03
+e5fbc1c0-ad46-4549-bf41-13cb32e15f17,PremiumTech_Gamma,Myself 15X Tablet,1327.83,55fc0f2b-a509-49f1-8505-d91df28bffb9,Tablet Number 17X,1414.24,0.7651,-86.41,-6.11
+fee3dbaa-dcb9-43b4-bd3d-16ca8592a38f,PremiumTech_Gamma,Various 38 Smartphone,618.91,af001605-ae93-4319-a11f-98efdc3c423a,Smartphone Mean 39 Pro,1236.43,0.8357,-617.52,-49.94
+f23d9820-977e-4877-ad6f-4ee3e44e7cd1,PremiumTech_Gamma,Direction 76 Ultra Smartphone,754.62,b061c6ff-7541-42e8-b8cb-57ff586b3c22,Smartphone Become 69 Ultra,300.89,0.8304,453.73,150.8
+a6276167-1d12-4daf-8a25-71593d170879,BudgetBrand_Beta,Amount 47X Smartphone,470.18,08e3f771-b6dc-4d05-9a9b-ccc1e71c681a,Smartphone Though 50X,912.16,0.8509,-441.98,-48.45
+5860c4f4-5f70-4951-9038-f6760df1172a,PremiumTech_Gamma,Mean 95 Ultra Smartwatch,363.41,84440504-13ed-480a-95e1-4d1fe5f22dfb,Smartwatch They 95 Ultra,818.11,0.9047,-454.7,-55.58
+b177116d-f203-4633-ac5d-d02dccc67ffd,PremiumTech_Gamma,Local 63X Smartphone,579.0,1d2fed2a-485f-4888-9e23-da4b9e21741f,Smartphone Recognize 67X,481.23,0.7505,97.77,20.32
+aeb1fcd3-f836-4a87-aaa2-25714b0d2716,PremiumTech_Gamma,Fact 15 Pro Tablet,808.1,3ba4f2ba-9450-4024-bdb5-8d062621d32d,Tablet Into 16,860.72,0.7541,-52.62,-6.11
+21c7c0f6-9137-47ab-8dd8-5715753ff3e2,PremiumTech_Gamma,Its 75 Ultra Laptop,559.99,207bbe21-a7e8-418e-9df6-d4ac46feacd4,Laptop Example 66 Ultra,1289.64,0.8292,-729.65,-56.58
+27f31b78-51f9-4d77-ad85-0a6d75422851,PremiumTech_Gamma,None 39X Laptop,1191.94,1b552618-e57e-42d3-a3dd-e733b225574e,Laptop Be 59X,1059.16,0.8397,132.78,12.54
+ccb1063d-25a7-4338-aab9-278d92dfcf99,PremiumTech_Gamma,Above 95 Lite Smartphone,809.77,f62ecf88-5c29-450b-810b-fc29be9cafcf,Smartphone Itself 98 Lite,605.45,0.9005,204.32,33.75
+e88ffab5-0e59-42e9-b182-cdf782f552c8,PremiumTech_Gamma,Nothing 58 Ultra Smartphone,1093.25,008ffab9-38c4-4b38-a8ae-57b9c262cad0,Smartphone Three 59 Ultra,586.46,0.9259,506.79,86.42
+8f9fdc15-dfd2-4d15-b211-4575fa3efd03,BudgetBrand_Beta,Reflect 47 Max Smartphone,734.41,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.7511,211.33,40.4
+0acfc6ac-7d97-44fe-8dca-39084a1a4219,PremiumTech_Gamma,Who 35 Pro Laptop,454.25,64058e04-b393-4b2d-bf23-f095221a5dd0,Laptop Onto 34 Max,998.22,0.753,-543.97,-54.49
+aa794de7-a760-4977-9fca-0f1678f8755f,PremiumTech_Gamma,Test 39 Ultra Smartphone,1479.58,93c4ad32-573b-4f7a-8e14-338e47d0e6ee,Smartphone Determine 42 Ultra,546.21,0.7962,933.37,170.88
+42710779-d864-465a-847d-d58393447b2f,StandardTech_Delta,High 75 Ultra Tablet,924.66,dca1adcc-9cdf-4664-9c91-f845534fc96d,Tablet Rich 23 Ultra,956.32,0.7706,-31.66,-3.31
+6b65450b-5c75-452c-85cd-b96b0d8a16f3,BudgetBrand_Beta,Commercial 75 Pro Laptop,367.7,a8be8d1f-4b1c-4df3-8865-b35ce79524eb,Laptop You 85 Pro,537.81,0.7758,-170.11,-31.63
+a0c69223-c435-4252-b19d-d940838cc137,BudgetBrand_Beta,Provide 46 Pro Tablet,310.17,2aa814da-56ec-4e55-aad9-e93dc3d0bde3,Tablet Free 49 Pro,550.23,0.7633,-240.06,-43.63
+ebc095f5-571e-4230-a978-78c17c2257a0,BudgetBrand_Beta,Experience 88 Ultra Smartwatch,368.7,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8434,-567.82,-60.63
+d4d7b0ca-b08d-4676-9d09-a4048f040721,BudgetBrand_Beta,Whether 21 Pro Laptop,420.2,bfbbb17f-9854-4e4e-8ebf-a5c3cae9b4a7,Laptop Recently 26 Pro,519.36,0.8182,-99.16,-19.09
+5cd14b22-b0e8-42fa-8fc3-4759592448ee,PremiumTech_Gamma,Never 69 Ultra Smartphone,653.44,b061c6ff-7541-42e8-b8cb-57ff586b3c22,Smartphone Become 69 Ultra,300.89,0.9659,352.55,117.17
+0ae263e0-6e66-4c0a-81e0-a4a17bf820f6,PremiumTech_Gamma,Determine 17 Pro Smartphone,1650.5,74bc405c-ffc1-4ef6-a61f-135f7fc706f0,Smartphone Determine 25 Pro,704.24,0.8239,946.26,134.37
+0b147f1f-40c5-4cf6-a895-60411e71afa9,BudgetBrand_Beta,Debate 14 Max Tablet,348.68,2ad11fe8-7d1b-495e-b1a0-449dd703262f,Tablet Her 2 Max,1032.39,0.7713,-683.71,-66.23
+ba82854a-c7e2-4618-8029-93b1daea544a,BudgetBrand_Beta,Crime 86 Smartwatch,456.78,706ad042-ae6b-4455-9cdd-d7c2d25a0b3f,Smartwatch Around 16,549.19,0.7612,-92.41,-16.83
+011bb348-8981-4f35-8107-50bce6d33572,BudgetBrand_Beta,Position 31 Lite Smartphone,420.2,610114f4-2322-4464-ad6d-84efd4d9a0ae,Smartphone Could 26 Lite,918.54,0.8038,-498.34,-54.25
+2e4c16e2-1b79-4e6b-b52e-f4a6ac6c2e1b,BudgetBrand_Beta,Share 13 Smartwatch,248.37,bd90b81a-fbe0-46b8-ae0f-65a82a131c1f,Smartwatch See 15,527.07,0.7804,-278.7,-52.88
+c3245e35-7eed-4c65-a2cb-2720850cddfd,BudgetBrand_Beta,They 46 Ultra Smartwatch,882.37,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.835,146.67,19.94
+afe2487f-4fdf-4f5d-bc75-ed5399b32070,BudgetBrand_Beta,Herself 91 Max Smartphone,726.23,74d9d1f5-0877-4804-bfde-98140ec0ad4b,Smartphone Until 73 Max,267.38,0.8555,458.85,171.61
+f067ad82-79c5-445a-8d6c-78ddd74f9844,PremiumTech_Gamma,Thought 57X Laptop,940.73,1b552618-e57e-42d3-a3dd-e733b225574e,Laptop Be 59X,1059.16,0.7887,-118.43,-11.18
+45e18b77-97f9-41d5-94f8-9e6cc416c07c,PremiumTech_Gamma,Physical 52 Smartwatch,1842.03,a2bc372f-7412-4293-8729-4739614ff3d7,Smartwatch Present 47X,745.85,0.7651,1096.18,146.97
+402d35e8-1f47-4902-9ba8-4a917462f144,BudgetBrand_Beta,Something 83 Lite Smartphone,501.9,f62ecf88-5c29-450b-810b-fc29be9cafcf,Smartphone Itself 98 Lite,605.45,0.88,-103.55,-17.1
+62359144-1e7f-42ad-aa39-73ffe14fea78,StandardTech_Delta,Recently 64 Pro Laptop,704.36,bfbbb17f-9854-4e4e-8ebf-a5c3cae9b4a7,Laptop Recently 26 Pro,519.36,0.8163,185.0,35.62
+0b8ce21f-9728-4c5e-8734-a4030fb97b5d,PremiumTech_Gamma,Move 8 Smartwatch,814.73,fb267d27-5889-45c0-890d-7d2fceb7803e,Smartwatch While 8 Max,543.95,0.8901,270.78,49.78
+2b76a718-566c-43cc-9d4d-fdb14e0ebe2e,BudgetBrand_Beta,Arrive 85 Pro Laptop,610.76,a8be8d1f-4b1c-4df3-8865-b35ce79524eb,Laptop You 85 Pro,537.81,0.8641,72.95,13.56
+fc5b14bd-05b1-49a0-9686-7676783e40ab,PremiumTech_Gamma,Again 69 Ultra Laptop,1530.06,207bbe21-a7e8-418e-9df6-d4ac46feacd4,Laptop Example 66 Ultra,1289.64,0.8389,240.42,18.64
+0c2b03e4-43e1-446d-8990-225836cdf42f,PremiumTech_Gamma,Possible 39 Max Smartwatch,1215.64,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.8653,479.94,65.24
+cd1a810d-9101-41d2-9138-978b45fb3e8a,PremiumTech_Gamma,Finish 74 Pro Smartwatch,568.2,b5c43078-197d-405f-bb20-d1546ff98cf7,Smartwatch Work 74 Lite,1527.3,0.757,-959.1,-62.8
+6a107fb7-3338-4ec9-9037-e6698a3a0129,BudgetBrand_Beta,Nice 61X Tablet,696.54,a812cf1b-69b3-4bf2-9dd0-9e342b4088da,Tablet Within 66X,1136.44,0.778,-439.9,-38.71
+a89ea4df-471c-40ae-8db4-adabca27cd69,PremiumTech_Gamma,Subject 40 Pro Smartwatch,1198.72,2c435667-7b87-4b4a-8afb-c4fe531f04af,Smartwatch Establish 39 Pro,541.3,0.7712,657.42,121.45
+505c1021-157c-4813-a581-620fdc0db266,StandardTech_Delta,Oil 23 Max Smartwatch,607.24,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.8121,177.29,41.24
+96e83922-dce7-4289-811a-315b688b4cfb,PremiumTech_Gamma,Smile 96 Smartwatch,579.25,411920f6-d056-4199-b728-ddc20f5e8b47,Smartwatch None 93,489.48,0.7844,89.77,18.34
+eade7b17-b0d0-40bd-8dff-01baf0db6ecb,PremiumTech_Gamma,Senior 48 Ultra Laptop,916.6,207bbe21-a7e8-418e-9df6-d4ac46feacd4,Laptop Example 66 Ultra,1289.64,0.7746,-373.04,-28.93
+ddf0a0a2-88ef-482b-9f3e-ea66af6c6f61,StandardTech_Delta,Story 86 Lite Laptop,445.44,6f0b5b2b-9751-4f49-b8ac-e4867eb6c0a9,Laptop Kind 86,1137.88,0.7808,-692.44,-60.85
+35dbe396-4c23-4844-bc47-22f3c1b4fd44,StandardTech_Delta,Economic 57 Pro Tablet,673.62,657e01c9-0da2-4e5c-aa36-af1806d3db93,Tablet Choice 56 Pro,765.43,0.7865,-91.81,-11.99
+7ddf8484-f0c4-4ecb-878a-7900d2bd16ec,PremiumTech_Gamma,Trade 21 Smartphone,866.13,b6ddbd11-ae86-4837-8cc1-02507edd8483,Smartphone Almost 21X,598.54,0.7911,267.59,44.71
+64bc08cf-2e90-4b5c-9e1b-015f6a1c701b,PremiumTech_Gamma,Item 41 Lite Tablet,908.65,38aa76df-db6b-439b-b6dd-9529f704d72f,Tablet Then 89 Lite,749.74,0.827,158.91,21.2
+da119684-b385-49de-8304-38b532c192f1,PremiumTech_Gamma,Under 49 Ultra Smartwatch,1253.16,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.8192,517.46,70.34
+6f669013-869d-4cb7-b7f5-155a039d08d0,StandardTech_Delta,Concern 7 Max Tablet,607.72,3ba58126-3ff6-4f41-9508-2801e3be7ca0,Tablet Own 74 Max,484.71,0.8181,123.01,25.38
+9e204ac7-3c48-4936-8305-4a31f9e38905,PremiumTech_Gamma,Plan 28 Ultra Laptop,1569.68,289a5e38-ad4b-44ec-9b67-3a2542c45041,Laptop Decision 21 Ultra,1120.93,0.7771,448.75,40.03
+9b3b5b4c-ff2a-40c0-9ab3-83c9e88188c3,PremiumTech_Gamma,Identify 91 Lite Smartwatch,1680.7,2e6d7a04-1d57-4734-b1bf-5cf640b3af7c,Smartwatch Site 93 Lite,813.64,0.797,867.06,106.57
+ed1ddefa-5c4f-455e-bf71-5a2847efa886,StandardTech_Delta,Change 34 Lite Laptop,1036.86,5f44b716-b6e5-4d9a-b150-07d2a54427ec,Laptop Because 33 Lite,742.89,0.8341,293.97,39.57
+95635c97-365f-482b-95ee-f45ca9c3640d,BudgetBrand_Beta,Trouble 37 Pro Smartphone,347.84,af001605-ae93-4319-a11f-98efdc3c423a,Smartphone Mean 39 Pro,1236.43,0.762,-888.59,-71.87
+64e84ffc-1f3a-4c68-ae3e-6268fb38bc6c,StandardTech_Delta,Above 68X Smartwatch,436.26,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8828,-500.26,-53.42
+79f7f38c-6359-45ce-a2aa-6dc77208838e,StandardTech_Delta,Reveal 78 Max Tablet,655.71,3ba58126-3ff6-4f41-9508-2801e3be7ca0,Tablet Own 74 Max,484.71,0.7806,171.0,35.28
+a5c9cf20-3967-46aa-ad2b-2c8276a990f1,BudgetBrand_Beta,Executive 73 Pro Smartwatch,571.86,1c405045-4a22-4ae9-a2f9-cafe2eb23ca3,Smartwatch Such 79 Pro,767.14,0.8561,-195.28,-25.46
+042a2f64-80e1-4e4d-84c6-08eb14eed987,PremiumTech_Gamma,Ball 6 Max Smartphone,475.07,a9d06567-c1e1-48aa-ac96-af2754614433,Smartphone All 5 Max,772.59,0.764,-297.52,-38.51
+732fc932-ab96-4697-81e1-f813747ac231,PremiumTech_Gamma,Build 95 Pro Smartwatch,853.79,411920f6-d056-4199-b728-ddc20f5e8b47,Smartwatch None 93,489.48,0.8129,364.31,74.43
+de68666d-67b4-4520-b11a-369675cd3e5c,PremiumTech_Gamma,Nor 3 Lite Smartwatch,942.85,2c2cd22b-a568-45c6-812a-1f9b15969802,Smartwatch More 20 Lite,970.07,0.8403,-27.22,-2.81
+038d5f5a-2296-43f6-a005-dd7e166f419a,PremiumTech_Gamma,Really 96 Smartphone,1059.11,700e0efc-e4ff-431a-9b86-ea6954231dbe,Smartphone Today 98 Max,729.39,0.8064,329.72,45.2
+f6bffaa9-71fc-42e6-b3dd-7820bd20c36a,PremiumTech_Gamma,Effort 56 Ultra Smartphone,921.4,008ffab9-38c4-4b38-a8ae-57b9c262cad0,Smartphone Three 59 Ultra,586.46,0.828,334.94,57.11
+b6dbbb2c-3b5e-4d65-bce7-1ccade1d4653,PremiumTech_Gamma,Particular 77 Ultra Smartphone,1735.95,b061c6ff-7541-42e8-b8cb-57ff586b3c22,Smartphone Become 69 Ultra,300.89,0.8807,1435.06,476.94
+e39eb7c2-6ac9-4528-a5f7-01fee493998a,StandardTech_Delta,Ask 68 Pro Smartwatch,574.99,1c405045-4a22-4ae9-a2f9-cafe2eb23ca3,Smartwatch Such 79 Pro,767.14,0.8435,-192.15,-25.05
+383e69a4-81f4-4dfd-bb6b-1c0d702805af,StandardTech_Delta,Material 15 Max Tablet,394.8,2ad11fe8-7d1b-495e-b1a0-449dd703262f,Tablet Her 2 Max,1032.39,0.7522,-637.59,-61.76
+d544c79b-6ab7-4840-b5b5-ac7163ef5e69,PremiumTech_Gamma,People 88 Lite Smartphone,1550.53,f62ecf88-5c29-450b-810b-fc29be9cafcf,Smartphone Itself 98 Lite,605.45,0.7876,945.08,156.1
+2c5cce54-210c-48d9-bb9e-a9ebaac4363f,BudgetBrand_Beta,Yeah 87 Smartphone,388.61,e2ed8686-b334-42cb-9a3f-0ad169a9aff9,Smartphone Whole 89X,615.37,0.784,-226.76,-36.85
+395e54f0-8fde-442a-9ee5-69303a085f6a,PremiumTech_Gamma,Contain 65 Max Laptop,635.18,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.8064,42.63,7.19
+f9834d4b-1c65-46bd-8179-c596d772e63e,StandardTech_Delta,Body 91 Ultra Tablet,1011.0,850ef0ad-d872-472e-a5b4-a1ae3b41c943,Tablet Body 27 Ultra,586.3,0.8795,424.7,72.44
+b54a31ba-4ac8-427e-ba75-1921283348ea,PremiumTech_Gamma,Born 79X Tablet,1119.59,a812cf1b-69b3-4bf2-9dd0-9e342b4088da,Tablet Within 66X,1136.44,0.7534,-16.85,-1.48
+c4df5b8d-c4eb-4e5d-aa6e-94cff83a1bce,StandardTech_Delta,Letter 98 Ultra Smartphone,405.59,2bb24cbc-9c79-4cdb-b4c8-836118e824e9,Smartphone Eight 90 Ultra,1533.97,0.8131,-1128.38,-73.56
+87972916-c0e5-4883-80d2-201b26cffe04,StandardTech_Delta,According 32 Max Tablet,563.69,f525d556-bb98-4bdf-b1ec-02ad3db538c9,Tablet Finally 32,631.62,0.7588,-67.93,-10.75
+aea491fc-cb6b-4306-8422-c0cfda36433a,BudgetBrand_Beta,Know 30 Ultra Tablet,639.78,cac8d87e-a689-407f-b60b-4f875dd8effc,Tablet After 30 Ultra,610.68,0.9249,29.1,4.77
+fae45d7c-a1b1-487e-ba4c-b5590ecc9ff5,StandardTech_Delta,Ask 51 Ultra Tablet,550.28,6b7f0864-aff5-4774-b5d5-f4e513893a70,Tablet Despite 51 Ultra,494.94,0.848,55.34,11.18
+928b1e4b-4c47-4ded-b2e0-6bb41fef9a77,BudgetBrand_Beta,She 55 Max Laptop,393.64,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.8628,-198.91,-33.57
+59afb1d1-3bdc-4ce0-9875-e4dad830dffe,PremiumTech_Gamma,Since 1 Ultra Smartwatch,1133.14,e7dd93a5-2b51-4424-b595-459de5d20eae,Smartwatch Off 36 Ultra,1045.57,0.8288,87.57,8.38
+25848385-1915-4b1c-b44d-a2365c7c0778,StandardTech_Delta,Firm 37 Lite Smartphone,426.18,a28defe3-9bf0-4273-9247-6f57a5e5a5ab,Smartphone They 47 Lite,765.17,0.8622,-338.99,-44.3
+8f188e72-9696-4c6c-a71a-dde586b8afef,PremiumTech_Gamma,Seek 55 Ultra Laptop,628.26,e9462820-6a80-4ac2-9a8c-f13c28ce231e,Laptop Road 62 Ultra,561.72,0.7669,66.54,11.85
+d2e55512-6abb-4c41-b928-62a9bb51cd74,PremiumTech_Gamma,Natural 51 Ultra Smartphone,1513.71,008ffab9-38c4-4b38-a8ae-57b9c262cad0,Smartphone Three 59 Ultra,586.46,0.7877,927.25,158.11
+2826a561-bf1a-41d7-8858-f527792dd499,BudgetBrand_Beta,Commercial 19 Laptop,635.06,0175105a-3fc1-428a-bc7a-b6917b6deeca,Laptop Commercial 6,722.03,0.8497,-86.97,-12.05
+5f187c02-1e24-4a97-a73e-f6f485d4bf0f,PremiumTech_Gamma,Yet 72 Smartphone,954.73,74d9d1f5-0877-4804-bfde-98140ec0ad4b,Smartphone Until 73 Max,267.38,0.838,687.35,257.07
+732e9280-c2fd-4177-b5ff-e99aa2ef0f53,StandardTech_Delta,Page 40 Lite Smartphone,835.05,54f90429-a7de-42cc-9da4-f4a70c3ce284,Smartphone Four 40 Lite,862.63,0.8708,-27.58,-3.2
+e6766b0a-3b9a-4daf-a321-d75368dd66fd,PremiumTech_Gamma,Region 58 Lite Tablet,1444.56,8a3c8743-a808-44f2-92a8-080920d19fc0,Tablet Just 69 Lite,480.33,0.7767,964.23,200.74
+e33d6982-d6c3-4b19-b4a3-5c95d4669984,PremiumTech_Gamma,Nearly 25 Max Smartphone,1427.29,a9d06567-c1e1-48aa-ac96-af2754614433,Smartphone All 5 Max,772.59,0.8298,654.7,84.74
+416c0562-2ec3-4411-a4df-6dcc490ccf97,PremiumTech_Gamma,Leave 24 Ultra Smartphone,455.37,23bab528-6a08-4aa0-a57c-5c02ba85e403,Smartphone Begin 28 Ultra,875.04,0.7785,-419.67,-47.96
+c08bd631-3d57-4e27-b3da-efc10d47e26d,BudgetBrand_Beta,Article 39 Ultra Tablet,683.43,cac8d87e-a689-407f-b60b-4f875dd8effc,Tablet After 30 Ultra,610.68,0.8034,72.75,11.91
+4cf6a297-11e7-4656-9026-1d4c88ba135e,StandardTech_Delta,Enough 88 Pro Smartwatch,744.2,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8587,-192.32,-20.54
+f5194ab9-813b-464b-9c46-24d335fa46fe,PremiumTech_Gamma,Behind 51 Max Laptop,1424.79,93432c76-d604-4e9f-b1ed-10f544e928ac,Laptop Similar 54 Max,809.97,0.813,614.82,75.91
+9979ba46-f580-4b59-b5b5-68d735eb728f,PremiumTech_Gamma,Suffer 41 Ultra Tablet,912.66,6b7f0864-aff5-4774-b5d5-f4e513893a70,Tablet Despite 51 Ultra,494.94,0.7519,417.72,84.4
+8e484bc0-69c5-4d69-ac6c-db5aac367cb9,BudgetBrand_Beta,Get 3 Pro Tablet,314.3,c87d01c2-92e8-48b1-9e00-3828d5935e79,Tablet Must 3 Ultra,1107.83,0.8025,-793.53,-71.63
+1f982a0d-ac18-4ef9-b1f7-1addabeed5b2,BudgetBrand_Beta,Want 90 Lite Smartwatch,220.73,f42323d9-11ea-4815-bddc-44f5deaf9631,Smartwatch Right 90,856.72,0.824,-635.99,-74.24
+311d2ed4-463a-4bb6-8841-b6a8ba991da0,StandardTech_Delta,Rest 78 Lite Smartphone,1103.72,c9070c97-3385-4b3b-a893-786da3fb6609,Smartphone Across 67 Lite,412.94,0.7919,690.78,167.28
+e212f7e1-8f63-42bb-ae41-115540bf6f6b,PremiumTech_Gamma,Thus 87 Pro Tablet,679.25,38aa76df-db6b-439b-b6dd-9529f704d72f,Tablet Then 89 Lite,749.74,0.7665,-70.49,-9.4
+31d1d6cb-6450-4d3c-8152-1e6050f53bd8,BudgetBrand_Beta,Man 64X Smartwatch,481.84,d37a430a-2f2a-45e8-a67a-e277348f9ce0,Smartwatch Man 80X,1319.08,0.8606,-837.24,-63.47
+a041301d-1016-4d65-8f90-f91a544810de,BudgetBrand_Beta,Good 11 Smartwatch,270.29,bd90b81a-fbe0-46b8-ae0f-65a82a131c1f,Smartwatch See 15,527.07,0.7957,-256.78,-48.72
+d72b8154-5594-49c6-af60-250ea05501d3,PremiumTech_Gamma,Process 13 Max Smartwatch,578.93,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.7671,148.98,34.65
+20a62f9b-c85b-411b-90a5-b073b1804803,PremiumTech_Gamma,Baby 77 Max Smartphone,641.02,74d9d1f5-0877-4804-bfde-98140ec0ad4b,Smartphone Until 73 Max,267.38,0.8659,373.64,139.74
+d994f7ba-4b7f-4a4c-8d5d-2f648f2b892b,PremiumTech_Gamma,Assume 57 Pro Tablet,796.9,7aaaf675-b807-4b46-8814-e14eb5bc1efc,Tablet Then 60 Pro,463.22,0.7991,333.68,72.03
+6248953e-7412-4272-82b7-1c519fbeffb3,StandardTech_Delta,I 52 Lite Tablet,489.97,eac7c57b-fc96-4d06-8e8b-30cea67155cd,Tablet Or 11 Lite,821.3,0.8339,-331.33,-40.34
+97c768d6-114a-4827-b69a-ca1e985d654b,BudgetBrand_Beta,Majority 55 Max Laptop,720.99,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.815,128.44,21.68
+f863af2d-5e6b-4460-8a83-2ab557c850b0,BudgetBrand_Beta,Pattern 56 Pro Tablet,401.24,657e01c9-0da2-4e5c-aa36-af1806d3db93,Tablet Choice 56 Pro,765.43,0.7881,-364.19,-47.58
+55edd864-f68b-4ba0-90eb-ba129412ba0f,PremiumTech_Gamma,Authority 44 Lite Laptop,1350.6,081190e9-fa1d-4ded-bdc8-07a2addaa3b6,Laptop First 44 Pro,479.84,0.7852,870.76,181.47
+3af33cc5-b176-471f-b918-2c16a3863cd1,BudgetBrand_Beta,Power 39 Ultra Laptop,929.44,7dc42f12-fe9b-40e1-bca3-765350c76baa,Laptop Law 37 Ultra,624.63,0.7524,304.81,48.8
+3ef7839f-8df4-497b-98f8-001856fe4769,PremiumTech_Gamma,Pay 98 Max Laptop,659.39,85b7b774-3608-4374-98ca-a0a90ab74b5d,Laptop Pay 31 Max,1397.55,0.7507,-738.16,-52.82
+5fcf3219-b1c1-4d4b-a0d1-6c168855817d,StandardTech_Delta,Upon 56 Pro Smartwatch,924.3,bdcbfffc-cdfb-44e9-96cb-dafb59bb8900,Smartwatch Nearly 54 Pro,320.06,0.8757,604.24,188.79
+3f46a43a-53e2-4047-a608-7b53ca226cfe,StandardTech_Delta,Friend 77 Ultra Laptop,800.78,207bbe21-a7e8-418e-9df6-d4ac46feacd4,Laptop Example 66 Ultra,1289.64,0.7546,-488.86,-37.91
+76da3875-84d6-4148-bfa3-72cd5fcfe711,PremiumTech_Gamma,Record 79 Lite Smartwatch,553.04,13365c0c-82ff-4f2e-878f-07cf170fa87b,Smartwatch Despite 89 Lite,957.84,0.8021,-404.8,-42.26
+095ee97c-a655-4e7f-957f-e29fca665da6,PremiumTech_Gamma,Country 42 Max Smartphone,740.4,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.7835,217.32,41.55
+5fc57ff4-d7a9-48ea-af7c-db39283edeec,BudgetBrand_Beta,Despite 29 Pro Tablet,300.17,9d8e20d6-17a6-4138-a8a4-14a7ea7523fa,Tablet Concern 29,341.32,0.7613,-41.15,-12.06
+193156f5-3a4d-45fd-ad36-0bb746c3c90c,BudgetBrand_Beta,Bag 46 Max Tablet,524.31,3ba58126-3ff6-4f41-9508-2801e3be7ca0,Tablet Own 74 Max,484.71,0.7514,39.6,8.17
+30cdf149-4643-4f21-986f-4bb4aefc6ef1,BudgetBrand_Beta,By 10 Max Smartphone,656.36,a9d06567-c1e1-48aa-ac96-af2754614433,Smartphone All 5 Max,772.59,0.8417,-116.23,-15.04
+65c2e80d-dd8f-4007-a637-49ecf394c60d,BudgetBrand_Beta,Test 45 Lite Smartwatch,774.09,0cf477ef-18c8-4616-a410-8e9a3f779cae,Smartwatch Traditional 45 Pro,443.66,0.7825,330.43,74.48
+4e39f65a-20db-4294-9fae-180393d797e7,PremiumTech_Gamma,Form 25 Ultra Laptop,694.48,de0e9c53-4ae0-4d7a-84e2-51321b9ec5f9,Laptop Federal 26 Ultra,382.53,0.7529,311.95,81.55
+af8e26b2-6cfb-4173-ab4d-3d1a39b9c13a,PremiumTech_Gamma,Yes 95 Lite Tablet,1219.35,d743b5a8-9e15-4bcc-a6d1-37f60659010a,Tablet Other 94 Lite,432.84,0.8344,786.51,181.71
+9a5e63f5-cc94-415c-a13d-26009174f53b,PremiumTech_Gamma,Soldier 52 Max Laptop,959.99,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.7519,367.44,62.01
+a395b867-7397-41a1-b641-940591cbbc49,PremiumTech_Gamma,White 78 Pro Smartwatch,1090.74,1c405045-4a22-4ae9-a2f9-cafe2eb23ca3,Smartwatch Such 79 Pro,767.14,0.8496,323.6,42.18
+2fcb0dce-06de-437b-bd15-c3539a760ea9,PremiumTech_Gamma,Want 39 Pro Laptop,666.57,081190e9-fa1d-4ded-bdc8-07a2addaa3b6,Laptop First 44 Pro,479.84,0.7692,186.73,38.92
+dd9e7b6d-e751-42a4-b481-38b5639509c4,PremiumTech_Gamma,Item 51X Laptop,678.44,883d9b03-de04-4086-83a2-9acd4cb50736,Laptop A 33X,744.85,0.7562,-66.41,-8.92
+7daf76e7-e115-452b-91b8-ff07e9099654,PremiumTech_Gamma,Sense 88 Ultra Smartphone,858.48,2bb24cbc-9c79-4cdb-b4c8-836118e824e9,Smartphone Eight 90 Ultra,1533.97,0.7749,-675.49,-44.04
+4b4d1079-2d5f-40d9-99bb-5bf09b639a38,PremiumTech_Gamma,Author 11 Lite Smartwatch,1092.25,2c2cd22b-a568-45c6-812a-1f9b15969802,Smartwatch More 20 Lite,970.07,0.7785,122.18,12.59
+71a91c81-4eee-4680-b0ba-8fe363ff910d,StandardTech_Delta,No 28 Lite Tablet,460.39,2cf6bf75-6a5e-4920-bf5a-e7e653a3dd5a,Tablet This 18 Lite,474.7,0.8598,-14.31,-3.01
+3d10fa95-e8a4-4238-9fe8-b7103fec5325,BudgetBrand_Beta,Area 77 Ultra Tablet,434.21,267eddce-df8f-4197-9a4a-99b2e806133c,Tablet Area 81X,778.61,0.7824,-344.4,-44.23
+102c01a3-ab40-4598-ae11-d3c23130dc8f,StandardTech_Delta,Decision 12 Ultra Smartwatch,789.27,c56f05e6-6282-4d61-bfbb-ff57b6f56f1c,Smartwatch Many 24 Ultra,442.3,0.8246,346.97,78.45
+f8ed08ae-ecaf-4800-ad8a-e3646379064f,StandardTech_Delta,Blue 92 Lite Smartphone,835.15,ec9fba0a-1dc7-4eab-b07b-d4ede67b6ad3,Smartphone Baby 92 Lite,957.71,0.8152,-122.56,-12.8
+11489054-7b6c-4596-aa97-435dd9ff74eb,BudgetBrand_Beta,Spend 89 Lite Smartwatch,301.68,13365c0c-82ff-4f2e-878f-07cf170fa87b,Smartwatch Despite 89 Lite,957.84,0.8625,-656.16,-68.5
+3c7ed208-3451-4f94-ae8b-46d3cb946541,BudgetBrand_Beta,Data 7 Ultra Smartwatch,906.17,91fb8925-f511-4438-8d89-2cedc1f31143,Smartwatch For 72 Ultra,648.89,0.8359,257.28,39.65
+815ada5d-6c35-433c-b0fe-05a17880adc6,PremiumTech_Gamma,Prove 26 Pro Smartphone,1589.67,74bc405c-ffc1-4ef6-a61f-135f7fc706f0,Smartphone Determine 25 Pro,704.24,0.7643,885.43,125.73
+4cdbf99e-ebe9-4dd4-a80d-9169c24489e1,BudgetBrand_Beta,Poor 95 Smartwatch,343.5,411920f6-d056-4199-b728-ddc20f5e8b47,Smartwatch None 93,489.48,0.857,-145.98,-29.82
+9b247a55-8fe8-4b77-a009-a05a48817b98,PremiumTech_Gamma,Physical 69 Tablet,2058.3,8a3c8743-a808-44f2-92a8-080920d19fc0,Tablet Just 69 Lite,480.33,0.8119,1577.97,328.52
+6790eee0-7dcf-4924-9fcf-5c22b9b03c1a,BudgetBrand_Beta,Medical 10 Ultra Tablet,283.69,cac8d87e-a689-407f-b60b-4f875dd8effc,Tablet After 30 Ultra,610.68,0.7558,-326.99,-53.55
+1fddc20a-ebee-40cf-be12-ace509f08f24,PremiumTech_Gamma,Wish 54X Smartwatch,1296.03,bdc242a8-d1ed-4618-84da-c679d113b5ff,Smartwatch Above 54X,1257.02,0.926,39.01,3.1
+b589717e-8275-418a-993c-73f2b8e51141,PremiumTech_Gamma,Image 73 Pro Smartwatch,1674.68,1c405045-4a22-4ae9-a2f9-cafe2eb23ca3,Smartwatch Such 79 Pro,767.14,0.8299,907.54,118.3
+b4e10c33-a186-4de1-9c85-a58cd0290d6b,StandardTech_Delta,Middle 82 Lite Smartwatch,879.31,80d2157b-dc6b-42c8-9b18-4d468029d633,Smartwatch Walk 85 Lite,503.6,0.8113,375.71,74.6
+960e9c1a-b4c0-4d18-a5cd-7fd162649ce8,StandardTech_Delta,Thought 21 Max Tablet,587.3,1c654aa2-c63c-421d-a443-5958eacf33a9,Tablet Sure 17 Max,671.34,0.7725,-84.04,-12.52
+ee1595cf-35a3-4765-bfac-c63e44de950f,PremiumTech_Gamma,Similar 53 Pro Smartphone,679.28,2cae93a2-89d7-46ef-a62d-7221a65d958e,Smartphone Again 53 Lite,510.31,0.8177,168.97,33.11
+a78eb37c-6ab6-4dbf-8663-e8bb6af7895b,StandardTech_Delta,Smile 51X Smartwatch,498.03,a2bc372f-7412-4293-8729-4739614ff3d7,Smartwatch Present 47X,745.85,0.7757,-247.82,-33.23
+366b3575-d07a-4518-912c-f322735e8153,PremiumTech_Gamma,Fight 94 Ultra Laptop,488.96,591c228f-3754-45ec-a0a7-8c2099d76c9c,Laptop Tough 17 Ultra,1309.96,0.7722,-821.0,-62.67
+a0786a1f-70d3-45f7-a8a6-9e71df223246,StandardTech_Delta,Cultural 26 Lite Laptop,1193.6,dd92dd7c-0db9-47a9-9e91-a71c7374ccbf,Laptop Cultural 63,1002.47,0.8518,191.13,19.07
+07983bc0-5797-44ba-9073-80cb46d9e34d,PremiumTech_Gamma,While 80 Max Smartphone,907.58,d36357b6-6f81-4f4f-b701-f7bb7bc67e1f,Smartphone High 82 Max,434.6,0.8641,472.98,108.83
+3fa029a6-d0a7-4b72-805e-5adeb3030188,PremiumTech_Gamma,Loss 90 Ultra Smartphone,838.83,2bb24cbc-9c79-4cdb-b4c8-836118e824e9,Smartphone Eight 90 Ultra,1533.97,0.8616,-695.14,-45.32
+0bb68d75-df99-4726-9c36-6f5ca23f3abf,StandardTech_Delta,Home 58 Lite Tablet,397.81,474d3a1a-695a-42da-ad14-e5bf848622e3,Tablet Experience 37 Lite,1358.0,0.7638,-960.19,-70.71
+c8ecb641-9267-4e10-a050-df248522496a,BudgetBrand_Beta,Maybe 85 Smartwatch,701.73,bdcbfffc-cdfb-44e9-96cb-dafb59bb8900,Smartwatch Nearly 54 Pro,320.06,0.7618,381.67,119.25
+1d9d1d80-f47e-4ca0-b23f-d85ae57b084d,PremiumTech_Gamma,Tough 92 Smartphone,432.23,ec9fba0a-1dc7-4eab-b07b-d4ede67b6ad3,Smartphone Baby 92 Lite,957.71,0.7563,-525.48,-54.87
+53958e5c-edd0-4e02-add3-2be929052dd7,BudgetBrand_Beta,Meet 85 Lite Smartphone,411.21,c9070c97-3385-4b3b-a893-786da3fb6609,Smartphone Across 67 Lite,412.94,0.8099,-1.73,-0.42
+a23036d2-88d7-447c-ac38-704b22c0eee9,StandardTech_Delta,Weight 50 Ultra Smartwatch,347.25,e7dd93a5-2b51-4424-b595-459de5d20eae,Smartwatch Off 36 Ultra,1045.57,0.7729,-698.32,-66.79
+025a2dd4-6533-4140-9b49-371038de44f1,PremiumTech_Gamma,Throw 50X Smartwatch,915.99,a2bc372f-7412-4293-8729-4739614ff3d7,Smartwatch Present 47X,745.85,0.7613,170.14,22.81
+d9606af0-aa54-4c79-bf3f-51d52557c82c,PremiumTech_Gamma,Nothing 59 Lite Smartphone,705.35,bdbc34f8-c8dd-49bb-b42e-8714a51581ba,Smartphone Total 61 Lite,902.58,0.8816,-197.23,-21.85
+fc00f3e7-4c91-4f0e-a44d-852cba3696cc,PremiumTech_Gamma,World 29 Max Smartphone,706.84,04edf187-6553-496b-ab96-5b35a2637d77,Smartphone Son 30 Max,270.84,0.763,436.0,160.98
+643058d9-c1f9-4e90-992a-a87bfd853cf8,PremiumTech_Gamma,Teacher 85 Lite Tablet,491.87,38aa76df-db6b-439b-b6dd-9529f704d72f,Tablet Then 89 Lite,749.74,0.8261,-257.87,-34.39
+cdea6f52-37d7-4ab3-b5b3-3f5425131cd4,BudgetBrand_Beta,Arm 91 Pro Smartwatch,563.21,1c405045-4a22-4ae9-a2f9-cafe2eb23ca3,Smartwatch Such 79 Pro,767.14,0.83,-203.93,-26.58
+25c978b5-dbc2-4e42-bd0d-4cb1c9167a93,PremiumTech_Gamma,Smile 26 Max Smartwatch,610.56,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.8285,180.61,42.01
+83f38f4e-faf3-4aec-9e0a-71570d6ed01e,PremiumTech_Gamma,However 55 Lite Laptop,820.75,980bc81e-a359-4d1f-bfe4-a42e3db788a6,Laptop Small 51 Lite,1318.7,0.813,-497.95,-37.76
+60185b17-bec5-415c-a71d-b3a62c281bbd,PremiumTech_Gamma,Rate 44 Pro Smartwatch,536.92,b518174f-c587-4243-8bd1-0fdca14ed649,Smartwatch Indicate 44 Max,368.34,0.7789,168.58,45.77
+9297eaac-fcc2-4d18-92ae-f13c963bd564,PremiumTech_Gamma,Call 15 Smartphone,1408.17,55bbfd22-c9a8-4bdd-b5b2-5ed1af1b5316,Smartphone Up 15 Max,484.88,0.8951,923.29,190.42
+200f7ed0-9248-48c8-8c61-8a436f041c76,StandardTech_Delta,Media 36 Max Tablet,1216.07,b3dd0cfb-6ccb-4ae1-b6d3-31ca01ddc628,Tablet Media 64X,813.03,0.8121,403.04,49.57
+1e0914d2-e5c9-43b1-a898-dac4f736df7e,PremiumTech_Gamma,Television 69 Lite Smartphone,1109.15,3487246c-21f9-4072-be22-eba1ad3d581e,Smartphone Tv 68 Pro,1145.03,0.791,-35.88,-3.13
+29451370-a713-42ab-b4cb-7b9a933882b3,PremiumTech_Gamma,Course 77 Pro Smartwatch,755.72,16386137-69f3-4b2d-8580-dac20818c965,Smartwatch Culture 77 Pro,410.0,0.834,345.72,84.32
+fa236dbb-6c4d-4774-abee-2fff8b5f93fe,BudgetBrand_Beta,Begin 72 Smartwatch,726.5,91fb8925-f511-4438-8d89-2cedc1f31143,Smartwatch For 72 Ultra,648.89,0.796,77.61,11.96
+82b60c8e-89c8-48d7-9b2e-18c05a24591d,PremiumTech_Gamma,None 57 Lite Smartphone,1807.27,a28defe3-9bf0-4273-9247-6f57a5e5a5ab,Smartphone They 47 Lite,765.17,0.8964,1042.1,136.19
+2e408d57-63ba-4c3d-807a-be48f24e7fd6,BudgetBrand_Beta,Beyond 68 Pro Smartwatch,699.67,1c405045-4a22-4ae9-a2f9-cafe2eb23ca3,Smartwatch Such 79 Pro,767.14,0.8792,-67.47,-8.8
+75318081-b4ef-4a29-ab12-05aa9bd3f580,PremiumTech_Gamma,Out 95 Max Smartwatch,2324.57,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.8837,1894.62,440.66
+9347f486-2a44-4a88-97f8-5f5bf1e2cce7,PremiumTech_Gamma,Toward 12 Tablet,501.19,3ba4f2ba-9450-4024-bdb5-8d062621d32d,Tablet Into 16,860.72,0.7892,-359.53,-41.77
+22ecf870-bb15-494a-aeb4-7b07823901c4,PremiumTech_Gamma,Art 11X Tablet,623.25,eac7c57b-fc96-4d06-8e8b-30cea67155cd,Tablet Or 11 Lite,821.3,0.7682,-198.05,-24.11
+72dadc21-9b7c-4539-8ad7-d77c9bf41cc6,PremiumTech_Gamma,Nor 96 Max Laptop,611.22,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.8351,18.67,3.15
+1cfcdf01-f840-4eea-9f8f-85382ba4d656,BudgetBrand_Beta,Concern 87 Pro Laptop,485.73,a8be8d1f-4b1c-4df3-8865-b35ce79524eb,Laptop You 85 Pro,537.81,0.806,-52.08,-9.68
+4008d4da-a819-413d-84fa-84a427d764ce,BudgetBrand_Beta,Lawyer 63 Lite Smartphone,487.57,3334cd07-e6b3-4561-966d-273534952c00,Smartphone Attorney 39 Lite,750.57,0.8121,-263.0,-35.04
+aa94a1d4-3f52-4dae-b371-d64dfe87a17b,StandardTech_Delta,Beautiful 98 Lite Smartwatch,813.22,2c2cd22b-a568-45c6-812a-1f9b15969802,Smartwatch More 20 Lite,970.07,0.8319,-156.85,-16.17
+9758a25f-dad8-42da-be17-ddb3304c9c7b,StandardTech_Delta,Tend 55 Smartwatch,747.55,bdcbfffc-cdfb-44e9-96cb-dafb59bb8900,Smartwatch Nearly 54 Pro,320.06,0.7614,427.49,133.57
+0485742a-6d22-413c-a56d-f639edd9636e,BudgetBrand_Beta,Professional 82 Lite Smartwatch,748.9,9c78bade-8ec7-4ccb-bd9d-ef75113808db,Smartwatch Decide 82 Pro,1178.01,0.8124,-429.11,-36.43
+560fc071-38c6-430f-bb3e-d7bdfae96dd3,BudgetBrand_Beta,Practice 26 Smartphone,532.41,b062259e-524a-4652-8958-b354268e81b4,Smartphone Practice 61 Pro,628.65,0.8065,-96.24,-15.31
+b62a7941-59dc-4e0f-b168-5db847d28391,BudgetBrand_Beta,Last 62 Max Tablet,463.06,400035f0-df7d-4dd7-a36e-16089acb394a,Tablet Let 60 Max,858.73,0.8264,-395.67,-46.08
+19cb84c8-9b45-43bc-a892-464d47b885fa,BudgetBrand_Beta,Kid 32 Pro Smartphone,278.21,04edf187-6553-496b-ab96-5b35a2637d77,Smartphone Son 30 Max,270.84,0.7704,7.37,2.72
+215bdef5-dcaa-4893-853d-1af98d40aeb2,BudgetBrand_Beta,Lawyer 24 Ultra Laptop,1017.02,7dc42f12-fe9b-40e1-bca3-765350c76baa,Laptop Law 37 Ultra,624.63,0.7901,392.39,62.82
+ca77736e-80fd-463d-b3d3-6295ee6bcb89,PremiumTech_Gamma,Throughout 72X Smartwatch,839.1,57076494-05f4-449b-af10-b6ccdcaa5994,Smartwatch Particularly 57X,472.63,0.8677,366.47,77.54
+dec91438-884f-41a7-af48-1fc07eba0464,PremiumTech_Gamma,Age 22 Ultra Smartphone,1550.74,db9eb2e6-18f4-46dd-9071-ce940ff48fe8,Smartphone Today 17 Ultra,268.34,0.7881,1282.4,477.9
+4bde7d88-3867-462d-9a3b-ce8e4dac49f6,PremiumTech_Gamma,About 21 Lite Smartphone,1792.62,610114f4-2322-4464-ad6d-84efd4d9a0ae,Smartphone Could 26 Lite,918.54,0.9086,874.08,95.16
+154f9eb4-5316-4cb5-9e7e-00e5f8e351ea,PremiumTech_Gamma,Approach 83X Tablet,2162.84,267eddce-df8f-4197-9a4a-99b2e806133c,Tablet Area 81X,778.61,0.7653,1384.23,177.78
+f71925ae-bb00-44fa-b822-b51b5b00f1a0,BudgetBrand_Beta,Your 91 Max Smartwatch,566.17,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.8675,136.22,31.68
+b0285484-beea-44d3-b8fc-75131b3fd4b0,StandardTech_Delta,Far 23 Max Laptop,1091.89,334477eb-56b0-4052-b2f7-5350f9a732dc,Laptop Call 19 Max,856.05,0.8191,235.84,27.55
+a13a9da2-94e7-4b2a-b434-02ef44cfa6ba,PremiumTech_Gamma,Idea 84 Ultra Smartphone,647.84,4b26f0a3-33b1-4ca4-b74d-34f5caf07226,Smartphone Idea 78 Pro,1276.76,0.7972,-628.92,-49.26
+d0cb079f-2f5d-4f13-b59a-97252e77abe3,PremiumTech_Gamma,System 97 Smartphone,623.12,a1b970d0-7a81-44de-b205-07bbfb16f757,Smartphone Simple 97 Pro,1520.62,0.824,-897.5,-59.02
+232585b4-86da-4596-b96c-2da019a8ec19,BudgetBrand_Beta,Right 78 Lite Tablet,309.08,8a3c8743-a808-44f2-92a8-080920d19fc0,Tablet Just 69 Lite,480.33,0.8431,-171.25,-35.65
+9d9e4da2-1387-4cda-9b78-87ed4824faf3,BudgetBrand_Beta,If 88 Lite Tablet,357.32,38aa76df-db6b-439b-b6dd-9529f704d72f,Tablet Then 89 Lite,749.74,0.9397,-392.42,-52.34
+6cdcd3be-adef-4777-ae6d-f7e899802368,PremiumTech_Gamma,Goal 16X Tablet,520.5,3ba4f2ba-9450-4024-bdb5-8d062621d32d,Tablet Into 16,860.72,0.7866,-340.22,-39.53
+cf8b4eb2-43f1-4176-aed1-58095e7e2813,PremiumTech_Gamma,Citizen 86X Laptop,485.33,6f0b5b2b-9751-4f49-b8ac-e4867eb6c0a9,Laptop Kind 86,1137.88,0.7537,-652.55,-57.35
+63fe557c-25d4-4c19-91fc-4c232586dcd1,PremiumTech_Gamma,What 92 Ultra Laptop,538.69,207bbe21-a7e8-418e-9df6-d4ac46feacd4,Laptop Example 66 Ultra,1289.64,0.8322,-750.95,-58.23
+51beadc1-5a44-4143-a290-8017c47d336f,PremiumTech_Gamma,Likely 93X Smartwatch,913.52,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8222,-23.0,-2.46
+89eb56c1-7f42-4889-8ca1-7f756b2d470a,BudgetBrand_Beta,Miss 55 Lite Smartwatch,521.68,19108be5-8ce2-4ea3-9b20-a56edc815fe7,Smartwatch Challenge 55 Lite,526.47,0.8022,-4.79,-0.91
+3c359ce2-1656-47c0-b3fd-ec76382645ad,PremiumTech_Gamma,None 64 Max Smartphone,683.9,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.8199,160.82,30.74
+0dd867e5-5f26-42a6-acb9-b655f7048d14,PremiumTech_Gamma,Skin 18 Max Smartphone,899.23,55bbfd22-c9a8-4bdd-b5b2-5ed1af1b5316,Smartphone Up 15 Max,484.88,0.785,414.35,85.45
+c3f26a39-2653-4e2b-aa9f-687ad04f6197,PremiumTech_Gamma,Science 14 Ultra Smartphone,1018.42,db9eb2e6-18f4-46dd-9071-ce940ff48fe8,Smartphone Today 17 Ultra,268.34,0.7536,750.08,279.53
+d109ffe5-13c3-4c1b-977a-80b89ae6befe,BudgetBrand_Beta,Car 96 Lite Smartwatch,367.04,f3de6bc2-899b-4f4b-bec2-e72ac832b3f0,Smartwatch Car 39 Lite,555.39,0.8855,-188.35,-33.91
+5cda0385-13eb-4358-9ab9-f6621bc02912,StandardTech_Delta,Room 60 Smartwatch,461.83,6160a6b4-9360-415f-83fe-0183e172b725,Smartwatch Occur 60,449.81,0.7817,12.02,2.67
+fc8ade6a-9051-485e-8b7c-e5c690968629,BudgetBrand_Beta,Where 40 Ultra Laptop,450.32,8e59f579-64cf-49b9-850e-1961b363d272,Laptop Bit 42 Ultra,428.42,0.7775,21.9,5.11
+bdcfc159-e581-41bc-a843-ee9854d144d5,PremiumTech_Gamma,Information 65 Max Smartphone,1068.82,74d9d1f5-0877-4804-bfde-98140ec0ad4b,Smartphone Until 73 Max,267.38,0.8407,801.44,299.74
+142925a0-768e-412d-aeb0-0fb926cb2e99,PremiumTech_Gamma,Most 13 Ultra Tablet,1445.11,c87d01c2-92e8-48b1-9e00-3828d5935e79,Tablet Must 3 Ultra,1107.83,0.8702,337.28,30.45
+293a60be-b7f3-40ad-84d1-c310240f92a4,StandardTech_Delta,Value 81 Max Laptop,682.5,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.7892,89.95,15.18
+aed0cbcf-c630-4536-b677-9a11e403999b,BudgetBrand_Beta,More 67X Smartphone,262.56,1d2fed2a-485f-4888-9e23-da4b9e21741f,Smartphone Recognize 67X,481.23,0.8938,-218.67,-45.44
+eac9b1cc-9ea3-43ea-9b64-6a3368b666d6,BudgetBrand_Beta,Rate 18 Max Laptop,251.64,334477eb-56b0-4052-b2f7-5350f9a732dc,Laptop Call 19 Max,856.05,0.8273,-604.41,-70.6
+fdc2705c-e023-482a-a09d-d9e84348a887,PremiumTech_Gamma,Response 17 Max Tablet,2214.18,1c654aa2-c63c-421d-a443-5958eacf33a9,Tablet Sure 17 Max,671.34,0.8191,1542.84,229.81
+615a58bd-c632-454b-99e0-3598fce12a25,BudgetBrand_Beta,American 70 Lite Smartwatch,320.35,b5c43078-197d-405f-bb20-d1546ff98cf7,Smartwatch Work 74 Lite,1527.3,0.8116,-1206.95,-79.03
+15663d1a-2d15-420b-a2bc-67154087be6a,StandardTech_Delta,Assume 47 Pro Smartphone,534.85,af001605-ae93-4319-a11f-98efdc3c423a,Smartphone Mean 39 Pro,1236.43,0.7845,-701.58,-56.74
+6b4a3541-f123-467e-996a-2b3632d7cc22,PremiumTech_Gamma,Then 7 Pro Laptop,1382.26,cc8155da-8604-4d41-b1e7-ca38e28065d7,Laptop Former 78 Pro,558.48,0.763,823.78,147.5
+32d4d3a5-98dd-4c3c-a4ce-b832c8776e4b,PremiumTech_Gamma,Meet 61X Tablet,682.01,a812cf1b-69b3-4bf2-9dd0-9e342b4088da,Tablet Within 66X,1136.44,0.752,-454.43,-39.99
+d51f6de1-f17d-4a26-b357-d500fcfd348c,BudgetBrand_Beta,Treatment 41 Ultra Tablet,603.93,8fe275b1-24e7-4383-8429-e12c347f1a8c,Tablet Treatment 8,938.99,0.7805,-335.06,-35.68
+3dd6831b-ac5d-4133-aa2a-dcade8ca5b2e,StandardTech_Delta,Individual 1 Max Tablet,505.76,2ad11fe8-7d1b-495e-b1a0-449dd703262f,Tablet Her 2 Max,1032.39,0.7839,-526.63,-51.01
+17e03df5-17df-45b3-b429-c8cf52891c31,StandardTech_Delta,Suddenly 17 Max Smartphone,1159.88,db9eb2e6-18f4-46dd-9071-ce940ff48fe8,Smartphone Today 17 Ultra,268.34,0.7788,891.54,332.24
+f8ef32ee-ebac-42ef-8b2e-1eb3b523b1f3,StandardTech_Delta,Agree 56 Max Smartphone,593.01,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.8263,69.93,13.37
+a09fc700-24ce-4460-af5a-9491153d1653,PremiumTech_Gamma,Daughter 69X Smartwatch,599.21,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.7733,-337.31,-36.02
+d69bdeb1-e9a7-45e0-9c84-88dbd83940c9,PremiumTech_Gamma,Agency 82 Pro Smartwatch,1895.8,9c78bade-8ec7-4ccb-bd9d-ef75113808db,Smartwatch Decide 82 Pro,1178.01,0.8164,717.79,60.93
+58c6d166-fe65-4782-97c2-6cfdf9d59f7f,PremiumTech_Gamma,How 41 Laptop,550.38,d5e0a664-e4db-44c8-a817-4c8598197749,Laptop Like 45,799.34,0.786,-248.96,-31.15
+5d697934-ddeb-48a4-b75f-dd572700260b,BudgetBrand_Beta,Member 79 Pro Tablet,671.97,7aaaf675-b807-4b46-8814-e14eb5bc1efc,Tablet Then 60 Pro,463.22,0.7765,208.75,45.06
+460f01a5-4480-402d-a067-902bf099e2b6,PremiumTech_Gamma,Building 28 Lite Smartphone,1754.25,610114f4-2322-4464-ad6d-84efd4d9a0ae,Smartphone Could 26 Lite,918.54,0.8142,835.71,90.98
+f243b5c6-833d-4595-afa1-c2327eecdc53,PremiumTech_Gamma,Meet 26 Lite Smartwatch,565.0,8e6b2439-6a1e-4d9a-b05f-052bd682a0b4,Smartwatch Type 29 Lite,470.86,0.7858,94.14,19.99
+966b91e7-c435-4e28-8b0c-17099569f8cb,BudgetBrand_Beta,Instead 25 Pro Smartphone,722.25,74bc405c-ffc1-4ef6-a61f-135f7fc706f0,Smartphone Determine 25 Pro,704.24,0.8287,18.01,2.56
+1b88fe69-9f77-47ca-9199-839cd0de4fb6,BudgetBrand_Beta,Forget 22X Smartphone,435.12,b6ddbd11-ae86-4837-8cc1-02507edd8483,Smartphone Almost 21X,598.54,0.8276,-163.42,-27.3
+37164f31-1298-4e9c-becd-2b8c5b952506,PremiumTech_Gamma,It 38 Pro Smartphone,1119.93,af001605-ae93-4319-a11f-98efdc3c423a,Smartphone Mean 39 Pro,1236.43,0.8914,-116.5,-9.42
+a4c755b0-0490-4b68-88f8-2df60571dd83,StandardTech_Delta,Appear 64 Pro Smartphone,888.62,ce4ba2bb-63d3-4e8e-bcbb-859a95966725,Smartphone Enter 64,1124.87,0.7986,-236.25,-21.0
+b9272714-6a42-4bd5-8d71-82b4d471104f,BudgetBrand_Beta,Why 68 Smartwatch,669.9,1c405045-4a22-4ae9-a2f9-cafe2eb23ca3,Smartwatch Such 79 Pro,767.14,0.8136,-97.24,-12.68
+de36390a-b030-4415-af21-db2c0143d636,PremiumTech_Gamma,Future 89 Pro Laptop,323.59,a8be8d1f-4b1c-4df3-8865-b35ce79524eb,Laptop You 85 Pro,537.81,0.8142,-214.22,-39.83
+caa81f13-9cdd-49a7-b01b-a134544ee743,PremiumTech_Gamma,Area 34 Tablet,645.52,267eddce-df8f-4197-9a4a-99b2e806133c,Tablet Area 81X,778.61,0.8205,-133.09,-17.09
+e346c1b7-9589-4035-80c6-e3ff25e36ccd,PremiumTech_Gamma,Task 49X Smartwatch,1047.22,a2bc372f-7412-4293-8729-4739614ff3d7,Smartwatch Present 47X,745.85,0.7859,301.37,40.41
+43892f66-1780-49e9-b9d0-07627b92a41d,PremiumTech_Gamma,To 53 Smartwatch,319.13,bdcbfffc-cdfb-44e9-96cb-dafb59bb8900,Smartwatch Nearly 54 Pro,320.06,0.8613,-0.93,-0.29
+356ad651-5727-4d83-9ac2-c99a7cd6572f,PremiumTech_Gamma,Bad 64 Smartwatch,666.79,2dd93719-f8d9-4f33-86d9-03c0ad987301,Smartwatch Might 64 Lite,474.02,0.8545,192.77,40.67
+1b6fb706-e04e-4585-b601-16cf25b4c7aa,PremiumTech_Gamma,Image 58 Lite Smartwatch,429.36,2dd93719-f8d9-4f33-86d9-03c0ad987301,Smartwatch Might 64 Lite,474.02,0.81,-44.66,-9.42
+ed4b229f-1e4a-4016-83fc-f7b75a19d7ab,PremiumTech_Gamma,Size 15 Max Tablet,1166.34,1c654aa2-c63c-421d-a443-5958eacf33a9,Tablet Sure 17 Max,671.34,0.7719,495.0,73.73
+4684833e-19dd-4b90-8839-c8e410db5fdc,BudgetBrand_Beta,Race 32 Smartwatch,667.68,b69d2f48-3653-4588-afd5-8fe765c62548,Smartwatch Little 32 Pro,431.52,0.7891,236.16,54.73
+a30bd3b5-58fe-4bd2-b41d-85cdc9257285,PremiumTech_Gamma,Draw 80 Lite Tablet,426.32,b2414482-5198-44d8-8643-3603c92a7d7c,Tablet Ask 72 Lite,942.25,0.7567,-515.93,-54.76
+2bb4a408-13b4-44f6-a19a-17f6438a819e,PremiumTech_Gamma,Compare 24 Max Smartwatch,773.23,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.8206,343.28,79.84
+c1472ff2-2ad4-4bba-80ce-350586780a98,BudgetBrand_Beta,Break 6 Max Tablet,389.12,608d4b54-1913-4b90-8286-675d460db751,Tablet Break 88 Max,446.94,0.8731,-57.82,-12.94
+5b7117bd-2442-4191-be7c-7d6ea8cc4515,PremiumTech_Gamma,Member 15 Pro Smartphone,674.26,55bbfd22-c9a8-4bdd-b5b2-5ed1af1b5316,Smartphone Up 15 Max,484.88,0.7668,189.38,39.06
+f1fcfc36-6ad3-4c40-96d2-6487641a4b74,BudgetBrand_Beta,Box 36 Ultra Smartphone,322.1,a535f9d7-43ff-4dea-bbd9-b01571127f4b,Smartphone Pretty 44 Ultra,705.09,0.802,-382.99,-54.32
+9fb109a3-4a2f-4373-b777-c81685ef875e,BudgetBrand_Beta,Structure 45 Lite Smartwatch,299.42,13f8e789-b1e9-4b1a-b4b5-49bedb19de67,Smartwatch Space 38 Lite,673.03,0.7845,-373.61,-55.51
+fef43c9c-2484-457f-854a-8e82b69415c7,StandardTech_Delta,Certainly 45 Pro Smartphone,620.47,d1c56a00-4bb1-4407-b30a-d7de27afbff9,Smartphone Of 45 Lite,1123.48,0.7739,-503.01,-44.77
+aeee2302-23a1-4fdd-9402-c7becdebdd3c,PremiumTech_Gamma,Well 13X Smartphone,786.13,b6ddbd11-ae86-4837-8cc1-02507edd8483,Smartphone Almost 21X,598.54,0.8236,187.59,31.34
+2ef17a90-8bbb-4f3f-b60e-36aaa0d980ba,PremiumTech_Gamma,Special 26 Lite Smartphone,1036.61,610114f4-2322-4464-ad6d-84efd4d9a0ae,Smartphone Could 26 Lite,918.54,0.9559,118.07,12.85
+5aac72b1-77e7-4d81-9b88-fc72b66cdb02,PremiumTech_Gamma,How 56X Smartwatch,1169.42,57076494-05f4-449b-af10-b6ccdcaa5994,Smartwatch Particularly 57X,472.63,0.8942,696.79,147.43
+4d696e19-e827-4dee-9d7e-4eb723fd6ade,BudgetBrand_Beta,Late 60 Smartphone,343.19,008ffab9-38c4-4b38-a8ae-57b9c262cad0,Smartphone Three 59 Ultra,586.46,0.7602,-243.27,-41.48
+c353ac87-ceb7-438a-b67a-92b701862029,BudgetBrand_Beta,Stop 32 Ultra Smartwatch,630.13,e7dd93a5-2b51-4424-b595-459de5d20eae,Smartwatch Off 36 Ultra,1045.57,0.8179,-415.44,-39.73
+6405d362-719d-4add-817c-6779d52d8f91,PremiumTech_Gamma,According 63 Pro Tablet,718.09,e904ee42-8845-46f5-9e52-1d486a499f0b,Tablet Likely 61 Pro,630.16,0.7531,87.93,13.95
+4a3fcfda-7aff-49bd-b9e5-8450334a34a8,StandardTech_Delta,Town 85 Lite Smartphone,445.98,f62ecf88-5c29-450b-810b-fc29be9cafcf,Smartphone Itself 98 Lite,605.45,0.801,-159.47,-26.34
+a68213c7-a525-4cd0-88b9-b2e94d81c859,PremiumTech_Gamma,Keep 55 Max Smartwatch,627.13,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.9109,-108.57,-14.76
+c8f3332a-4741-4ca4-a3d9-9d90c964f746,PremiumTech_Gamma,Develop 45 Pro Smartphone,984.09,d1c56a00-4bb1-4407-b30a-d7de27afbff9,Smartphone Of 45 Lite,1123.48,0.7692,-139.39,-12.41
+937749f6-2e2d-4681-a8b2-60709b1872ac,PremiumTech_Gamma,Sound 85 Max Smartwatch,1834.49,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.7976,1098.79,149.35
+28bfffdd-bb9d-4c31-9a1e-b729078ebe4e,PremiumTech_Gamma,Section 65 Max Smartphone,1237.75,74d9d1f5-0877-4804-bfde-98140ec0ad4b,Smartphone Until 73 Max,267.38,0.8147,970.37,362.92
+0fda6ca4-107a-4bcc-ac20-d2016b88ccd0,BudgetBrand_Beta,Stuff 31 Smartphone,711.3,88cc4d49-669b-49b8-950d-f1a07aaf2001,Smartphone Floor 31 Pro,392.66,0.761,318.64,81.15
+a10db956-0634-4af6-9505-06dd16054b9e,StandardTech_Delta,Left 87 Smartwatch,665.05,f42323d9-11ea-4815-bddc-44f5deaf9631,Smartwatch Right 90,856.72,0.7691,-191.67,-22.37
+2f701b32-5738-4b52-926c-4e50dd4f4af2,PremiumTech_Gamma,Relate 13 Max Smartwatch,1365.23,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.8177,935.28,217.53
+705a501c-1131-4c8b-8d35-637c234bae09,PremiumTech_Gamma,Rest 94 Max Smartphone,740.92,74d9d1f5-0877-4804-bfde-98140ec0ad4b,Smartphone Until 73 Max,267.38,0.8,473.54,177.1
+a73a366e-4357-4225-bc24-a159eada2885,BudgetBrand_Beta,Parent 31 Max Laptop,929.09,64058e04-b393-4b2d-bf23-f095221a5dd0,Laptop Onto 34 Max,998.22,0.7921,-69.13,-6.93
+6e77cdd3-59aa-4cd5-a67c-7bd739a9a8a9,BudgetBrand_Beta,Avoid 54X Laptop,666.51,1b552618-e57e-42d3-a3dd-e733b225574e,Laptop Be 59X,1059.16,0.7642,-392.65,-37.07
+cec7b903-e369-41c0-80a8-5dbdbf5a910f,BudgetBrand_Beta,Well 48 Ultra Smartphone,400.33,a535f9d7-43ff-4dea-bbd9-b01571127f4b,Smartphone Pretty 44 Ultra,705.09,0.8816,-304.76,-43.22
+8b2c65b5-f039-4686-800d-083a138d8006,BudgetBrand_Beta,Play 84 Lite Smartwatch,677.94,13365c0c-82ff-4f2e-878f-07cf170fa87b,Smartwatch Despite 89 Lite,957.84,0.782,-279.9,-29.22
+b2c68986-3c2f-4b76-ba58-4a4b092e9fab,BudgetBrand_Beta,Certain 67X Laptop,349.02,1b552618-e57e-42d3-a3dd-e733b225574e,Laptop Be 59X,1059.16,0.7602,-710.14,-67.05
+9c186d49-dac5-409e-8772-9adf0f49d01a,PremiumTech_Gamma,Less 84 Lite Tablet,1522.74,38aa76df-db6b-439b-b6dd-9529f704d72f,Tablet Then 89 Lite,749.74,0.9167,773.0,103.1
+9bd65690-e8f9-4c88-86a7-6b07efede7bb,PremiumTech_Gamma,Lawyer 69 Smartwatch,1786.34,48729a4d-98c7-472a-864e-9a13c29cfc0c,Smartwatch Situation 69 Pro,652.37,0.7647,1133.97,173.82
+c8594dfb-6d73-4d1d-9da1-497a6f1f9af1,PremiumTech_Gamma,Somebody 44X Smartphone,683.38,a535f9d7-43ff-4dea-bbd9-b01571127f4b,Smartphone Pretty 44 Ultra,705.09,0.7513,-21.71,-3.08
+44cca057-5c98-48f4-8636-8d129d94813f,PremiumTech_Gamma,Administration 36 Ultra Tablet,716.09,cac8d87e-a689-407f-b60b-4f875dd8effc,Tablet After 30 Ultra,610.68,0.8256,105.41,17.26
+7aeee7df-5bd5-4037-b744-459609791408,PremiumTech_Gamma,Receive 33 Lite Smartphone,1507.67,bdbc34f8-c8dd-49bb-b42e-8714a51581ba,Smartphone Total 61 Lite,902.58,0.7742,605.09,67.04
+2e07a11f-70c0-44f6-9065-2764f40b0779,BudgetBrand_Beta,Pull 72 Pro Smartwatch,927.92,91fb8925-f511-4438-8d89-2cedc1f31143,Smartwatch For 72 Ultra,648.89,0.8099,279.03,43.0
+f3a2dc1d-0f91-4e97-ba5b-171cb7a4c108,StandardTech_Delta,Real 5X Smartwatch,554.84,7a4a902f-21d6-4b0f-b1ac-040d6c1cc405,Smartwatch Light 2X,694.71,0.7538,-139.87,-20.13
+f14656f1-787e-406b-9fed-5cb7a6e80b4f,BudgetBrand_Beta,Quality 55 Smartwatch,334.23,bdcbfffc-cdfb-44e9-96cb-dafb59bb8900,Smartwatch Nearly 54 Pro,320.06,0.7719,14.17,4.43
+1b3206f0-0689-4b1c-975a-ae69e9707c9e,PremiumTech_Gamma,Financial 80 Max Smartwatch,1741.91,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.8141,1006.21,136.77
+8c58fff0-a15c-4032-930e-7347ff70abaa,PremiumTech_Gamma,She 20 Ultra Laptop,996.96,0f9ca17b-8db8-4adf-ba3e-46b096f84ff7,Laptop Assume 20 Max,1520.48,0.7829,-523.52,-34.43
+91c069ee-3ad1-448f-ab39-c4dcc94b3a6f,PremiumTech_Gamma,Up 53 Laptop,1602.34,1b552618-e57e-42d3-a3dd-e733b225574e,Laptop Be 59X,1059.16,0.7648,543.18,51.28
+6bc822f4-6893-438a-94dd-93141e32e3e1,PremiumTech_Gamma,Their 17 Max Smartwatch,1686.29,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.887,1256.34,292.21
+83d04bac-21e3-4238-92b1-178bfd6c47e3,PremiumTech_Gamma,Many 96X Tablet,931.02,a812cf1b-69b3-4bf2-9dd0-9e342b4088da,Tablet Within 66X,1136.44,0.8393,-205.42,-18.08
+562e121f-e5fa-455d-9320-8f77e5bdbb3e,BudgetBrand_Beta,Trial 68 Max Smartphone,289.97,6c6d282b-69e0-4370-abf7-a5d01ccec1ef,Smartphone Simply 68 Ultra,380.89,0.7699,-90.92,-23.87
+7a239f3c-c1f6-428b-8a0e-fbe56f8963b3,BudgetBrand_Beta,Perhaps 78 Pro Smartphone,402.74,4b26f0a3-33b1-4ca4-b74d-34f5caf07226,Smartphone Idea 78 Pro,1276.76,0.9013,-874.02,-68.46
+84868583-906a-495d-8c5c-994057537534,StandardTech_Delta,Personal 48 Smartwatch,761.86,a2bc372f-7412-4293-8729-4739614ff3d7,Smartwatch Present 47X,745.85,0.8097,16.01,2.15
+35ef2b60-bb21-4347-bd3c-902ae1e3eda6,PremiumTech_Gamma,Watch 68 Smartwatch,1690.62,48729a4d-98c7-472a-864e-9a13c29cfc0c,Smartwatch Situation 69 Pro,652.37,0.7636,1038.25,159.15
+3940093a-705c-491e-bc94-28af461aef63,PremiumTech_Gamma,Law 67 Ultra Smartwatch,1304.39,54d09314-b0ca-4249-bb41-7aed90c0e607,Smartwatch Two 67 Ultra,568.17,0.8876,736.22,129.58
+34f3ab8e-1891-425c-a418-c7fd47543604,StandardTech_Delta,Value 22 Max Tablet,684.32,1c654aa2-c63c-421d-a443-5958eacf33a9,Tablet Sure 17 Max,671.34,0.7568,12.98,1.93
+7d058c07-01b4-4dfc-b1f4-36eacc8abd69,PremiumTech_Gamma,Old 66 Pro Smartwatch,812.77,af35fbc0-e105-4ec8-abf3-ef9939d38f2b,Smartwatch Board 66 Pro,886.07,0.8596,-73.3,-8.27
+143dbd6c-cdbb-4c1f-9a8d-785ef7eba7e9,PremiumTech_Gamma,Seat 16 Lite Tablet,1081.09,2cf6bf75-6a5e-4920-bf5a-e7e653a3dd5a,Tablet This 18 Lite,474.7,0.7688,606.39,127.74
+12f776d1-c6ec-457f-ac0d-88188349c078,PremiumTech_Gamma,Size 29 Ultra Smartphone,1112.99,23bab528-6a08-4aa0-a57c-5c02ba85e403,Smartphone Begin 28 Ultra,875.04,0.7704,237.95,27.19
+e0a8a8af-d66f-4fff-a93f-d7ec8ee43f7f,PremiumTech_Gamma,Seat 89X Smartphone,897.43,e2ed8686-b334-42cb-9a3f-0ad169a9aff9,Smartphone Whole 89X,615.37,0.8623,282.06,45.84
+7bf6b2ad-5944-469c-a341-441c3c165571,BudgetBrand_Beta,Detail 91 Tablet,730.65,ac13b249-90d2-4d54-bd22-f7fca8eb2ba6,Tablet Mind 91,670.76,0.775,59.89,8.93
+6467e0c0-a149-4b65-8bf7-8eb17d7f2fed,BudgetBrand_Beta,Nice 85 Smartwatch,902.93,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8102,-33.59,-3.59
+6cc3f8aa-a994-4d14-bf55-5c7d534d388e,StandardTech_Delta,Piece 46 Lite Laptop,754.01,5f44b716-b6e5-4d9a-b150-07d2a54427ec,Laptop Because 33 Lite,742.89,0.7851,11.12,1.5
+ba6a741c-7c4a-44cf-84b0-703f0dfc73c1,BudgetBrand_Beta,Sport 42 Max Smartphone,876.21,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.8182,353.13,67.51
+c790b84c-34c9-43ae-8938-279c2aa20c1e,BudgetBrand_Beta,Discuss 44 Ultra Smartphone,399.14,a535f9d7-43ff-4dea-bbd9-b01571127f4b,Smartphone Pretty 44 Ultra,705.09,0.8567,-305.95,-43.39
+654135f8-8923-4eb6-9690-efa92830affa,StandardTech_Delta,At 84 Pro Smartwatch,658.1,9c78bade-8ec7-4ccb-bd9d-ef75113808db,Smartwatch Decide 82 Pro,1178.01,0.8781,-519.91,-44.13
+0528d309-6a56-487d-bb8e-37e2c32bba73,PremiumTech_Gamma,Candidate 49 Smartphone,822.42,61874fa9-5c09-4a5c-985d-fd17925814d9,Smartphone During 49,1169.43,0.9148,-347.01,-29.67
+f785dcc1-38e5-41c4-97d2-efe76df5fa4a,BudgetBrand_Beta,Agency 39 Max Laptop,789.79,64058e04-b393-4b2d-bf23-f095221a5dd0,Laptop Onto 34 Max,998.22,0.7672,-208.43,-20.88
+5263f8e0-3c59-49c6-a6ea-0997f5a02c0a,StandardTech_Delta,Other 77 Pro Smartwatch,503.43,1c405045-4a22-4ae9-a2f9-cafe2eb23ca3,Smartwatch Such 79 Pro,767.14,0.8803,-263.71,-34.38
+851ab93f-297e-4f2f-837c-e599c1c353c4,BudgetBrand_Beta,Main 91X Smartwatch,433.28,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8303,-503.24,-53.74
+cd9b79fd-a04c-47f6-abb4-71577ec469d8,BudgetBrand_Beta,Smile 16 Pro Tablet,654.41,3ba4f2ba-9450-4024-bdb5-8d062621d32d,Tablet Into 16,860.72,0.8167,-206.31,-23.97
+b84e2f11-4b52-4dc2-bee9-19726f7b93e7,BudgetBrand_Beta,Network 63 Lite Tablet,493.72,8a3c8743-a808-44f2-92a8-080920d19fc0,Tablet Just 69 Lite,480.33,0.7637,13.39,2.79
+cd853347-3457-4c7f-af5d-b99c85f3cb12,PremiumTech_Gamma,Win 87X Smartphone,483.15,e2ed8686-b334-42cb-9a3f-0ad169a9aff9,Smartphone Whole 89X,615.37,0.8257,-132.22,-21.49
+2a0b83f4-22a5-47cf-ad87-07d5da36a2b6,PremiumTech_Gamma,Positive 92 Lite Smartphone,931.9,f62ecf88-5c29-450b-810b-fc29be9cafcf,Smartphone Itself 98 Lite,605.45,0.8446,326.45,53.92
+a0fa7665-584f-418a-b9dd-11e1e222c775,StandardTech_Delta,Give 13 Ultra Tablet,388.64,c87d01c2-92e8-48b1-9e00-3828d5935e79,Tablet Must 3 Ultra,1107.83,0.8702,-719.19,-64.92
+85b69e95-cc00-4f08-a06f-addb1a31c87e,StandardTech_Delta,Option 70 Lite Tablet,411.57,b2414482-5198-44d8-8643-3603c92a7d7c,Tablet Ask 72 Lite,942.25,0.8099,-530.68,-56.32
+13e9e070-52c6-4562-8010-2dc0dfe6b589,PremiumTech_Gamma,Concern 1 Max Tablet,1567.88,2ad11fe8-7d1b-495e-b1a0-449dd703262f,Tablet Her 2 Max,1032.39,0.8322,535.49,51.87
+f4927b35-36c2-4bc3-9799-d80d9afa3fb4,BudgetBrand_Beta,Opportunity 51 Pro Smartwatch,603.14,09f64405-0b99-4034-8a4e-255280051b10,Smartwatch Bill 51 Pro,545.88,0.7939,57.26,10.49
+e656cfbc-8ed2-4e16-9ec8-0917af744001,BudgetBrand_Beta,Compare 82 Smartwatch,416.51,9c78bade-8ec7-4ccb-bd9d-ef75113808db,Smartwatch Decide 82 Pro,1178.01,0.8086,-761.5,-64.64
+ff7661bb-e054-4ba1-8f4e-a9209df20554,BudgetBrand_Beta,Learn 84X Smartphone,871.48,2a25a888-0f02-4ad0-a706-7ef466aa9385,Smartphone Apply 84X,926.19,0.8116,-54.71,-5.91
+b20c3a3f-fee8-4cf1-8b3e-2b6e65f69897,PremiumTech_Gamma,Whether 48 Ultra Tablet,543.46,e61415dd-5251-4645-8b94-cf8d9145aa38,Tablet Realize 48,687.48,0.7905,-144.02,-20.95
+1691c83a-7687-453e-ae26-5c9590f1c7ee,PremiumTech_Gamma,Thousand 1 Pro Smartwatch,1013.71,2f1ef8dc-34f9-42b7-8580-a4ae9b72a9fe,Smartwatch Must 10 Pro,348.3,0.7984,665.41,191.05
+02ac1c61-c9ea-45b9-ab59-97f2c447ee3f,PremiumTech_Gamma,But 12 Max Laptop,700.09,bffa749e-45bf-42c3-88a5-ad033f4fa031,Laptop Through 3 Max,588.74,0.8174,111.35,18.91
+45d62ecd-3030-47f4-95d4-999b39d88a14,PremiumTech_Gamma,Sing 17 Lite Smartwatch,1513.24,706ad042-ae6b-4455-9cdd-d7c2d25a0b3f,Smartwatch Around 16,549.19,0.7736,964.05,175.54
+6f5a181a-b1ca-464c-9372-748497f483d6,BudgetBrand_Beta,White 46 Lite Smartwatch,495.11,2c2cd22b-a568-45c6-812a-1f9b15969802,Smartwatch More 20 Lite,970.07,0.8302,-474.96,-48.96
+ef4c113d-c35f-4e12-bbfb-48d5e09f6e24,PremiumTech_Gamma,Side 52 Ultra Smartphone,609.02,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.8683,85.94,16.43
+caf91924-4f2c-4cfd-9724-5dacf8673a5b,PremiumTech_Gamma,Win 39X Smartwatch,1078.45,2c435667-7b87-4b4a-8afb-c4fe531f04af,Smartwatch Establish 39 Pro,541.3,0.8022,537.15,99.23
+db964db1-3c76-46e5-af41-87bc1493794a,PremiumTech_Gamma,Space 19 Ultra Smartphone,1264.93,db9eb2e6-18f4-46dd-9071-ce940ff48fe8,Smartphone Today 17 Ultra,268.34,0.7547,996.59,371.39
+805f6a69-5700-48c1-9cbe-693e5e7f78d9,BudgetBrand_Beta,Sit 76 Ultra Laptop,297.21,207bbe21-a7e8-418e-9df6-d4ac46feacd4,Laptop Example 66 Ultra,1289.64,0.767,-992.43,-76.95
+6cfb6acc-2e0c-4488-a76f-7d3c62522f26,PremiumTech_Gamma,Test 1X Smartwatch,816.48,7a4a902f-21d6-4b0f-b1ac-040d6c1cc405,Smartwatch Light 2X,694.71,0.7537,121.77,17.53
+624d2ff7-81c8-4068-931e-5f8920f5128d,PremiumTech_Gamma,They 14 Pro Smartwatch,586.49,bd90b81a-fbe0-46b8-ae0f-65a82a131c1f,Smartwatch See 15,527.07,0.8636,59.42,11.27
+6ccb9163-4d8e-4d5e-8df4-73bbc577d3a5,PremiumTech_Gamma,Rich 59 Lite Tablet,864.62,e83ec3a0-1445-487e-aff6-881f77dd362b,Tablet Rich 92 Lite,435.74,0.8629,428.88,98.43
+d81b6bb7-55c6-48d6-b647-2ba8793a650c,PremiumTech_Gamma,Evening 95X Tablet,796.34,a812cf1b-69b3-4bf2-9dd0-9e342b4088da,Tablet Within 66X,1136.44,0.7724,-340.1,-29.93
+725f875a-047c-4fe5-aac4-75a55b5cd6c5,PremiumTech_Gamma,Place 88 Lite Smartphone,1686.3,f62ecf88-5c29-450b-810b-fc29be9cafcf,Smartphone Itself 98 Lite,605.45,0.8233,1080.85,178.52
+2cdc1cc0-3fa6-4025-a56e-5170bd1a2704,BudgetBrand_Beta,Garden 39 Pro Smartphone,509.32,af001605-ae93-4319-a11f-98efdc3c423a,Smartphone Mean 39 Pro,1236.43,0.781,-727.11,-58.81
+3e668eb8-cb31-4618-9aaf-b63a8a063bf5,PremiumTech_Gamma,Think 56 Max Smartphone,538.82,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.8388,15.74,3.01
+9ac88b74-0bb5-4276-abe3-77f380667038,BudgetBrand_Beta,Rule 7 Ultra Smartphone,774.4,b061c6ff-7541-42e8-b8cb-57ff586b3c22,Smartphone Become 69 Ultra,300.89,0.8035,473.51,157.37
+ca4e5cc5-995d-455b-b662-8c4e445d9a87,PremiumTech_Gamma,Inside 24 Pro Smartwatch,1065.21,c56f05e6-6282-4d61-bfbb-ff57b6f56f1c,Smartwatch Many 24 Ultra,442.3,0.7659,622.91,140.83
+be1924aa-dab7-42f6-b642-31c326daf6d1,BudgetBrand_Beta,The 59 Max Tablet,374.64,400035f0-df7d-4dd7-a36e-16089acb394a,Tablet Let 60 Max,858.73,0.8605,-484.09,-56.37
+15458478-5865-4721-bc25-7ff18fb30b07,StandardTech_Delta,Moment 27 Lite Smartphone,856.53,610114f4-2322-4464-ad6d-84efd4d9a0ae,Smartphone Could 26 Lite,918.54,0.8313,-62.01,-6.75
+66af9249-fa98-4602-bc05-9dfbfc00814b,StandardTech_Delta,Bill 51X Smartphone,689.49,08e3f771-b6dc-4d05-9a9b-ccc1e71c681a,Smartphone Though 50X,912.16,0.7525,-222.67,-24.41
+68a57ee7-bb6e-4d06-9211-d6cc997d4ca9,PremiumTech_Gamma,Kid 53X Laptop,2349.74,1b552618-e57e-42d3-a3dd-e733b225574e,Laptop Be 59X,1059.16,0.7588,1290.58,121.85
+a7742626-ca35-4116-a22d-dfbb99f19675,BudgetBrand_Beta,Young 3 Max Smartwatch,242.34,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.8337,-187.61,-43.64
+21f55aa5-529e-4da0-b325-2134ebdfeeb4,BudgetBrand_Beta,Improve 71 Pro Tablet,1081.95,a3760c2d-7b31-4cdc-80d9-1a8e1f44aa88,Tablet Improve 88,792.04,0.7805,289.91,36.6
+bfa4cfdd-01c3-4adc-91e1-2ee9f664b2b9,BudgetBrand_Beta,Style 23X Smartwatch,500.21,f1337e7d-8a73-483e-a6ec-d1dcb75168f6,Smartwatch Nice 22X,503.58,0.7981,-3.37,-0.67
+b73e54c3-1ef8-4ca7-898f-3586b74a3db6,PremiumTech_Gamma,Alone 88 Smartwatch,636.01,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8879,-300.51,-32.09
+b774b61d-6641-41fa-9d06-07cc0a374f43,PremiumTech_Gamma,Standard 78 Lite Tablet,367.99,8a3c8743-a808-44f2-92a8-080920d19fc0,Tablet Just 69 Lite,480.33,0.8371,-112.34,-23.39
+072b50ed-3a58-4606-a302-db2f41deca4c,PremiumTech_Gamma,Less 87 Ultra Laptop,640.01,91b72a5c-10dd-4f06-b594-6de4ad9e392f,Laptop Base 87 Ultra,524.48,0.8829,115.53,22.03
+a4d37418-581e-40ef-b8ef-6c712b9fff6a,StandardTech_Delta,Today 28X Smartphone,1553.51,96a0c726-a886-49fc-a0be-b85d9053317b,Smartphone Evening 28X,1249.9,0.8623,303.61,24.29
+75961b93-7fb0-47b6-9b43-ae1a326acdea,StandardTech_Delta,Your 9 Lite Smartwatch,748.58,13365c0c-82ff-4f2e-878f-07cf170fa87b,Smartwatch Despite 89 Lite,957.84,0.8641,-209.26,-21.85
+bdcaf089-3a76-4ae2-a5ec-276c862c9e66,BudgetBrand_Beta,Over 82 Lite Tablet,507.4,38aa76df-db6b-439b-b6dd-9529f704d72f,Tablet Then 89 Lite,749.74,0.9234,-242.34,-32.32
+f62f197d-8da4-4d27-857f-4a841133ded4,PremiumTech_Gamma,Degree 47 Laptop,698.03,d4087cd1-e78e-4df0-955c-e1d250c49c2b,Laptop Degree 96,733.2,0.8328,-35.17,-4.8
+db869a02-a69b-4d21-afb3-8c42b0901da2,PremiumTech_Gamma,Nor 95 Laptop,1730.68,a8be8d1f-4b1c-4df3-8865-b35ce79524eb,Laptop You 85 Pro,537.81,0.7564,1192.87,221.8
+ca3e7f3a-51a0-433c-8d13-c33bc80aa7cf,PremiumTech_Gamma,Floor 8 Lite Tablet,769.62,38aa76df-db6b-439b-b6dd-9529f704d72f,Tablet Then 89 Lite,749.74,0.8004,19.88,2.65
+fe034a0e-74cd-473b-816b-44e19d4a305f,BudgetBrand_Beta,Act 75 Max Smartwatch,327.28,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.8372,-408.42,-55.51
+51b795ed-01ab-4df1-bcd2-12632ea35df6,BudgetBrand_Beta,Energy 44 Ultra Smartphone,230.83,a535f9d7-43ff-4dea-bbd9-b01571127f4b,Smartphone Pretty 44 Ultra,705.09,0.8415,-474.26,-67.26
+2ec285a6-d293-43e2-89e1-0a5aafdc8a51,PremiumTech_Gamma,Walk 66 Max Smartwatch,1012.92,d34266c9-4d88-436e-a7f7-78dec17c2577,Smartwatch Walk 65,662.38,0.8875,350.54,52.92
+2839d888-a99f-4c03-9c31-0930286ef693,PremiumTech_Gamma,Own 87 Max Laptop,2054.15,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.8255,1461.6,246.66
+f7fb68d5-0e28-4088-a771-dc17f0a30219,PremiumTech_Gamma,Goal 94X Smartwatch,750.02,411920f6-d056-4199-b728-ddc20f5e8b47,Smartwatch None 93,489.48,0.8173,260.54,53.23
+418495a4-b777-4cb9-a97c-696b356766ec,BudgetBrand_Beta,Issue 46 Ultra Smartphone,303.93,0cfc6420-7192-4443-8a63-42ca56b7979e,Smartphone Occur 45 Ultra,621.37,0.7904,-317.44,-51.09
+26da916c-d306-46ae-a9ed-5072bb81c774,BudgetBrand_Beta,Fact 69 Ultra Laptop,852.59,207bbe21-a7e8-418e-9df6-d4ac46feacd4,Laptop Example 66 Ultra,1289.64,0.7573,-437.05,-33.89
+23f5aea6-0598-4489-b087-ab0e4a9a75f0,PremiumTech_Gamma,Tv 20 Ultra Tablet,738.81,4fc9663f-20af-4f9e-8f7c-59ad0b483935,Tablet Strategy 25 Ultra,986.35,0.7528,-247.54,-25.1
+415f2099-424f-4429-b43d-4bf9f8b03457,PremiumTech_Gamma,Small 28X Tablet,954.94,7b2e60e1-6ae6-4480-8b70-4f97ded44617,Tablet Federal 28X,526.91,0.7697,428.03,81.23
+0c4bc3d2-cc50-45cf-bc81-ed5ace5a4372,PremiumTech_Gamma,Pm 96 Lite Smartwatch,707.12,2e6d7a04-1d57-4734-b1bf-5cf640b3af7c,Smartwatch Site 93 Lite,813.64,0.7908,-106.52,-13.09
+8374c273-cc70-4551-a881-5cd988219541,BudgetBrand_Beta,Success 42 Laptop,736.97,32a95261-cb50-4aa3-8c4a-ef81a1c2e70c,Laptop Catch 42,477.32,0.7721,259.65,54.4
+fe8db353-e16b-4b8c-a3ac-d21a7387a600,PremiumTech_Gamma,Throughout 12 Ultra Smartphone,517.07,6c6d282b-69e0-4370-abf7-a5d01ccec1ef,Smartphone Simply 68 Ultra,380.89,0.8137,136.18,35.75
+42442fce-2686-45c6-ad59-ade75287c72e,BudgetBrand_Beta,Paper 38 Ultra Smartwatch,300.34,e7dd93a5-2b51-4424-b595-459de5d20eae,Smartwatch Off 36 Ultra,1045.57,0.8262,-745.23,-71.27
+01db80b4-0422-4bf2-b4fa-ebddf1e4c27a,PremiumTech_Gamma,Yeah 63 Tablet,1638.36,304b2370-8270-4238-9b5f-8f39848b34f0,Tablet Yeah 89 Max,645.92,0.7713,992.44,153.65
+90884400-2d67-4be3-bfbe-5756d8f02d41,PremiumTech_Gamma,Science 11 Ultra Tablet,595.44,cac8d87e-a689-407f-b60b-4f875dd8effc,Tablet After 30 Ultra,610.68,0.7733,-15.24,-2.5
+e10b3781-5d75-48d4-ae7e-4cefab2dd056,PremiumTech_Gamma,Coach 54 Max Smartphone,678.82,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.7726,155.74,29.77
+76e51a12-79c6-4757-b7fe-b7351cc6f0a0,PremiumTech_Gamma,Condition 21 Max Smartwatch,836.65,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.8576,406.7,94.59
+2f43b2f0-402b-4495-b9e9-c6ef3ff180d2,PremiumTech_Gamma,Year 19 Pro Smartwatch,675.55,2f1ef8dc-34f9-42b7-8580-a4ae9b72a9fe,Smartwatch Must 10 Pro,348.3,0.8267,327.25,93.96
+e647bcfc-c288-4352-8448-2593e2327c25,PremiumTech_Gamma,Show 85 Pro Tablet,620.43,38aa76df-db6b-439b-b6dd-9529f704d72f,Tablet Then 89 Lite,749.74,0.7626,-129.31,-17.25
+709adc95-8bbe-4119-8347-2a289f0e570b,BudgetBrand_Beta,Toward 45 Ultra Tablet,273.73,cac8d87e-a689-407f-b60b-4f875dd8effc,Tablet After 30 Ultra,610.68,0.8079,-336.95,-55.18
+fbfbd9f9-8da4-4916-afa8-736973db49d0,StandardTech_Delta,Dream 59 Ultra Laptop,368.37,e9462820-6a80-4ac2-9a8c-f13c28ce231e,Laptop Road 62 Ultra,561.72,0.7578,-193.35,-34.42
+5a9b9519-be9d-448c-bbc0-e8ed32dc80ee,PremiumTech_Gamma,Yard 11 Lite Tablet,776.82,eac7c57b-fc96-4d06-8e8b-30cea67155cd,Tablet Or 11 Lite,821.3,0.8275,-44.48,-5.42
+f2794e8b-b195-4a9f-bafd-099e8a19de1f,BudgetBrand_Beta,Never 77 Lite Laptop,869.74,bb468c13-f28a-430b-932d-a8fe73fe7e1d,Laptop Exist 77 Max,963.72,0.7821,-93.98,-9.75
+79fee842-e4cc-4065-abd7-f764f8d592a7,BudgetBrand_Beta,Poor 55 Smartphone,727.88,57f9f3a7-6193-4947-b63f-56acbfeeb533,Smartphone Despite 65 Pro,632.34,0.7545,95.54,15.11
+ec4d2550-3570-444d-8fc5-5e4cab09ec62,PremiumTech_Gamma,Management 42 Max Smartphone,776.06,fd610d09-61a7-4056-9114-ca97c9cbc148,Smartphone You 52 Max,523.08,0.7905,252.98,48.36
+28d141db-c94b-4c99-a428-30f33e120f2b,PremiumTech_Gamma,Similar 79 Ultra Smartphone,529.34,b061c6ff-7541-42e8-b8cb-57ff586b3c22,Smartphone Become 69 Ultra,300.89,0.8659,228.45,75.92
+57647ecf-b852-4de3-a916-ee82c1168b7e,PremiumTech_Gamma,Need 14 Ultra Laptop,704.68,4dcf2615-c62f-4461-950c-f57e3dc8719c,Laptop Different 12 Ultra,297.49,0.7612,407.19,136.88
+7e99a2c2-aa37-44fb-9997-5545de8e7602,BudgetBrand_Beta,Under 91 Max Smartphone,737.86,74d9d1f5-0877-4804-bfde-98140ec0ad4b,Smartphone Until 73 Max,267.38,0.8555,470.48,175.96
+542e2e6a-8200-4972-a3e8-6f41406d7f7c,StandardTech_Delta,Think 90X Smartwatch,535.08,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.8532,-401.44,-42.87
+5c56e3aa-3d15-43ee-8397-83aef77b9742,PremiumTech_Gamma,Truth 86 Max Smartwatch,1620.07,fb267d27-5889-45c0-890d-7d2fceb7803e,Smartwatch While 8 Max,543.95,0.8211,1076.12,197.83
+07438e60-cd49-41c9-a982-4369ebb10253,PremiumTech_Gamma,Production 96 Pro Smartphone,1816.23,a1b970d0-7a81-44de-b205-07bbfb16f757,Smartphone Simple 97 Pro,1520.62,0.7642,295.61,19.44
+754ce511-5313-4ea1-8c3c-900fc8a134aa,PremiumTech_Gamma,Shoulder 59 Lite Smartwatch,860.28,f01f333c-fdab-4afa-9bc7-945d499441c5,Smartwatch Shoulder 95 Max,669.84,0.8287,190.44,28.43
+5939dc71-c0d9-463f-a6bc-f6f0bd9ed3fc,StandardTech_Delta,Say 82X Tablet,903.68,267eddce-df8f-4197-9a4a-99b2e806133c,Tablet Area 81X,778.61,0.7903,125.07,16.06
+17269541-b8d1-4a8f-aa07-219819eead26,BudgetBrand_Beta,Statement 23 Ultra Smartwatch,1013.48,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.814,583.53,135.72
+3ecf5f0a-380e-419d-bbb7-13fdb1f0b429,PremiumTech_Gamma,Game 29 Pro Tablet,2058.69,9d8e20d6-17a6-4138-a8a4-14a7ea7523fa,Tablet Concern 29,341.32,0.7555,1717.37,503.16
+226e1ecb-b175-4e7d-b545-752a13b8ec30,PremiumTech_Gamma,Seat 47 Pro Smartphone,1036.11,99b49350-af2b-49b4-99ac-d1584d3485c5,Smartphone Whatever 49 Pro,418.02,0.7641,618.09,147.86
+504089fa-890d-48e5-b9c9-f246b556aeac,PremiumTech_Gamma,Fund 90 Lite Smartwatch,599.36,f42323d9-11ea-4815-bddc-44f5deaf9631,Smartwatch Right 90,856.72,0.7743,-257.36,-30.04
+c3ad6ffd-b447-4e70-ae4a-e0717da5b648,BudgetBrand_Beta,Attack 88X Smartphone,557.09,e2ed8686-b334-42cb-9a3f-0ad169a9aff9,Smartphone Whole 89X,615.37,0.7889,-58.28,-9.47
+9d254dc4-122d-4f06-ba33-dca5c64d8e70,BudgetBrand_Beta,Charge 99 Ultra Laptop,445.99,b266986c-b467-48bd-938e-13e44de1087b,Laptop Help 99 Ultra,834.6,0.8003,-388.61,-46.56
+edc78d7b-a63f-49b5-878c-7f1d2e659eb1,PremiumTech_Gamma,Attack 68 Max Tablet,2461.14,3ba58126-3ff6-4f41-9508-2801e3be7ca0,Tablet Own 74 Max,484.71,0.7905,1976.43,407.76
+6856c822-ce0e-4735-a32f-ff79af734c45,BudgetBrand_Beta,Miss 94 Smartwatch,268.78,411920f6-d056-4199-b728-ddc20f5e8b47,Smartwatch None 93,489.48,0.8199,-220.7,-45.09
+335affe5-66c3-4832-82b0-7e312f3fbe11,PremiumTech_Gamma,I 90X Laptop,534.85,b11184e7-9c4c-47b3-acaf-3d2ff026a418,Laptop Maybe 89X,617.0,0.7827,-82.15,-13.31
+8e9ff74a-fb65-43ea-8f97-33429b2d43a3,PremiumTech_Gamma,Dream 45 Ultra Smartphone,563.09,a535f9d7-43ff-4dea-bbd9-b01571127f4b,Smartphone Pretty 44 Ultra,705.09,0.787,-142.0,-20.14
+9038ab45-916d-4a42-a7b7-95f9cccf4d37,StandardTech_Delta,Artist 88X Smartwatch,980.24,936cd31c-f7bf-4244-bdb2-a7aaa205e54f,Smartwatch Yourself 89X,936.52,0.7871,43.72,4.67
+899f7cfb-ef6f-4d6a-89ed-1c7c9f40ce6a,BudgetBrand_Beta,While 20 Smartphone,740.44,b6ddbd11-ae86-4837-8cc1-02507edd8483,Smartphone Almost 21X,598.54,0.8288,141.9,23.71
+9c12e3c9-7bee-4582-8fae-46a9524ec63c,BudgetBrand_Beta,Full 18 Max Tablet,355.35,1c654aa2-c63c-421d-a443-5958eacf33a9,Tablet Sure 17 Max,671.34,0.8521,-315.99,-47.07
+51ffdef6-b660-4a31-b8b8-9fc4e47172b1,PremiumTech_Gamma,Return 56 Pro Smartwatch,2307.06,15c2f297-ad30-43ce-a896-9e7085cd3384,Smartwatch Respond 48 Pro,301.86,0.8048,2005.2,664.28
+d6793ab4-eae6-43da-9f2d-38b83a769378,PremiumTech_Gamma,Fill 1 Ultra Tablet,1508.79,7faeb748-7781-421e-83c5-01cbfef7d9ea,Tablet Fill 50,693.99,0.7894,814.8,117.41
+b5cddc34-920e-4451-ae2e-69e26c3f4800,StandardTech_Delta,Interest 6 Pro Smartwatch,593.97,ffe3fa49-054f-42ff-b366-bad4964db03f,Smartwatch Piece 6 Pro,457.13,0.8349,136.84,29.93
+1d82e2a8-1d48-4843-a339-8f8e120de24a,PremiumTech_Gamma,Fall 25 Ultra Smartwatch,2296.15,c56f05e6-6282-4d61-bfbb-ff57b6f56f1c,Smartwatch Many 24 Ultra,442.3,0.8087,1853.85,419.14
+b1ecc7c2-ee3d-414e-b70b-c594ae4fd45f,PremiumTech_Gamma,Cold 63 Laptop,1065.72,28791fa4-7a80-4dd0-8286-2014ff41e2a0,Laptop Again 63 Max,592.55,0.8005,473.17,79.85
+7f7ac78c-d8b1-4a9d-8e04-184416251089,PremiumTech_Gamma,Information 37 Smartphone,1438.09,61874fa9-5c09-4a5c-985d-fd17925814d9,Smartphone During 49,1169.43,0.7776,268.66,22.97
+51634a91-b993-465f-b5de-d447c4bfa424,StandardTech_Delta,Power 48 Lite Tablet,933.45,cc274beb-330f-4bae-bd30-37398f5a5787,Tablet Financial 48 Lite,795.51,0.7939,137.94,17.34
+0e84c070-514b-40a9-b6d4-461c8c1046bf,PremiumTech_Gamma,Really 93 Ultra Tablet,1096.03,c73e69e9-9806-4315-8e62-665f476a3991,Tablet Official 95 Ultra,1050.88,0.8931,45.15,4.3
+3cd7e0ea-bf81-4a17-a905-8f29731da6ec,PremiumTech_Gamma,Also 73 Pro Laptop,610.32,cc8155da-8604-4d41-b1e7-ca38e28065d7,Laptop Former 78 Pro,558.48,0.8519,51.84,9.28
+bab3d9a3-dfa4-46da-b2b0-74a331d16ea8,StandardTech_Delta,Major 47X Smartwatch,878.99,a2bc372f-7412-4293-8729-4739614ff3d7,Smartwatch Present 47X,745.85,0.8633,133.14,17.85
+8af6d268-1bd0-4f9b-b861-2769242e4cff,BudgetBrand_Beta,Receive 80 Max Smartphone,385.04,d36357b6-6f81-4f4f-b701-f7bb7bc67e1f,Smartphone High 82 Max,434.6,0.7732,-49.56,-11.4
+27e6287b-c4ec-4a32-9038-9f81ae3dc742,PremiumTech_Gamma,Receive 50 Lite Smartwatch,342.38,2c2cd22b-a568-45c6-812a-1f9b15969802,Smartwatch More 20 Lite,970.07,0.8046,-627.69,-64.71
+c36db2ec-eeda-49bc-9c40-6cbe50f370af,PremiumTech_Gamma,Put 52 Pro Tablet,1362.5,657e01c9-0da2-4e5c-aa36-af1806d3db93,Tablet Choice 56 Pro,765.43,0.8451,597.07,78.0
+148ae202-a8cf-40c8-b545-3946a81d0ecf,StandardTech_Delta,Edge 90 Pro Smartphone,578.18,2bb24cbc-9c79-4cdb-b4c8-836118e824e9,Smartphone Eight 90 Ultra,1533.97,0.7717,-955.79,-62.31
+4d7e6eeb-04eb-4694-92da-e5a7bc11733c,StandardTech_Delta,Go 71 Lite Smartwatch,818.94,b5c43078-197d-405f-bb20-d1546ff98cf7,Smartwatch Work 74 Lite,1527.3,0.8743,-708.36,-46.38
+e9d0c2ec-aa8d-404c-8e33-9ee015b52510,BudgetBrand_Beta,Guess 17 Ultra Smartphone,697.82,db9eb2e6-18f4-46dd-9071-ce940ff48fe8,Smartphone Today 17 Ultra,268.34,0.8512,429.48,160.05
+276cf202-10a1-4a0b-9f96-600d2d56e616,BudgetBrand_Beta,From 66 Smartphone,220.79,61874fa9-5c09-4a5c-985d-fd17925814d9,Smartphone During 49,1169.43,0.8128,-948.64,-81.12
+12049b0a-9e11-471c-a8ae-6b4bdec2c775,PremiumTech_Gamma,Owner 31 Lite Laptop,1628.19,5f44b716-b6e5-4d9a-b150-07d2a54427ec,Laptop Because 33 Lite,742.89,0.8266,885.3,119.17
+14c69d19-ed33-49b7-befe-0e22eb0230a0,StandardTech_Delta,Clearly 75 Max Smartwatch,635.8,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.839,-99.9,-13.58
+97a182a2-d606-4e66-a2a2-d1a66508f5c4,PremiumTech_Gamma,Scientist 98 Pro Smartphone,943.75,f62ecf88-5c29-450b-810b-fc29be9cafcf,Smartphone Itself 98 Lite,605.45,0.7562,338.3,55.88
+aefbe3b3-f7d7-45c0-a3fb-7b87a7a3bc7a,BudgetBrand_Beta,Fine 77 Ultra Smartphone,380.53,6c6d282b-69e0-4370-abf7-a5d01ccec1ef,Smartphone Simply 68 Ultra,380.89,0.8299,-0.36,-0.09
+3a658603-30b6-457a-beb6-4fd8ffc4d95b,StandardTech_Delta,Everybody 94 Lite Tablet,357.86,d743b5a8-9e15-4bcc-a6d1-37f60659010a,Tablet Other 94 Lite,432.84,0.9117,-74.98,-17.32
+d8b304a4-cbd7-45f2-ac66-f55e5309c42a,BudgetBrand_Beta,People 22X Smartwatch,360.06,f1337e7d-8a73-483e-a6ec-d1dcb75168f6,Smartwatch Nice 22X,503.58,0.8263,-143.52,-28.5
+f22fdeb8-97ca-4ad1-a6aa-78092c3b4e9c,StandardTech_Delta,Truth 81 Ultra Tablet,908.83,c87d01c2-92e8-48b1-9e00-3828d5935e79,Tablet Must 3 Ultra,1107.83,0.7841,-199.0,-17.96
+aa71295c-f816-4e8a-bcc2-744828ea0192,BudgetBrand_Beta,Themselves 71X Smartwatch,546.4,57076494-05f4-449b-af10-b6ccdcaa5994,Smartwatch Particularly 57X,472.63,0.8572,73.77,15.61
+7e85f617-f17e-493d-84cd-a1d23c32f2ee,PremiumTech_Gamma,As 46 Max Laptop,587.1,93432c76-d604-4e9f-b1ed-10f544e928ac,Laptop Similar 54 Max,809.97,0.8153,-222.87,-27.52
+212232df-995f-4798-9f31-63fa9c939245,PremiumTech_Gamma,Suggest 28 Pro Smartwatch,919.61,2c435667-7b87-4b4a-8afb-c4fe531f04af,Smartwatch Establish 39 Pro,541.3,0.7699,378.31,69.89
+3f010e25-6ac0-4ccb-9eb8-e0db7273b7af,BudgetBrand_Beta,Next 37X Smartphone,1234.84,08e3f771-b6dc-4d05-9a9b-ccc1e71c681a,Smartphone Though 50X,912.16,0.809,322.68,35.38
+3cad3401-9c00-4b52-97c4-0530b5465c93,PremiumTech_Gamma,Student 43 Tablet,781.57,3ba4f2ba-9450-4024-bdb5-8d062621d32d,Tablet Into 16,860.72,0.7562,-79.15,-9.2
+0760d408-0678-4e13-8bcd-6e4d24e11716,StandardTech_Delta,Mother 37 Lite Smartphone,583.44,a28defe3-9bf0-4273-9247-6f57a5e5a5ab,Smartphone They 47 Lite,765.17,0.8215,-181.73,-23.75
+8b8c6b6e-668b-479f-be11-93ab11cfc46b,PremiumTech_Gamma,Civil 14 Max Laptop,1409.09,334477eb-56b0-4052-b2f7-5350f9a732dc,Laptop Call 19 Max,856.05,0.761,553.04,64.6
+38107177-0acc-49da-8ada-634b7a8ba3cf,PremiumTech_Gamma,Every 30 Max Laptop,1387.78,64058e04-b393-4b2d-bf23-f095221a5dd0,Laptop Onto 34 Max,998.22,0.8596,389.56,39.03
+2a07a58d-d43b-4f74-a609-456a8257909d,StandardTech_Delta,Pass 63 Pro Smartwatch,744.7,1c405045-4a22-4ae9-a2f9-cafe2eb23ca3,Smartwatch Such 79 Pro,767.14,0.8011,-22.44,-2.93
+636f7abf-82c9-41df-9fd2-29bc8e673bc8,PremiumTech_Gamma,Industry 28X Smartphone,837.1,96a0c726-a886-49fc-a0be-b85d9053317b,Smartphone Evening 28X,1249.9,0.7891,-412.8,-33.03
+67db5a91-c51f-4fef-8305-a8cbabfe1fb5,PremiumTech_Gamma,Collection 26 Max Smartwatch,2007.12,b2da61f7-64bf-476d-9874-ed7d9190c53f,Smartwatch To 23 Max,429.95,0.8313,1577.17,366.83
+3f9ee7b6-f015-4f90-9b7b-e180aac21afb,PremiumTech_Gamma,Play 97 Pro Smartwatch,648.05,a46e47a2-b342-4968-8191-086be8a91aba,Smartwatch High 97,748.93,0.7821,-100.88,-13.47
+00009f1e-ee1e-4dbf-8634-0607f260a3ed,BudgetBrand_Beta,Bank 79 Lite Tablet,359.86,cc274beb-330f-4bae-bd30-37398f5a5787,Tablet Financial 48 Lite,795.51,0.7924,-435.65,-54.76
+137b41c2-5f71-41e1-a05e-ad1cbde9a6a8,StandardTech_Delta,Floor 57X Laptop,783.16,1b552618-e57e-42d3-a3dd-e733b225574e,Laptop Be 59X,1059.16,0.7546,-276.0,-26.06
+ee1cb89a-74f9-45ca-8341-fd0e244f802b,BudgetBrand_Beta,Far 54 Ultra Smartwatch,458.81,bdcbfffc-cdfb-44e9-96cb-dafb59bb8900,Smartwatch Nearly 54 Pro,320.06,0.8268,138.75,43.35
+2cb15c02-79fc-4831-ae9a-61b5ee58d695,BudgetBrand_Beta,Work 27X Smartphone,521.99,b6ddbd11-ae86-4837-8cc1-02507edd8483,Smartphone Almost 21X,598.54,0.7886,-76.55,-12.79
+6eb7808b-7f57-4473-8983-64e307a76739,PremiumTech_Gamma,Order 62 Lite Tablet,725.71,b2414482-5198-44d8-8643-3603c92a7d7c,Tablet Ask 72 Lite,942.25,0.7529,-216.54,-22.98
+5f429866-66db-405e-9488-c2852c88d257,PremiumTech_Gamma,Loss 61 Ultra Smartwatch,437.17,da7aee9f-c265-4976-a088-0267e43f05c8,Smartwatch Share 61 Ultra,332.79,0.7922,104.38,31.37
+9a26a065-1621-4bd0-ae84-a24bf61d6b9c,BudgetBrand_Beta,Manage 45 Max Smartwatch,526.71,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.8562,-208.99,-28.41
+dc160e3d-eb15-4f5b-81a0-578257ec95f3,PremiumTech_Gamma,Environment 18 Ultra Tablet,693.72,cac8d87e-a689-407f-b60b-4f875dd8effc,Tablet After 30 Ultra,610.68,0.751,83.04,13.6
+c6ac61e7-d3e1-4d83-af8a-f5db3503ae05,PremiumTech_Gamma,Determine 70 Smartwatch,416.2,b5c43078-197d-405f-bb20-d1546ff98cf7,Smartwatch Work 74 Lite,1527.3,0.7574,-1111.1,-72.75
+98f9bfb4-b2a4-4bf4-82b4-9d26672b0fa7,PremiumTech_Gamma,Response 10 Ultra Smartphone,1511.61,2bb24cbc-9c79-4cdb-b4c8-836118e824e9,Smartphone Eight 90 Ultra,1533.97,0.8259,-22.36,-1.46
+b7321e2b-d4a4-4bf0-b96a-53053ed1d8f8,PremiumTech_Gamma,Have 88X Tablet,629.96,a812cf1b-69b3-4bf2-9dd0-9e342b4088da,Tablet Within 66X,1136.44,0.7942,-506.48,-44.57
+b3b966e2-8eaa-4112-afb0-c6654766229e,StandardTech_Delta,Model 47 Ultra Laptop,542.65,207bbe21-a7e8-418e-9df6-d4ac46feacd4,Laptop Example 66 Ultra,1289.64,0.7811,-746.99,-57.92
+e8180064-3e44-4305-ab55-920d81d231cb,BudgetBrand_Beta,Knowledge 9 Lite Smartphone,729.77,39feb99c-3127-4148-bc7c-404ec422d03e,Smartphone Get 17 Lite,384.67,0.803,345.1,89.71
+5f91b1af-8bc1-4738-bf1b-f6a0a8ecb6a1,StandardTech_Delta,Without 18 Ultra Laptop,433.14,591c228f-3754-45ec-a0a7-8c2099d76c9c,Laptop Tough 17 Ultra,1309.96,0.8188,-876.82,-66.93
+8d938a78-634a-41a4-ac23-9586195b2525,BudgetBrand_Beta,Talk 18 Max Smartphone,312.3,55bbfd22-c9a8-4bdd-b5b2-5ed1af1b5316,Smartphone Up 15 Max,484.88,0.7795,-172.58,-35.59
+10fb436c-6ad5-401e-87e9-fb0b998deba3,BudgetBrand_Beta,Race 97 Ultra Smartwatch,462.89,84440504-13ed-480a-95e1-4d1fe5f22dfb,Smartwatch They 95 Ultra,818.11,0.8679,-355.22,-43.42
+5c8a6866-af9c-4cfb-afe6-01c530a19d7d,PremiumTech_Gamma,Everything 77 Pro Smartphone,1562.58,99b49350-af2b-49b4-99ac-d1584d3485c5,Smartphone Whatever 49 Pro,418.02,0.827,1144.56,273.81
+a22966c4-ca39-465a-991f-210234aaf8d4,StandardTech_Delta,Seem 70 Max Tablet,951.09,3ba58126-3ff6-4f41-9508-2801e3be7ca0,Tablet Own 74 Max,484.71,0.9125,466.38,96.22
+9174dc0b-eeb7-4413-854f-3fbfb7900752,StandardTech_Delta,Then 44 Lite Smartphone,1132.85,a28defe3-9bf0-4273-9247-6f57a5e5a5ab,Smartphone They 47 Lite,765.17,0.9014,367.68,48.05
+cfdea771-305d-4749-9109-2f7a00d61c63,PremiumTech_Gamma,Machine 69 Lite Tablet,571.19,8a3c8743-a808-44f2-92a8-080920d19fc0,Tablet Just 69 Lite,480.33,0.9294,90.86,18.92
+7d53c706-fb50-48f7-a0cb-feca6d7e39bc,PremiumTech_Gamma,World 33 Lite Laptop,900.59,5f44b716-b6e5-4d9a-b150-07d2a54427ec,Laptop Because 33 Lite,742.89,0.9168,157.7,21.23
+8c69e2e8-1b82-4ae1-8700-cde911fdde63,PremiumTech_Gamma,Physical 14 Max Laptop,546.87,e3bbeeb7-6404-45a1-87e7-099b46008f33,Laptop Able 14X,240.96,0.7782,305.91,126.95
+8d783a9b-ed87-4db6-8448-cbb9c07126f3,PremiumTech_Gamma,Action 15 Lite Tablet,1906.17,bb8ec1cb-ead2-47d1-8efd-7deec590f851,Tablet Each 13 Lite,732.25,0.8381,1173.92,160.32
+38684ee5-eae9-41cb-ac6d-523be4529643,BudgetBrand_Beta,Mention 16 Max Tablet,538.43,1c654aa2-c63c-421d-a443-5958eacf33a9,Tablet Sure 17 Max,671.34,0.7795,-132.91,-19.8
+b2ed003d-d641-4ee3-99d8-176413cdaa4c,BudgetBrand_Beta,Need 44 Smartphone,247.68,a535f9d7-43ff-4dea-bbd9-b01571127f4b,Smartphone Pretty 44 Ultra,705.09,0.8049,-457.41,-64.87
+929681b0-0d59-49bf-9ef6-3a80179f1235,StandardTech_Delta,Least 36 Laptop,623.87,64058e04-b393-4b2d-bf23-f095221a5dd0,Laptop Onto 34 Max,998.22,0.7925,-374.35,-37.5
+8dae27d7-7668-4540-8770-6e6d1fc775eb,PremiumTech_Gamma,Player 92 Pro Tablet,1058.17,4c80d33a-ad5b-43c8-8c88-0714837217e0,Tablet Player 6,714.1,0.8165,344.07,48.18
+609eee72-fb9c-4872-912b-c3600ad27057,BudgetBrand_Beta,Family 60 Ultra Laptop,501.3,207bbe21-a7e8-418e-9df6-d4ac46feacd4,Laptop Example 66 Ultra,1289.64,0.7814,-788.34,-61.13
+e1e3e199-5f1f-45c3-b717-a7cbb67ffa23,BudgetBrand_Beta,Five 51 Max Tablet,327.78,7d45d8ef-d56c-48ea-9959-7b5aa7a8f636,Tablet Central 50 Max,615.66,0.8397,-287.88,-46.76
+be8cea8a-255c-4297-99ee-f9d6fdfa3cb1,PremiumTech_Gamma,Throw 62 Lite Smartphone,1875.51,a28defe3-9bf0-4273-9247-6f57a5e5a5ab,Smartphone They 47 Lite,765.17,0.8009,1110.34,145.11
+75d5a115-9ce8-4890-8c6b-3a6e5583b4db,BudgetBrand_Beta,Seek 72 Ultra Smartphone,373.16,6c6d282b-69e0-4370-abf7-a5d01ccec1ef,Smartphone Simply 68 Ultra,380.89,0.8321,-7.73,-2.03
+aa93f2c4-0941-43bf-8393-a544c37de35e,BudgetBrand_Beta,Hand 80 Laptop,823.16,35f1e04b-c5fe-41d6-8365-d2cf173be226,Laptop Hand 83 Max,350.22,0.8221,472.94,135.04
+2467f4a3-24da-4109-8461-0c94a29cc64f,PremiumTech_Gamma,State 71 Lite Tablet,355.47,8a3c8743-a808-44f2-92a8-080920d19fc0,Tablet Just 69 Lite,480.33,0.827,-124.86,-25.99
+31ca528c-2208-4d01-b41c-7c7d0319f369,BudgetBrand_Beta,Sound 26 Ultra Tablet,936.55,384852b6-57f4-48e0-82a5-9d7b2bd3d971,Tablet Expect 26 Ultra,789.73,0.7677,146.82,18.59
+fdb3e9a9-0025-4855-b5ea-ede0ea83a56b,BudgetBrand_Beta,Kid 73 Lite Smartphone,727.74,c9070c97-3385-4b3b-a893-786da3fb6609,Smartphone Across 67 Lite,412.94,0.851,314.8,76.23
+8efe59c3-93b9-4ea1-8211-c052f4debda7,PremiumTech_Gamma,Wish 87 Smartphone,917.68,e2ed8686-b334-42cb-9a3f-0ad169a9aff9,Smartphone Whole 89X,615.37,0.7586,302.31,49.13
+3fad4b74-f4c8-40a4-a178-9474380d4643,BudgetBrand_Beta,Approach 76 Ultra Smartwatch,689.21,9c3eb2d5-91e1-4a96-b6f7-2255c01f36bf,Smartwatch Side 76 Ultra,655.87,0.9109,33.34,5.08
+14c4e22c-4c90-4dc4-94ca-6257910aeb6f,StandardTech_Delta,Majority 20 Lite Smartphone,767.65,2f576e77-7148-4007-8faf-26b4dc63df5e,Smartphone Next 25 Lite,707.67,0.8392,59.98,8.48
+5572fd41-07d5-4b96-ba75-b5fc7921f0b3,BudgetBrand_Beta,Eight 21 Laptop,827.11,334477eb-56b0-4052-b2f7-5350f9a732dc,Laptop Call 19 Max,856.05,0.7701,-28.94,-3.38
+9d46ea9a-0a1d-4238-bcf9-abbb15149d1a,BudgetBrand_Beta,Rich 90 Lite Tablet,272.22,e83ec3a0-1445-487e-aff6-881f77dd362b,Tablet Rich 92 Lite,435.74,0.9075,-163.52,-37.53
+86adab8e-d63b-4a59-9d8d-27524a9b0dc7,StandardTech_Delta,A 25X Smartphone,728.99,b6ddbd11-ae86-4837-8cc1-02507edd8483,Smartphone Almost 21X,598.54,0.8506,130.45,21.79
+9b428238-7f15-4663-989b-553583cfed3b,StandardTech_Delta,Away 79 Pro Tablet,742.14,7aaaf675-b807-4b46-8814-e14eb5bc1efc,Tablet Then 60 Pro,463.22,0.7766,278.92,60.21
+27bc7004-b407-4f12-a612-92e07616e3a2,StandardTech_Delta,Finally 84 Lite Tablet,607.17,38aa76df-db6b-439b-b6dd-9529f704d72f,Tablet Then 89 Lite,749.74,0.8431,-142.57,-19.02
+48504c6b-12cd-4aeb-b907-6ff3263a484e,PremiumTech_Gamma,Although 11 Pro Tablet,1045.84,eac7c57b-fc96-4d06-8e8b-30cea67155cd,Tablet Or 11 Lite,821.3,0.8317,224.54,27.34
+becac08c-53b0-4133-90d7-09562205f294,PremiumTech_Gamma,Suggest 33 Pro Laptop,675.93,883d9b03-de04-4086-83a2-9acd4cb50736,Laptop A 33X,744.85,0.7598,-68.92,-9.25
+b8855367-33c7-424d-a845-43c74721fbe9,BudgetBrand_Beta,Type 43 Smartwatch,1240.68,bcb12a00-7ee6-47de-993e-ea4d6a6a642b,Smartwatch Approach 43 Lite,404.07,0.8013,836.61,207.05
+56516ab6-5f7e-4e7d-9d68-9315ccda78e2,PremiumTech_Gamma,Couple 54 Ultra Smartphone,556.52,a535f9d7-43ff-4dea-bbd9-b01571127f4b,Smartphone Pretty 44 Ultra,705.09,0.8081,-148.57,-21.07
+410f71df-945e-49c7-a785-79d2ab1e5fcf,StandardTech_Delta,Woman 60 Ultra Smartphone,906.93,008ffab9-38c4-4b38-a8ae-57b9c262cad0,Smartphone Three 59 Ultra,586.46,0.8261,320.47,54.64
+00937ba0-65a0-4e43-bd2d-ca8673020b26,PremiumTech_Gamma,Indicate 34 Lite Laptop,649.12,5f44b716-b6e5-4d9a-b150-07d2a54427ec,Laptop Because 33 Lite,742.89,0.8396,-93.77,-12.62
+de590698-8072-4ee2-842f-14df6ab075bd,BudgetBrand_Beta,Law 7X Laptop,1123.38,7dc42f12-fe9b-40e1-bca3-765350c76baa,Laptop Law 37 Ultra,624.63,0.7692,498.75,79.85
+7ad866ba-f252-48f9-bedf-665fa5978064,BudgetBrand_Beta,Top 31 Pro Smartphone,371.91,88cc4d49-669b-49b8-950d-f1a07aaf2001,Smartphone Floor 31 Pro,392.66,0.8664,-20.75,-5.28
+e7eca309-296f-40d7-aa63-2a6b41d0d034,PremiumTech_Gamma,Against 13 Pro Smartphone,1657.49,b8efd250-b9fe-40c6-b2b3-02d311162039,Smartphone Young 6 Pro,785.07,0.8221,872.42,111.13
+118f1972-a396-4c57-8c76-560fb109e971,PremiumTech_Gamma,Last 27 Laptop,1448.62,883d9b03-de04-4086-83a2-9acd4cb50736,Laptop A 33X,744.85,0.7704,703.77,94.48
+452211a8-f1c1-453b-8229-a415cb5f8951,PremiumTech_Gamma,Ball 20 Max Smartphone,1750.64,a9d06567-c1e1-48aa-ac96-af2754614433,Smartphone All 5 Max,772.59,0.7635,978.05,126.59
+c9fbe7f1-5b33-4b3f-9551-0ef5c91654e6,PremiumTech_Gamma,Country 15 Lite Smartphone,544.39,506e5a9a-b758-488d-ab73-295b344a54b8,Smartphone International 16 Lite,814.37,0.7905,-269.98,-33.15
+cdeb8ab9-9ece-4b21-a9f4-07eee9320c6a,StandardTech_Delta,Best 46 Max Smartwatch,424.27,01c7ea8b-267f-46ec-947b-7a33acba60e2,Smartwatch Nor 47 Max,735.7,0.889,-311.43,-42.33
